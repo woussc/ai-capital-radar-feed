@@ -1,0 +1,9 @@
+# Deterministic Tier 1 sources. Phase 1 wires SEC EDGAR only;
+# Phase 2/3 feeds add their sources here.
+sources:
+  sec_edgar:
+    submissions_url: "https://data.sec.gov/submissions/CIK{cik}.json"
+    company_tickers_url: "https://www.sec.gov/files/company_tickers.json"
+    forms: ["8-K", "10-Q", "10-K", "6-K", "20-F"]
+    max_requests_per_second: 5
+    user_agent_env: SEC_USER_AGENT
