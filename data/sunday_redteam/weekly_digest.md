@@ -1,14 +1,14 @@
 # AI Capital Radar — Sunday rollup
 
-Generated: 2026-12-24T03:47:05.006290+00:00
-Window: last 7 days (from 2026-12-17T03:47:05.006290+00:00)
-Deltas: 31 (duplicate hashes in window: 0)
+Generated: 2026-12-24T03:57:22.538325+00:00
+Window: last 7 days (from 2026-12-17T03:57:22.538325+00:00)
+Deltas: 32 (duplicate hashes in window: 0)
 
 ## Deltas by radar / source / severity
 
-- Radar: ai_biopharma 16, ai_cybersecurity 12, ai_energy_grid 2, ai_infrastructure 1
-- Source: biorxiv_tier4_preprint 16, cisa_kev_p0_candidate 11, ferc_issuance_p0_candidate 2, sec_8k_item105_p0_candidate 1, tsmc_monthly_revenue_p0_candidate 1
-- Severity: high 15, low 16
+- Radar: ai_biopharma 17, ai_cybersecurity 12, ai_energy_grid 2, ai_infrastructure 1
+- Source: biorxiv_tier4_preprint 17, cisa_kev_p0_candidate 11, ferc_issuance_p0_candidate 2, sec_8k_item105_p0_candidate 1, tsmc_monthly_revenue_p0_candidate 1
+- Severity: high 15, low 17
 
 ## Buy-zone proximity (30 priority tickers)
 
@@ -49,7 +49,7 @@ Deltas: 31 (duplicate hashes in window: 0)
 
 HTTP 429 count (latest snapshots): 0
 
-- ai_biopharma: OK clinicaltrials, openfda, pubmed; failed biorxiv (genomics: bioRxiv genomics: HTTP 500); 429 0
+- ai_biopharma: OK clinicaltrials, openfda, pubmed; failed biorxiv (bioinformatics: bioRxiv bioinformatics: HTTP 500); 429 0
 - ai_cybersecurity: OK cisa_kev, sec_8k_item105, mitre_stix, fedramp; failed none; 429 0
 - ai_energy_grid: OK ferc_elibrary, nrc_smr, pjm_queue, ercot_queue; failed eia_860m (DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned); 429 0
 - ai_infrastructure: OK tsmc_revenue, taiwan_mof, gpu_prices, edgar_infra; failed none; 429 0
@@ -243,3 +243,9 @@ https://www.biorxiv.org/content/10.64898/2026.12.14.774087
 bioRxiv preprint: SCOPE: A generative model for decoding cellular evolution from unpaired single-cell transcriptomic snapshots via Schrödinger Bridge
 
 https://www.biorxiv.org/content/10.64898/2026.12.21.775627
+
+### [low] ai_biopharma TXG — biorxiv_tier4_preprint — 2026-12-21
+
+bioRxiv preprint: Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa
+
+https://www.biorxiv.org/content/10.64898/2026.12.15.774189

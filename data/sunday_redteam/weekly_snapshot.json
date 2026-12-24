@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-24T03:47:05.006290+00:00",
+  "generated_at_utc": "2026-12-24T03:57:22.538325+00:00",
   "window_days": 7,
-  "window_start_utc": "2026-12-17T03:47:05.006290+00:00",
-  "delta_count": 31,
+  "window_start_utc": "2026-12-17T03:57:22.538325+00:00",
+  "delta_count": 32,
   "duplicate_delta_hashes_in_window": 0,
   "deltas_by_radar": {
-    "ai_biopharma": 16,
+    "ai_biopharma": 17,
     "ai_cybersecurity": 12,
     "ai_energy_grid": 2,
     "ai_infrastructure": 1
   },
   "deltas_by_source_type": {
-    "biorxiv_tier4_preprint": 16,
+    "biorxiv_tier4_preprint": 17,
     "cisa_kev_p0_candidate": 11,
     "ferc_issuance_p0_candidate": 2,
     "sec_8k_item105_p0_candidate": 1,
@@ -19,7 +19,7 @@
   },
   "deltas_by_severity": {
     "high": 15,
-    "low": 16
+    "low": 17
   },
   "packets": [
     {
@@ -362,6 +362,17 @@
       "delta_hash": "4b952cf5158cea5ce3a8847defbef48c7dc6ea51715111d3d8b41d6aecbcddb1",
       "severity_hint": "low",
       "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "TXG",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774189",
+      "verbatim_excerpt": "bioRxiv preprint: Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa",
+      "delta_hash": "ae57d7e683efe50d91dd9d15f032f3170d927f0d232ee37e0984faf09b4333bc",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:50:39.046197+00:00"
     }
   ],
   "buy_zone_rows": [
@@ -753,7 +764,7 @@
       "feeds_failed": [
         {
           "feed": "biorxiv",
-          "error": "genomics: bioRxiv genomics: HTTP 500"
+          "error": "bioinformatics: bioRxiv bioinformatics: HTTP 500"
         }
       ],
       "http_429_count": 0,
@@ -786,8 +797,8 @@
           "lookback_days": 365
         },
         "biorxiv": {
-          "papers_scanned": 282,
-          "matched_in_lookback": 18,
+          "papers_scanned": 125,
+          "matched_in_lookback": 1,
           "categories": [
             "bioinformatics",
             "genomics",
@@ -800,10 +811,10 @@
         }
       },
       "http_telemetry": {
-        "non_200": 43,
-        "requests": 124,
+        "non_200": 40,
+        "requests": 117,
         "cache_hits": 0,
-        "retries": 10,
+        "retries": 7,
         "http_429_count": 0
       }
     },
@@ -941,10 +952,10 @@
         }
       },
       "http_telemetry": {
-        "non_200": 44,
-        "requests": 145,
+        "non_200": 41,
+        "requests": 135,
         "cache_hits": 0,
-        "retries": 13,
+        "retries": 7,
         "http_429_count": 0
       }
     },
@@ -1039,10 +1050,10 @@
         }
       },
       "http_telemetry": {
-        "non_200": 5,
-        "requests": 55,
-        "cache_hits": 0,
-        "retries": 1,
+        "non_200": 46,
+        "requests": 189,
+        "cache_hits": 1,
+        "retries": 7,
         "http_429_count": 0
       }
     }
