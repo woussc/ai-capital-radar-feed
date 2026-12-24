@@ -1,6 +1,6 @@
 # ai_energy_grid — latest digest
 
-Generated: 2026-12-24T03:55:09.980783+00:00
+Generated: 2026-12-24T19:02:37.386288+00:00
 Baseline run: False
 Packets: 0
 Feeds OK: ferc_elibrary, nrc_smr, pjm_queue, ercot_queue
