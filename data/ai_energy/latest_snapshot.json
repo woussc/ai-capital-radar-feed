@@ -1,6 +1,6 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-24T03:43:34.376719+00:00",
+  "generated_at_utc": "2026-12-24T03:52:10.993290+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -12,7 +12,7 @@
     "feeds_failed": [
       {
         "feed": "eia_860m",
-        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 56975 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
       }
     ],
     "http_429_count": 0,
@@ -136,10 +136,10 @@
       }
     },
     "http_telemetry": {
-      "non_200": 44,
-      "requests": 145,
+      "non_200": 59,
+      "requests": 153,
       "cache_hits": 0,
-      "retries": 13,
+      "retries": 23,
       "http_429_count": 0
     }
   },
