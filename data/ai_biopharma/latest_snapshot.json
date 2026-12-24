@@ -1,6 +1,6 @@
 {
   "radar": "ai_biopharma",
-  "generated_at_utc": "2026-12-24T03:50:39.046197+00:00",
+  "generated_at_utc": "2026-12-24T03:53:58.033265+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -11,7 +11,7 @@
     "feeds_failed": [
       {
         "feed": "biorxiv",
-        "error": "bioinformatics: bioRxiv bioinformatics: HTTP 500; genomics: bioRxiv genomics: HTTP 500; molecular_biology: bioRxiv molecular_biology: HTTP 500"
+        "error": "bioinformatics: bioRxiv bioinformatics: HTTP 500"
       }
     ],
     "http_429_count": 0,
@@ -44,8 +44,8 @@
         "lookback_days": 365
       },
       "biorxiv": {
-        "papers_scanned": 150,
-        "matched_in_lookback": 5,
+        "papers_scanned": 125,
+        "matched_in_lookback": 1,
         "categories": [
           "bioinformatics",
           "genomics",
@@ -58,25 +58,13 @@
       }
     },
     "http_telemetry": {
-      "non_200": 56,
-      "requests": 133,
+      "non_200": 40,
+      "requests": 117,
       "cache_hits": 0,
-      "retries": 21,
+      "retries": 7,
       "http_429_count": 0
     }
   },
-  "packet_count": 1,
-  "packets": [
-    {
-      "radar": "ai_biopharma",
-      "source_type": "biorxiv_tier4_preprint",
-      "entity_ticker": "TXG",
-      "event_date": "2026-12-21",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774189",
-      "verbatim_excerpt": "bioRxiv preprint: Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa",
-      "delta_hash": "ae57d7e683efe50d91dd9d15f032f3170d927f0d232ee37e0984faf09b4333bc",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-24T03:50:39.046197+00:00"
-    }
-  ]
+  "packet_count": 0,
+  "packets": []
 }
