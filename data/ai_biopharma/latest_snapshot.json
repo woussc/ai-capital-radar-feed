@@ -1,0 +1,70 @@
+{
+  "radar": "ai_biopharma",
+  "generated_at_utc": "2026-12-24T02:17:08.523311+00:00",
+  "baseline_run": true,
+  "health": {
+    "feeds_ok": [
+      "clinicaltrials",
+      "openfda",
+      "pubmed"
+    ],
+    "feeds_failed": [
+      {
+        "feed": "biorxiv",
+        "error": "bioinformatics: bioRxiv bioinformatics: HTTP 500; genomics: bioRxiv genomics: HTTP 500"
+      }
+    ],
+    "http_429_count": 0,
+    "feed_detail": {
+      "clinicaltrials": {
+        "tracked_studies": 18835,
+        "studies_by_ticker": {
+          "GENB": 6,
+          "IAM": 2,
+          "RXRX": 14,
+          "SDGR": 3,
+          "ABCL": 2,
+          "LLY": 2147,
+          "ABSI": 1,
+          "RLAY": 5,
+          "TEM": 14,
+          "NVO": 1448,
+          "PFE": 4266,
+          "AZN": 3520,
+          "MRK": 2421,
+          "SNY": 2350,
+          "ROCHE": 2636
+        },
+        "truncated_sponsor_queries": [
+          "PFE/Pfizer"
+        ]
+      },
+      "openfda": {
+        "tracked_records_in_lookback": 961,
+        "lookback_days": 365
+      },
+      "biorxiv": {
+        "papers_scanned": 136,
+        "matched_in_lookback": 3,
+        "categories": [
+          "bioinformatics",
+          "genomics",
+          "molecular_biology"
+        ]
+      },
+      "pubmed": {
+        "matched_in_lookback": 100,
+        "query_count": "1021"
+      }
+    },
+    "http_telemetry": {
+      "non_200": 46,
+      "requests": 104,
+      "cache_hits": 0,
+      "retries": 12,
+      "http_429_count": 0
+    }
+  },
+  "packet_count": 0,
+  "packets": []
+}

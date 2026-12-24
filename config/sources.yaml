@@ -1,5 +1,4 @@
-# Deterministic Tier 1 sources. Phase 1 wires SEC EDGAR only;
-# Phase 2/3 feeds add their sources here.
+# Deterministic Tier 1 sources. No secrets here: env var NAMES only.
 sources:
   sec_edgar:
     submissions_url: "https://data.sec.gov/submissions/CIK{cik}.json"
@@ -7,3 +6,44 @@ sources:
     forms: ["8-K", "10-Q", "10-K", "6-K", "20-F"]
     max_requests_per_second: 5
     user_agent_env: SEC_USER_AGENT
+  cisa_kev:
+    url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+    backfill_days: 30
+  mitre_stix:
+    latest_release_url: "https://api.github.com/repos/mitre-attack/attack-stix-data/releases/latest"
+  fedramp:
+    # Official GSA FedRAMP Marketplace data (produced_by: General Services
+    # Administration in file meta), verified live 2026-12-24.
+    data_url: "https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/main/data.json"
+  clinicaltrials:
+    studies_url: "https://clinicaltrials.gov/api/v2/studies"
+    page_size: 1000
+    max_pages_per_sponsor: 6
+  openfda:
+    drugsfda_url: "https://api.fda.gov/drug/drugsfda.json"
+    enforcement_url: "https://api.fda.gov/drug/enforcement.json"
+    lookback_days: 365
+    limit: 100
+  biorxiv:
+    # connect.biorxiv.org Atom returned HTTP 500 on 2026-12-24; the JSON
+    # details API is the live route, Atom parser kept for the RSS form.
+    details_url: "https://api.biorxiv.org/details/biorxiv/{start}/{end}/{cursor}"
+    atom_url: "https://connect.biorxiv.org/biorxiv_xml.php?subject={category}"
+    categories: ["bioinformatics", "genomics", "molecular_biology"]
+    lookback_days: 7
+    max_pages_per_category: 10
+  pubmed:
+    esearch_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+    esummary_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+    lookback_days: 30
+    retmax: 100
+# Deterministic preprint/literature capture set (TIER4, never P0).
+# A record matches when a tracked sponsor name (entity_map biopharma name)
+# or one of these keywords appears in title/abstract/authors (bioRxiv) or
+# the PubMed query below returns it.
+literature_keywords:
+  - "artificial intelligence drug discovery"
+  - "machine learning drug discovery"
+  - "protein language model"
+  - "generative model protein design"
+  - "AI-designed drug"

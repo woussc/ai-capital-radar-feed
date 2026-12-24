@@ -32,7 +32,8 @@ class HttpClient:
     _last_request_at: float = 0.0
     _cache: dict = field(default_factory=dict)  # url -> (etag, last_modified, body)
     telemetry: dict = field(default_factory=lambda: {"non_200": 0, "requests": 0,
-                                                     "cache_hits": 0, "retries": 0})
+                                                     "cache_hits": 0, "retries": 0,
+                                                     "http_429_count": 0})
 
     def _throttle(self) -> None:
         if self.max_rps <= 0:
@@ -83,6 +84,8 @@ class HttpClient:
                 return Response(200, body, resp_headers)
             if status is not None:
                 self.telemetry["non_200"] += 1
+                if status == 429:
+                    self.telemetry["http_429_count"] += 1
                 if status < 500 and status != 429:
                     return Response(status, body, resp_headers)
             if attempt < self.max_retries:

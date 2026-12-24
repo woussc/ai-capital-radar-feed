@@ -1,9 +1,8 @@
 # AI Capital Radar Feeds — watchlists and Target Buy Zones.
 # Source of truth intended: the four Google Sheets below.
-# SYNC STATUS (2026-12-23): UNVERIFIED against Sheets — the google_sheets
-# connector was not connected when Phase 1 was built, so these levels were
-# transcribed verbatim from the Phase 1 handoff ticket. Re-verify against
-# Sheets before treating any level as synced. 32 radar entries, 30 unique
+# SYNC STATUS: VERIFIED 2026-12-24 — Gemini audit cross-checked all 32
+# entries (30 unique Target Buy Zones) against the 4 live Google Sheets,
+# 100% match. 32 radar entries, 30 unique
 # tickers (ETN and MSFT appear in two radars each at the same level).
 radars:
   ai_infrastructure:

@@ -1,0 +1,44 @@
+# Entity name mapping for Phase 2 feeds (auditable surface for Gemini).
+# Matching is exact/normalized-name only: a source record matches a ticker
+# only when its vendor/provider/sponsor name equals (KEV, FedRAMP) or
+# contains (ClinicalTrials lead sponsor, openFDA) one of the names below
+# after case/punctuation normalization. No fuzzy matching.
+# Universe closed as named in the Phase 2 ticket (no "etc.").
+# ROCHE is name-only (no US ticker); entity_ticker is emitted as "ROCHE".
+# IAM = Iambic Therapeutics (Nasdaq: IAM). RXRX includes Exscientia
+# (wholly owned subsidiary, seen as ClinicalTrials lead sponsor).
+# ROCHE includes Genentech (Roche subsidiary) as an explicit sponsor name.
+cyber:
+  PANW: {name: "Palo Alto Networks", kev_vendor_names: ["Palo Alto Networks"], fedramp_provider_names: ["Palo Alto Networks, Inc."]}
+  CRWD: {name: "CrowdStrike", kev_vendor_names: ["CrowdStrike"], fedramp_provider_names: ["CrowdStrike, Inc."]}
+  FTNT: {name: "Fortinet", kev_vendor_names: ["Fortinet"], fedramp_provider_names: ["Fortinet", "Fortinet, Inc."]}
+  NET: {name: "Cloudflare", kev_vendor_names: ["Cloudflare"], fedramp_provider_names: ["Cloudflare"]}
+  OKTA: {name: "Okta", kev_vendor_names: ["Okta"], fedramp_provider_names: ["Okta"]}
+  RBRK: {name: "Rubrik", kev_vendor_names: ["Rubrik"], fedramp_provider_names: ["Rubrik"]}
+  DDOG: {name: "Datadog", kev_vendor_names: ["Datadog"], fedramp_provider_names: ["Datadog, Inc."]}
+  MSFT: {name: "Microsoft", kev_vendor_names: ["Microsoft"], fedramp_provider_names: ["Microsoft"]}
+  NOW: {name: "ServiceNow", kev_vendor_names: ["ServiceNow"], fedramp_provider_names: ["ServiceNow"]}
+  ZS: {name: "Zscaler", kev_vendor_names: ["Zscaler"], fedramp_provider_names: ["Zscaler, Inc."]}
+  S: {name: "SentinelOne", kev_vendor_names: ["SentinelOne"], fedramp_provider_names: ["SentinelOne"]}
+  CHKP: {name: "Check Point", kev_vendor_names: ["Check Point"], fedramp_provider_names: ["Check Point Software Technologies, Inc."]}
+  CSCO: {name: "Cisco", kev_vendor_names: ["Cisco"], fedramp_provider_names: ["Cisco", "Cisco AppDynamics", "Cisco Systems Inc.", "Cisco Systems, Inc.", "Duo Security (a Cisco Company)"]}
+  CYBR: {name: "CyberArk", kev_vendor_names: ["CyberArk"], fedramp_provider_names: ["CyberArk", "CyberArk Software Ltd."]}
+  RPD: {name: "Rapid7", kev_vendor_names: ["Rapid7"], fedramp_provider_names: ["Rapid7"]}
+biopharma:
+  GENB: {name: "Generate Biomedicines", clinicaltrials_sponsor_names: ["Generate Biomedicines"], openfda_search_terms: ["GENERATE BIOMEDICINES"]}
+  IAM: {name: "Iambic Therapeutics", clinicaltrials_sponsor_names: ["Iambic"], openfda_search_terms: ["IAMBIC"]}
+  RXRX: {name: "Recursion Pharmaceuticals", clinicaltrials_sponsor_names: ["Recursion", "Exscientia"], openfda_search_terms: ["RECURSION", "EXSCIENTIA"]}
+  SDGR: {name: "Schrodinger", clinicaltrials_sponsor_names: ["Schrodinger", "Schrödinger"], openfda_search_terms: ["SCHRODINGER"]}
+  ABCL: {name: "AbCellera Biologics", clinicaltrials_sponsor_names: ["AbCellera"], openfda_search_terms: ["ABCELLERA"]}
+  ABSI: {name: "Absci", clinicaltrials_sponsor_names: ["Absci"], openfda_search_terms: ["ABSCI"]}
+  RLAY: {name: "Relay Therapeutics", clinicaltrials_sponsor_names: ["Relay Therapeutics"], openfda_search_terms: ["RELAY THERAPEUTICS"]}
+  TEM: {name: "Tempus AI", clinicaltrials_sponsor_names: ["Tempus"], openfda_search_terms: ["TEMPUS"]}
+  TXG: {name: "10x Genomics", clinicaltrials_sponsor_names: ["10x Genomics"], openfda_search_terms: ["10X GENOMICS"]}
+  TWST: {name: "Twist Bioscience", clinicaltrials_sponsor_names: ["Twist Bioscience"], openfda_search_terms: ["TWIST BIOSCIENCE"]}
+  NVO: {name: "Novo Nordisk", clinicaltrials_sponsor_names: ["Novo Nordisk"], openfda_search_terms: ["NOVO NORDISK"]}
+  LLY: {name: "Eli Lilly", clinicaltrials_sponsor_names: ["Eli Lilly"], openfda_search_terms: ["LILLY"]}
+  AZN: {name: "AstraZeneca", clinicaltrials_sponsor_names: ["AstraZeneca"], openfda_search_terms: ["ASTRAZENECA"]}
+  ROCHE: {name: "Roche", clinicaltrials_sponsor_names: ["Hoffmann-La Roche", "Genentech"], openfda_search_terms: ["HOFFMANN-LA ROCHE", "GENENTECH"]}
+  SNY: {name: "Sanofi", clinicaltrials_sponsor_names: ["Sanofi"], openfda_search_terms: ["SANOFI"]}
+  MRK: {name: "Merck", clinicaltrials_sponsor_names: ["Merck Sharp", "Merck & Co"], openfda_search_terms: ["MERCK SHARP", "MERCK & CO"]}
+  PFE: {name: "Pfizer", clinicaltrials_sponsor_names: ["Pfizer"], openfda_search_terms: ["PFIZER"]}
