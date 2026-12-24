@@ -123,8 +123,10 @@ def fetch_item_105(client, entities, prior_urls=None, fetched_at_utc=None):
     Later: emit only URLs not in prior state."""
     ciks = fetch_ticker_ciks(client)
     packets, current_urls, errors, checked = [], [], [], []
-    for ticker in entities:
-        cik = ciks.get(ticker)
+    for ticker, cfg in entities.items():
+        # cfg cik override: delisted tickers (CYBR) drop out of SEC
+        # company_tickers but submissions by CIK still work.
+        cik = (cfg or {}).get("cik") or ciks.get(ticker)
         if not cik:
             errors.append(f"{ticker}: no CIK in SEC company_tickers")
             continue

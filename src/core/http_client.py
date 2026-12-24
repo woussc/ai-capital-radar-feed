@@ -29,7 +29,7 @@ def _maybe_gunzip(headers: dict, body: bytes) -> bytes:
     for key, value in (headers or {}).items():
         if key.lower() == "content-encoding":
             encoding = str(value).lower()
-    if "gzip" in encoding and body[:2] == b"\x1f\x8b":
+    if body[:2] == b"\x1f\x8b" and ("gzip" in encoding or not encoding):
         return gzip.decompress(body)
     return body
 
@@ -100,10 +100,13 @@ class HttpClient:
                 self.telemetry["cache_hits"] += 1
                 return Response(200, cached[2], resp_headers, from_cache=True)
             if status == 200:
+                body = _maybe_gunzip(resp_headers, body)
+                # Cache the decompressed body: a 304 returns it verbatim,
+                # and caching raw gzip broke the second fetch of the same
+                # URL in one run (company_tickers, Phase 4 pre-baseline).
                 self._cache[url] = (resp_headers.get("ETag"),
                                     resp_headers.get("Last-Modified"), body)
-                return Response(200, _maybe_gunzip(resp_headers, body),
-                                resp_headers)
+                return Response(200, body, resp_headers)
             if status is not None:
                 self.telemetry["non_200"] += 1
                 if status == 429:

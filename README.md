@@ -96,9 +96,52 @@ sending anywhere, no secrets committed. Macro/central-bank work stays in
   Set `SEC_USER_AGENT="<project> <contact email>"` in the environment /
   Phase 4 Actions variables; no contact address is committed.
 
-## Later phases
+## Phase 4 (scheduled ingest + Sunday rollup)
 
-Phase 4: scheduled ingest workflows, shadow runs, cutover.
+- `.github/workflows/weekday_ingest.yml` — Mon-Fri 07:30 & 20:30 SGT
+  (cron `30 23 * * 0-4` and `30 12 * * 1-5` UTC) + `workflow_dispatch`
+  with optional `radar` filter
+  (`all|ai_infra|ai_energy|ai_cyber|ai_biopharma`). Runs all 4 feed
+  modules in normal mode (seen-hash dedupe exercised) plus
+  `build_briefs.py --fetch-prices` (buy-zone price alerts).
+- `.github/workflows/sunday_rollup.yml` — Sun 20:30 SGT
+  (cron `30 12 * * 0` UTC) + `workflow_dispatch`. Runs `src/rollup.py`:
+  7-day deltas from each radar's `deltas.jsonl`, IN BUY ZONE / NEAR
+  ZONE proximity across the 30 priority tickers, and latest-snapshot
+  feed health (DEGRADED / 429 counts) into
+  `data/sunday_redteam/weekly_digest.md` + `weekly_snapshot.json`.
+  Price-fetch failure is a health note with NO DATA rows, never a
+  guessed price.
+- Both workflows: `permissions: contents: write`, concurrency group
+  `radar-ingest` (queue, never cancel in progress),
+  `timeout-minutes: 30`, bot identity `github-actions[bot]`.
+  Schedules go live as soon as the workflow files land on `main`.
+- Semantic-diff commit gating (`src/semantic_diff.py`): every run
+  rewrites timestamps/telemetry, so workflows commit `data/` with
+  `[skip ci]` only when packets, health, or prior state changed after
+  stripping volatile fields (`generated_at_utc`, `fetched_at_utc`,
+  `updated_at_utc`, `http_telemetry`).
+- Health gate: after the state commit, `weekday_ingest` runs
+  `python -m src.semantic_diff --health-gate`, which fails the run
+  (red) if any feed failed beyond the documented expected fallbacks —
+  `eia_860m` DEGRADED (xlsx bot wall, index-only) and `biorxiv`
+  partial category failure (some categories scanned OK). State is
+  committed first so a red run never loses it.
+- Secret: `SEC_USER_AGENT` (Actions secret, email-shaped contact
+  required by SEC fair access; value never committed). `EIA_API_KEY`
+  is not provisioned — no code reads it; EIA-860M falls back to
+  release-index detection with DEGRADED health.
+- Pre-baseline: SEC 8-K Item 1.05 and bioRxiv state were completed
+  locally in normal mode before shadow runs, so shadow Run #1 does
+  not burst baseline-completion packets.
+- Shadow protocol: dispatch `weekday_ingest` twice and
+  `sunday_rollup` once; verify all 4 `latest_snapshot.json` +
+  `weekly_digest.md` on `main`, `feeds_failed` only documented
+  fallbacks, zero duplicate delta hashes on Run #2, and all 30 buy
+  zones evaluating. Then route to Gemini; cutover of the Gemini
+  scheduled radars to GitHub-first is the Gemini audit + SHUAI
+  approval gate, not automatic on shadow success.
+- Zero email-sending code; zero LLM calls in Actions.
 
 ## Run
 
@@ -108,4 +151,7 @@ python -m pytest tests/ -q
 python -m src.build_briefs            # offline, NO DATA rows
 python -m src.build_briefs --fetch-prices
 python -m src.run_feeds --radar all --dry-run   # live fetch, writes snapshots
+python -m src.run_feeds --radar all             # normal: marks seen hashes
+python -m src.rollup                            # Sunday weekly digest
+python -m src.semantic_diff --health-gate       # unexpected feed failures?
 ```

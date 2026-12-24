@@ -22,7 +22,7 @@ cyber:
   S: {name: "SentinelOne", kev_vendor_names: ["SentinelOne"], fedramp_provider_names: ["SentinelOne"]}
   CHKP: {name: "Check Point", kev_vendor_names: ["Check Point"], fedramp_provider_names: ["Check Point Software Technologies, Inc."]}
   CSCO: {name: "Cisco", kev_vendor_names: ["Cisco"], fedramp_provider_names: ["Cisco", "Cisco AppDynamics", "Cisco Systems Inc.", "Cisco Systems, Inc.", "Duo Security (a Cisco Company)"]}
-  CYBR: {name: "CyberArk", kev_vendor_names: ["CyberArk"], fedramp_provider_names: ["CyberArk", "CyberArk Software Ltd."]}
+  CYBR: {name: "CyberArk", cik: "0001598110", kev_vendor_names: ["CyberArk"], fedramp_provider_names: ["CyberArk", "CyberArk Software Ltd."]}  # cik override: delisted, absent from SEC company_tickers (verified 2026-12-24)
   RPD: {name: "Rapid7", kev_vendor_names: ["Rapid7"], fedramp_provider_names: ["Rapid7"]}
 biopharma:
   GENB: {name: "Generate Biomedicines", clinicaltrials_sponsor_names: ["Generate Biomedicines"], openfda_search_terms: ["GENERATE BIOMEDICINES"]}

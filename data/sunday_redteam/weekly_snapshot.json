@@ -1,0 +1,1052 @@
+{
+  "generated_at_utc": "2026-12-24T03:47:05.006290+00:00",
+  "window_days": 7,
+  "window_start_utc": "2026-12-17T03:47:05.006290+00:00",
+  "delta_count": 31,
+  "duplicate_delta_hashes_in_window": 0,
+  "deltas_by_radar": {
+    "ai_biopharma": 16,
+    "ai_cybersecurity": 12,
+    "ai_energy_grid": 2,
+    "ai_infrastructure": 1
+  },
+  "deltas_by_source_type": {
+    "biorxiv_tier4_preprint": 16,
+    "cisa_kev_p0_candidate": 11,
+    "ferc_issuance_p0_candidate": 2,
+    "sec_8k_item105_p0_candidate": 1,
+    "tsmc_monthly_revenue_p0_candidate": 1
+  },
+  "deltas_by_severity": {
+    "high": 15,
+    "low": 16
+  },
+  "packets": [
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "CSCO",
+      "event_date": "2026-12-16",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "verbatim_excerpt": "CVE-2026-131524 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Due date: 2026-12-19",
+      "delta_hash": "2c3076033f8607491223c575982bc1f8ff1c319af1d70682b7baa2fe12b004e3",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "CSCO",
+      "event_date": "2026-12-09",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "verbatim_excerpt": "CVE-2026-131530 Cisco Secure Email Gateway: Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system. Due date: 2026-12-12",
+      "delta_hash": "d65ddcc8bc834f0aec9936b7e489ec2b36615ba39f7b7d9a3b0b3884fa1f069a",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "FTNT",
+      "event_date": "2026-12-16",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "verbatim_excerpt": "CVE-2026-142383 Fortinet FortiWeb: Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Due date: 2026-12-19",
+      "delta_hash": "eb61d6476288b8ddca59dfdd9b81ef4e9892609e43411390c04dbe2e5c67939c",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "FTNT",
+      "event_date": "2026-12-10",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "verbatim_excerpt": "CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Due date: 2026-12-13",
+      "delta_hash": "4735fe7a3dc07471148ef49fb741693b4c8ef2e0dd05beae87c20ba25abec910",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "MSFT",
+      "event_date": "2026-12-16",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "verbatim_excerpt": "CVE-2026-145705 Microsoft Windows: Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Due date: 2026-12-19",
+      "delta_hash": "c3b3c4e645e44b2395d00f24b5a747180dd240357341b119ed030e014724bf0d",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "MSFT",
+      "event_date": "2026-12-10",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "verbatim_excerpt": "CVE-2026-105519 Microsoft Windows: Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint. Due date: 2026-12-13",
+      "delta_hash": "c36d0bbbd36db4e47df8cb1fe1383f7545ce9e711b7ad4eb40ce13805d66e293",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "MSFT",
+      "event_date": "2026-12-09",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "verbatim_excerpt": "CVE-2026-142748 Microsoft .NET Framework: Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Due date: 2026-12-12",
+      "delta_hash": "6c6226d1220bce89ff325e91d07237a0aad139e6fcbe25882e62c5b3714f9a9f",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "MSFT",
+      "event_date": "2026-12-07",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "verbatim_excerpt": "CVE-2026-145693 Microsoft Exchange Server: Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. Due date: 2026-12-10",
+      "delta_hash": "62711aa5d7ef402ceead0be371bf9628c584cad6502256de77c008eba148eebf",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "MSFT",
+      "event_date": "2026-12-04",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "verbatim_excerpt": "CVE-2026-139934 Microsoft Azure API Management (APIM): Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Due date: 2026-12-07",
+      "delta_hash": "15b11a90c697fa82c3fb269114f6185b4b5d627a888d318fc11f4e8a1adfd05b",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "NOW",
+      "event_date": "2026-12-22",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "verbatim_excerpt": "CVE-2026-138442 ServiceNow ServiceNow AI Platform: ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Due date: 2026-12-25",
+      "delta_hash": "f8051df05154ae595bd0c5e088cc9e12f9a3fc01b9679bcf4ca71fdce25495ec",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "cisa_kev_p0_candidate",
+      "entity_ticker": "PANW",
+      "event_date": "2026-12-10",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "verbatim_excerpt": "CVE-2026-0342 Palo Alto Networks PAN-OS: Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. Due date: 2026-12-24",
+      "delta_hash": "5378b74d4dcd10993197fc51ea0efe17d92ee8480c92ef38a281f86817ec069d",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T02:07:19.839750+00:00"
+    },
+    {
+      "radar": "ai_energy_grid",
+      "source_type": "ferc_issuance_p0_candidate",
+      "entity_ticker": "FERC_EL25_49",
+      "event_date": "2026-12-17",
+      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
+      "verbatim_excerpt": "FERC Issuance 20261217-3080 in EL25-49 family (EL25-49-003, EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001, ER26-1088-001, ER26-1088-002), filed 2026-12-17: Order on Rehearing, Clarification, and Compliance Filing re Constellation Energy Generation, LLC v. PJM Interconnection, L.L.C. et al. under EL25-49 et al. [Order/Opinion/Commission Order/Opinion]",
+      "delta_hash": "c04be6ee9ae941e7c290ec8f36d12b31f5a12ded07ed6a1cae08597488b6151f",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:23:42.970512+00:00"
+    },
+    {
+      "radar": "ai_energy_grid",
+      "source_type": "ferc_issuance_p0_candidate",
+      "entity_ticker": "FERC_EL27_21",
+      "event_date": "2026-12-03",
+      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
+      "verbatim_excerpt": "FERC Issuance 20261203-3090 in EL27-21 family (EL27-21-000), filed 2026-12-03: Notice Establishing Comment Period re The Office of the Ohio Consumers\u2019 Counsel, et al. v. PJM Interconnection, L.L.C. under EL27-21. [Notice/Formal Notice]",
+      "delta_hash": "819b3c9aa1cda495f5d4dcef2fc388e281cc603495f71cb4f862beaf91ad354a",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:23:42.970512+00:00"
+    },
+    {
+      "radar": "ai_infrastructure",
+      "source_type": "tsmc_monthly_revenue_p0_candidate",
+      "entity_ticker": "TSM",
+      "event_date": "2026-12-10",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+      "verbatim_excerpt": "TSMC 2026-11 revenue NT$561.91 billion, MoM -4.3%, YoY +63.5% (SEC 6-K 0001046179-26-000870 filed 2026-12-10)",
+      "delta_hash": "adbd9018033905faab5375fbe4cfc7df3ef5d82ad15ad28ea1f75ceac58a0309",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:25:32.742583+00:00"
+    },
+    {
+      "radar": "ai_cybersecurity",
+      "source_type": "sec_8k_item105_p0_candidate",
+      "entity_ticker": "MSFT",
+      "event_date": "2024-01-19",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm",
+      "verbatim_excerpt": "Form 8-K filed 2024-01-19; Items: 1.05,7.01,9.01; 8-K",
+      "delta_hash": "8f352b49228c0db1519158e92f8749f4dfb01277d893fb61c0daa22e9847b4b0",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:39:36.600214+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-17",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774483",
+      "verbatim_excerpt": "bioRxiv preprint: Protein language model enables metagenomic-scale reconstruction of viral structural evolution",
+      "delta_hash": "22e515d2a0405f959c5f53098ba67bf10c3bb9a4283988b8dce27eb5ac16de00",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-17",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774244",
+      "verbatim_excerpt": "bioRxiv preprint: Interpretable Antimicrobial Peptide Activity Prediction for E. coli Using Contrastive Regression and Sparse Autoencoders",
+      "delta_hash": "e4090d42811925c253c766ce59c43430293a4918b79177dcc4f596fe5761f95b",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-18",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772873",
+      "verbatim_excerpt": "bioRxiv preprint: TmBench: Assessing protein language models for predicting protein thermal stability",
+      "delta_hash": "eb6e61350d8a4086e7c205cd168d822bf80de95e5052f4f497d4dfbe361d043a",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-18",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.30.755672",
+      "verbatim_excerpt": "bioRxiv preprint: Flock: A Negative-Enriched Protein-Protein Interaction Dataset",
+      "delta_hash": "ee808749ba041e439151caf3a00846d8de48406075dbf920f4f8cac34c880120",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-20",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.26.720921",
+      "verbatim_excerpt": "bioRxiv preprint: Critical evaluation of foundation models for protein discovery",
+      "delta_hash": "e6c13e28712e0c470ba1d29bdf2043562bc2145d25760c8c9d1dd7692919290b",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771801",
+      "verbatim_excerpt": "bioRxiv preprint: Trimming antigen space for T cell receptors through conditional peptide generation",
+      "delta_hash": "6def163b68c8b3f934cda77db038cd001fac16642beaab9c4c42933f38b9e7a2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770035",
+      "verbatim_excerpt": "bioRxiv preprint: Accelerating open-source biomolecular models with Claude",
+      "delta_hash": "a0b300c0f9ff9148a463c329ae08bb51ae8bafbddefc518fb2e15352981668ae",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757593",
+      "verbatim_excerpt": "bioRxiv preprint: Constructed Negatives Shape the Evaluation of Sequence-Based Protein--Protein Interaction Models",
+      "delta_hash": "92b0e5759e840d11ca92bdde711f894b51bee5607114eb443c1fa24157b36e6c",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775322",
+      "verbatim_excerpt": "bioRxiv preprint: Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog",
+      "delta_hash": "6c42004269791ebbd4fd15347b56acb31b65ba507fea6eaa720bc698cbef104f",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794",
+      "verbatim_excerpt": "bioRxiv preprint: Generative AI models imprint signatures on protein sequences",
+      "delta_hash": "b260c543fc7760152a0e6ad82a33997881eaaa2096bf3b973346536b32c22d87",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775253",
+      "verbatim_excerpt": "bioRxiv preprint: Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
+      "delta_hash": "19675c35595ae43cffa216deb9b17e98d1e2570f65f5144b193b830f8650dd20",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-22",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.23.753106",
+      "verbatim_excerpt": "bioRxiv preprint: Protein Language Models: Learning From Evolution, Designing Beyond It",
+      "delta_hash": "71e2b1972c26b380c199d8b766bbe8681e47c6921162acad94ff17b0135e27fd",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-22",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774151",
+      "verbatim_excerpt": "bioRxiv preprint: Pooling and layer choice in protein language models: a case study on homology",
+      "delta_hash": "ea57fa5ea6fa52713f705063fae3f8b3815011ee384ca0d4ffbb3744906b7466",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-22",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.23.719915",
+      "verbatim_excerpt": "bioRxiv preprint: Additive baselines furnish no evidence for epistasis learning by MULTI-evolve",
+      "delta_hash": "3c9a69d29a78dd8f9ad35587f440d16851a27efcc95ffd8d14e05901267023da",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "SDGR",
+      "event_date": "2026-12-21",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774087",
+      "verbatim_excerpt": "bioRxiv preprint: In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model",
+      "delta_hash": "67445e18ae732ab54a0aa2a3c335bfd1fa41b3bbbbb5b49a59a0186dda1c34c2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "SDGR",
+      "event_date": "2026-12-23",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775627",
+      "verbatim_excerpt": "bioRxiv preprint: SCOPE: A generative model for decoding cellular evolution from unpaired single-cell transcriptomic snapshots via Schro\u0308dinger Bridge",
+      "delta_hash": "4b952cf5158cea5ce3a8847defbef48c7dc6ea51715111d3d8b41d6aecbcddb1",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T03:39:50.251422+00:00"
+    }
+  ],
+  "buy_zone_rows": [
+    {
+      "ticker": "HUBB",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 432.30999755859375,
+      "target": 405.0,
+      "status": "Above Target",
+      "distance_pct": 6.74
+    },
+    {
+      "ticker": "NVO",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 39.279998779296875,
+      "target": 36.5,
+      "status": "Above Target",
+      "distance_pct": 7.62
+    },
+    {
+      "ticker": "ETN",
+      "radars": [
+        "ai_energy_grid",
+        "ai_infrastructure"
+      ],
+      "close": 335.8900146484375,
+      "target": 305.0,
+      "status": "Above Target",
+      "distance_pct": 10.13
+    },
+    {
+      "ticker": "VRT",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 181.7100067138672,
+      "target": 165.0,
+      "status": "Above Target",
+      "distance_pct": 10.13
+    },
+    {
+      "ticker": "MSFT",
+      "radars": [
+        "ai_cybersecurity",
+        "ai_infrastructure"
+      ],
+      "close": 460.2099914550781,
+      "target": 415.0,
+      "status": "Above Target",
+      "distance_pct": 10.89
+    },
+    {
+      "ticker": "TSM",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 349.8500061035156,
+      "target": 315.0,
+      "status": "Above Target",
+      "distance_pct": 11.06
+    },
+    {
+      "ticker": "VST",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 148.22000122070312,
+      "target": 132.0,
+      "status": "Above Target",
+      "distance_pct": 12.29
+    },
+    {
+      "ticker": "KLAC",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 140.57000732421875,
+      "target": 125.0,
+      "status": "Above Target",
+      "distance_pct": 12.46
+    },
+    {
+      "ticker": "NVDA",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 140.80999755859375,
+      "target": 125.0,
+      "status": "Above Target",
+      "distance_pct": 12.65
+    },
+    {
+      "ticker": "GEV",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 799.2000122070312,
+      "target": 700.0,
+      "status": "Above Target",
+      "distance_pct": 14.17
+    },
+    {
+      "ticker": "CEG",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 279.80999755859375,
+      "target": 245.0,
+      "status": "Above Target",
+      "distance_pct": 14.21
+    },
+    {
+      "ticker": "DDOG",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 196.4499969482422,
+      "target": 170.0,
+      "status": "Above Target",
+      "distance_pct": 15.56
+    },
+    {
+      "ticker": "ASML",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 1365.010009765625,
+      "target": 1180.0,
+      "status": "Above Target",
+      "distance_pct": 15.68
+    },
+    {
+      "ticker": "TMO",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 719.780029296875,
+      "target": 620.0,
+      "status": "Above Target",
+      "distance_pct": 16.09
+    },
+    {
+      "ticker": "CCJ",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 67.69999694824219,
+      "target": 58.0,
+      "status": "Above Target",
+      "distance_pct": 16.72
+    },
+    {
+      "ticker": "PWR",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 664.8499755859375,
+      "target": 560.0,
+      "status": "Above Target",
+      "distance_pct": 18.72
+    },
+    {
+      "ticker": "TLN",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 421.489990234375,
+      "target": 355.0,
+      "status": "Above Target",
+      "distance_pct": 18.73
+    },
+    {
+      "ticker": "AVGO",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 399.6499938964844,
+      "target": 335.0,
+      "status": "Above Target",
+      "distance_pct": 19.3
+    },
+    {
+      "ticker": "PANW",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 492.8800048828125,
+      "target": 410.0,
+      "status": "Above Target",
+      "distance_pct": 20.21
+    },
+    {
+      "ticker": "RBRK",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 140.3699951171875,
+      "target": 115.0,
+      "status": "Above Target",
+      "distance_pct": 22.06
+    },
+    {
+      "ticker": "OKTA",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 225.9499969482422,
+      "target": 185.0,
+      "status": "Above Target",
+      "distance_pct": 22.14
+    },
+    {
+      "ticker": "ANET",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 226.3000030517578,
+      "target": 185.0,
+      "status": "Above Target",
+      "distance_pct": 22.32
+    },
+    {
+      "ticker": "NET",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 388.5899963378906,
+      "target": 315.0,
+      "status": "Above Target",
+      "distance_pct": 23.36
+    },
+    {
+      "ticker": "CRWD",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 253.4600067138672,
+      "target": 205.0,
+      "status": "Above Target",
+      "distance_pct": 23.64
+    },
+    {
+      "ticker": "FTNT",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 199.41000366210938,
+      "target": 160.0,
+      "status": "Above Target",
+      "distance_pct": 24.63
+    },
+    {
+      "ticker": "GENB",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 12.25,
+      "target": 9.0,
+      "status": "Above Target",
+      "distance_pct": 36.11
+    },
+    {
+      "ticker": "TWST",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 126.08000183105469,
+      "target": 90.0,
+      "status": "Above Target",
+      "distance_pct": 40.09
+    },
+    {
+      "ticker": "TEM",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 68.2699966430664,
+      "target": 48.0,
+      "status": "Above Target",
+      "distance_pct": 42.23
+    },
+    {
+      "ticker": "TXG",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 69.06999969482422,
+      "target": 45.0,
+      "status": "Above Target",
+      "distance_pct": 53.49
+    },
+    {
+      "ticker": "IAM",
+      "radars": [
+        "ai_biopharma"
+      ],
+      "close": 20.350000381469727,
+      "target": 11.0,
+      "status": "Above Target",
+      "distance_pct": 85.0
+    }
+  ],
+  "buy_zone_summary": {
+    "Above Target": 30
+  },
+  "price_health_note": null,
+  "feed_health_latest_snapshot": {
+    "ai_cybersecurity": {
+      "feeds_ok": [
+        "cisa_kev",
+        "sec_8k_item105",
+        "mitre_stix",
+        "fedramp"
+      ],
+      "feeds_failed": [],
+      "http_429_count": 0,
+      "feed_detail": {
+        "cisa_kev": {
+          "catalog_version": "2026.12.23",
+          "catalog_count": 1867,
+          "tracked_vendor_entries": 562
+        },
+        "sec_8k_item105": {
+          "tickers_checked": [
+            "PANW",
+            "CRWD",
+            "FTNT",
+            "NET",
+            "OKTA",
+            "RBRK",
+            "DDOG",
+            "MSFT",
+            "NOW",
+            "ZS",
+            "S",
+            "CHKP",
+            "CSCO",
+            "CYBR",
+            "RPD"
+          ],
+          "item105_filings_in_recent": 1
+        },
+        "mitre_stix": {
+          "latest_tag": "v20.2",
+          "published_at": "2026-12-23T18:08:41Z"
+        },
+        "fedramp": {
+          "data_last_change": "2026-11-16T02:27:34.883Z",
+          "tracked_products": 33,
+          "tracked_products_by_ticker": {
+            "CHKP": 1,
+            "CSCO": 9,
+            "NET": 1,
+            "CRWD": 2,
+            "DDOG": 1,
+            "MSFT": 5,
+            "OKTA": 2,
+            "PANW": 4,
+            "RPD": 1,
+            "RBRK": 1,
+            "S": 1,
+            "NOW": 1,
+            "ZS": 4
+          },
+          "tickers_with_no_products": [
+            "FTNT",
+            "CYBR"
+          ]
+        }
+      },
+      "http_telemetry": {
+        "non_200": 0,
+        "requests": 19,
+        "cache_hits": 0,
+        "retries": 0,
+        "http_429_count": 0
+      }
+    },
+    "ai_biopharma": {
+      "feeds_ok": [
+        "clinicaltrials",
+        "openfda",
+        "pubmed"
+      ],
+      "feeds_failed": [
+        {
+          "feed": "biorxiv",
+          "error": "genomics: bioRxiv genomics: HTTP 500"
+        }
+      ],
+      "http_429_count": 0,
+      "feed_detail": {
+        "clinicaltrials": {
+          "tracked_studies": 18835,
+          "studies_by_ticker": {
+            "GENB": 6,
+            "IAM": 2,
+            "RXRX": 14,
+            "SDGR": 3,
+            "ABCL": 2,
+            "LLY": 2147,
+            "ABSI": 1,
+            "RLAY": 5,
+            "TEM": 14,
+            "NVO": 1448,
+            "PFE": 4266,
+            "AZN": 3520,
+            "MRK": 2421,
+            "SNY": 2350,
+            "ROCHE": 2636
+          },
+          "truncated_sponsor_queries": [
+            "PFE/Pfizer"
+          ]
+        },
+        "openfda": {
+          "tracked_records_in_lookback": 961,
+          "lookback_days": 365
+        },
+        "biorxiv": {
+          "papers_scanned": 282,
+          "matched_in_lookback": 18,
+          "categories": [
+            "bioinformatics",
+            "genomics",
+            "molecular_biology"
+          ]
+        },
+        "pubmed": {
+          "matched_in_lookback": 100,
+          "query_count": "1021"
+        }
+      },
+      "http_telemetry": {
+        "non_200": 43,
+        "requests": 124,
+        "cache_hits": 0,
+        "retries": 10,
+        "http_429_count": 0
+      }
+    },
+    "ai_energy_grid": {
+      "feeds_ok": [
+        "ferc_elibrary",
+        "nrc_smr",
+        "pjm_queue",
+        "ercot_queue"
+      ],
+      "feeds_failed": [
+        {
+          "feed": "eia_860m",
+          "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+        }
+      ],
+      "http_429_count": 0,
+      "feed_detail": {
+        "ferc_elibrary": {
+          "dockets": {
+            "RM26-4": {
+              "total_hits": 453,
+              "pages_fetched": 3,
+              "truncated": true
+            },
+            "EL25-49": {
+              "total_hits": 327,
+              "pages_fetched": 3,
+              "truncated": true
+            },
+            "EL27-21": {
+              "total_hits": 56,
+              "pages_fetched": 1,
+              "truncated": false
+            }
+          },
+          "matched_hits": 656,
+          "successor_dockets_not_tracked": [
+            "EL26-67..EL26-72",
+            "ER27-5xx tariff filings",
+            "ER27-520",
+            "ER27-531"
+          ]
+        },
+        "eia_860m": {
+          "latest_release": "/electricity/data/eia860m/xls/december_generator2026.xlsx",
+          "releases_listed": 138
+        },
+        "nrc_smr": {
+          "vendors_checked": [
+            "SMR",
+            "OKLO",
+            "TERRAPOWER",
+            "KAIROS",
+            "XENERGY"
+          ]
+        },
+        "pjm_queue": {
+          "aggregate": {
+            "project_count": 912,
+            "raw_mw": 218137.14,
+            "firm_backlog_mw": 14611.09,
+            "soft_slot_mw": 203526.05,
+            "haircut_mw": 28357.83,
+            "firm_haircut_mw": 1899.44,
+            "soft_haircut_mw": 26458.39,
+            "raw_mw_by_fuel": {
+              "Biomass": 28.0,
+              "Coal": 57.1,
+              "Fuel Cell": 300.0,
+              "Hydro": 92.33,
+              "Methane": 2.93,
+              "Natural Gas": 87871.76,
+              "Natural Gas,Other,Hybrid": 2064.9,
+              "Nuclear": 19124.0,
+              "Nuclear Fusion": 425.0,
+              "Offshore Wind": 2489.0,
+              "Other": 63.46,
+              "Solar": 25894.42,
+              "Solar,Storage,Hybrid": 8224.35,
+              "Storage": 58015.93,
+              "Wind": 7840.96,
+              "unknown": 5643.0
+            },
+            "raw_mw_by_status": {
+              "Active/Phase 1": 179007.26,
+              "Active/Phase 3": 24518.79,
+              "EP/FINAL AGREEMENT": 9535.04,
+              "EP/Final Agreement": 464.05,
+              "Pending Termination/FINAL AGREEMENT": 375.0,
+              "UC-ISP/FINAL AGREEMENT": 1790.0,
+              "UC/FINAL AGREEMENT": 2367.0,
+              "UC/Final Agreement": 80.0
+            }
+          },
+          "excluded_records": 880,
+          "baseline": false,
+          "scope": "cycle projects only (TC1/TC2/C01 export); serial PlanningQueues.xml not included",
+          "mw_basis": "MWEnergy else MWCapacity else MWO"
+        },
+        "ercot_queue": {
+          "aggregate": {
+            "project_count": 1582,
+            "raw_mw": 430439.69,
+            "firm_backlog_mw": 118697.05,
+            "soft_slot_mw": 311742.64,
+            "haircut_mw": 55957.16,
+            "firm_haircut_mw": 15430.62,
+            "soft_haircut_mw": 40526.54,
+            "raw_mw_by_fuel": {
+              "GAS": 88188.07,
+              "HYD": 79.63,
+              "NUC": 2656.52,
+              "OIL": 151.9,
+              "OTH": 152702.93,
+              "SOL": 140986.25,
+              "WAT": 1232.0,
+              "WIN": 44442.39
+            },
+            "raw_mw_by_status": {
+              "SS Completed, FIS Completed, IA": 47356.94,
+              "SS Completed, FIS Completed, No IA": 20005.08,
+              "SS Completed, FIS Not Started, IA": 1430.49,
+              "SS Completed, FIS Started, IA": 69765.87,
+              "SS Completed, FIS Started, No IA": 266560.23,
+              "SS Started, FIS Started, No IA": 25167.34,
+              "small_gen": 153.74
+            }
+          },
+          "excluded_records": 196,
+          "baseline": false,
+          "report": "GIS_Report_November2026",
+          "doc_id": "1305373207",
+          "mw_basis": "Capacity (MW) as reported; repowering net-change rows <= 0 excluded"
+        }
+      },
+      "http_telemetry": {
+        "non_200": 44,
+        "requests": 145,
+        "cache_hits": 0,
+        "retries": 13,
+        "http_429_count": 0
+      }
+    },
+    "ai_infrastructure": {
+      "feeds_ok": [
+        "tsmc_revenue",
+        "taiwan_mof",
+        "gpu_prices",
+        "edgar_infra"
+      ],
+      "feeds_failed": [],
+      "http_429_count": 0,
+      "feed_detail": {
+        "tsmc_revenue": {
+          "accession": "0001046179-26-000870",
+          "period": "2026-11",
+          "revenue_nt_billion": 561.91,
+          "mom_pct": -4.3,
+          "yoy_pct": 63.5,
+          "investor_page_http_status": 403,
+          "investor_page_note": "bot wall expected; SEC 6-K is the primary route"
+        },
+        "taiwan_mof": {
+          "period": "2026-11",
+          "section16_exports_usd_thousand": 69378690.0,
+          "total_exports_usd_thousand": 78137755.0,
+          "section16_mom_pct": -1.97,
+          "section16_yoy_pct": 42.61,
+          "partners_summed": 5,
+          "hs4_chapter_status": "HS 8542/8471 chapter-level endpoint not verified (customs portal unreachable); HS section 16 proxy used and labelled as such"
+        },
+        "gpu_prices": {
+          "medians": {
+            "H100": {
+              "median_usd_per_gpu_hr": 3.43,
+              "min": 0.79,
+              "max": 12.29,
+              "count": 49
+            },
+            "H200": {
+              "median_usd_per_gpu_hr": 4.31,
+              "min": 0.79,
+              "max": 10.0,
+              "count": 24
+            },
+            "B200": {
+              "median_usd_per_gpu_hr": 7.99,
+              "min": 0.99,
+              "max": 14.38,
+              "count": 27
+            },
+            "GB200": {
+              "median_usd_per_gpu_hr": 16.0,
+              "min": 13.77,
+              "max": 27.04,
+              "count": 3
+            }
+          },
+          "rows": 220,
+          "latest_date_checked": "2026-12-22"
+        },
+        "edgar_infra": {
+          "tickers_checked": [
+            "TSM",
+            "ASML",
+            "KLAC",
+            "NVDA",
+            "AVGO",
+            "ANET",
+            "VRT",
+            "MSFT",
+            "ETN",
+            "CDNS",
+            "IREN",
+            "APLD"
+          ],
+          "skipped_no_edgar": [
+            "IFX",
+            "2454.TW",
+            "005930.KS"
+          ],
+          "missing_concepts": [
+            "TSM:PaymentsToAcquirePropertyPlantAndEquipment HTTP 404",
+            "TSM:OperatingLeaseLiability HTTP 404",
+            "TSM:RevenueRemainingPerformanceObligation HTTP 404",
+            "ASML:PaymentsToAcquirePropertyPlantAndEquipment no USD facts",
+            "ASML:OperatingLeaseLiability no USD facts",
+            "ASML:RevenueRemainingPerformanceObligation no USD facts",
+            "VRT:RevenueRemainingPerformanceObligation HTTP 404"
+          ],
+          "gap": "SPV/debt structure and D&A useful-life filing-text scan not implemented"
+        }
+      },
+      "http_telemetry": {
+        "non_200": 5,
+        "requests": 55,
+        "cache_hits": 0,
+        "retries": 1,
+        "http_429_count": 0
+      }
+    }
+  },
+  "unexpected_feed_failures": [],
+  "http_429_count_latest": 0
+}

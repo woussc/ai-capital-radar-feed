@@ -1,7 +1,7 @@
 {
   "radar": "ai_infrastructure",
-  "generated_at_utc": "2026-12-24T03:25:32.742583+00:00",
-  "baseline_run": true,
+  "generated_at_utc": "2026-12-24T03:45:29.838674+00:00",
+  "baseline_run": false,
   "health": {
     "feeds_ok": [
       "tsmc_revenue",
@@ -94,24 +94,12 @@
     },
     "http_telemetry": {
       "non_200": 5,
-      "requests": 54,
+      "requests": 55,
       "cache_hits": 0,
-      "retries": 0,
+      "retries": 1,
       "http_429_count": 0
     }
   },
-  "packet_count": 1,
-  "packets": [
-    {
-      "radar": "ai_infrastructure",
-      "source_type": "tsmc_monthly_revenue_p0_candidate",
-      "entity_ticker": "TSM",
-      "event_date": "2026-12-10",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-      "verbatim_excerpt": "TSMC 2026-11 revenue NT$561.91 billion, MoM -4.3%, YoY +63.5% (SEC 6-K 0001046179-26-000870 filed 2026-12-10)",
-      "delta_hash": "adbd9018033905faab5375fbe4cfc7df3ef5d82ad15ad28ea1f75ceac58a0309",
-      "severity_hint": "high",
-      "fetched_at_utc": "2026-12-24T03:25:32.742583+00:00"
-    }
-  ]
+  "packet_count": 0,
+  "packets": []
 }

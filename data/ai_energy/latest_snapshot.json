@@ -1,7 +1,7 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-24T03:23:42.970512+00:00",
-  "baseline_run": true,
+  "generated_at_utc": "2026-12-24T03:43:34.376719+00:00",
+  "baseline_run": false,
   "health": {
     "feeds_ok": [
       "ferc_elibrary",
@@ -12,7 +12,7 @@
     "feeds_failed": [
       {
         "feed": "eia_860m",
-        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 56988 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
       }
     ],
     "http_429_count": 0,
@@ -95,7 +95,7 @@
           }
         },
         "excluded_records": 880,
-        "baseline": true,
+        "baseline": false,
         "scope": "cycle projects only (TC1/TC2/C01 export); serial PlanningQueues.xml not included",
         "mw_basis": "MWEnergy else MWCapacity else MWO"
       },
@@ -129,43 +129,20 @@
           }
         },
         "excluded_records": 196,
-        "baseline": true,
+        "baseline": false,
         "report": "GIS_Report_November2026",
         "doc_id": "1305373207",
         "mw_basis": "Capacity (MW) as reported; repowering net-change rows <= 0 excluded"
       }
     },
     "http_telemetry": {
-      "non_200": 1,
-      "requests": 37,
+      "non_200": 44,
+      "requests": 145,
       "cache_hits": 0,
-      "retries": 12,
+      "retries": 13,
       "http_429_count": 0
     }
   },
-  "packet_count": 2,
-  "packets": [
-    {
-      "radar": "ai_energy_grid",
-      "source_type": "ferc_issuance_p0_candidate",
-      "entity_ticker": "FERC_EL25_49",
-      "event_date": "2026-12-17",
-      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
-      "verbatim_excerpt": "FERC Issuance 20261217-3080 in EL25-49 family (EL25-49-003, EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001, ER26-1088-001, ER26-1088-002), filed 2026-12-17: Order on Rehearing, Clarification, and Compliance Filing re Constellation Energy Generation, LLC v. PJM Interconnection, L.L.C. et al. under EL25-49 et al. [Order/Opinion/Commission Order/Opinion]",
-      "delta_hash": "c04be6ee9ae941e7c290ec8f36d12b31f5a12ded07ed6a1cae08597488b6151f",
-      "severity_hint": "high",
-      "fetched_at_utc": "2026-12-24T03:23:42.970512+00:00"
-    },
-    {
-      "radar": "ai_energy_grid",
-      "source_type": "ferc_issuance_p0_candidate",
-      "entity_ticker": "FERC_EL27_21",
-      "event_date": "2026-12-03",
-      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
-      "verbatim_excerpt": "FERC Issuance 20261203-3090 in EL27-21 family (EL27-21-000), filed 2026-12-03: Notice Establishing Comment Period re The Office of the Ohio Consumers\u2019 Counsel, et al. v. PJM Interconnection, L.L.C. under EL27-21. [Notice/Formal Notice]",
-      "delta_hash": "819b3c9aa1cda495f5d4dcef2fc388e281cc603495f71cb4f862beaf91ad354a",
-      "severity_hint": "high",
-      "fetched_at_utc": "2026-12-24T03:23:42.970512+00:00"
-    }
-  ]
+  "packet_count": 0,
+  "packets": []
 }
