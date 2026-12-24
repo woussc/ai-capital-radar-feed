@@ -1,0 +1,117 @@
+{
+  "radar": "ai_infrastructure",
+  "generated_at_utc": "2026-12-24T03:25:32.742583+00:00",
+  "baseline_run": true,
+  "health": {
+    "feeds_ok": [
+      "tsmc_revenue",
+      "taiwan_mof",
+      "gpu_prices",
+      "edgar_infra"
+    ],
+    "feeds_failed": [],
+    "http_429_count": 0,
+    "feed_detail": {
+      "tsmc_revenue": {
+        "accession": "0001046179-26-000870",
+        "period": "2026-11",
+        "revenue_nt_billion": 561.91,
+        "mom_pct": -4.3,
+        "yoy_pct": 63.5,
+        "investor_page_http_status": 403,
+        "investor_page_note": "bot wall expected; SEC 6-K is the primary route"
+      },
+      "taiwan_mof": {
+        "period": "2026-11",
+        "section16_exports_usd_thousand": 69378690.0,
+        "total_exports_usd_thousand": 78137755.0,
+        "section16_mom_pct": -1.97,
+        "section16_yoy_pct": 42.61,
+        "partners_summed": 5,
+        "hs4_chapter_status": "HS 8542/8471 chapter-level endpoint not verified (customs portal unreachable); HS section 16 proxy used and labelled as such"
+      },
+      "gpu_prices": {
+        "medians": {
+          "H100": {
+            "median_usd_per_gpu_hr": 3.43,
+            "min": 0.79,
+            "max": 12.29,
+            "count": 49
+          },
+          "H200": {
+            "median_usd_per_gpu_hr": 4.31,
+            "min": 0.79,
+            "max": 10.0,
+            "count": 24
+          },
+          "B200": {
+            "median_usd_per_gpu_hr": 7.99,
+            "min": 0.99,
+            "max": 14.38,
+            "count": 27
+          },
+          "GB200": {
+            "median_usd_per_gpu_hr": 16.0,
+            "min": 13.77,
+            "max": 27.04,
+            "count": 3
+          }
+        },
+        "rows": 220,
+        "latest_date_checked": "2026-12-22"
+      },
+      "edgar_infra": {
+        "tickers_checked": [
+          "TSM",
+          "ASML",
+          "KLAC",
+          "NVDA",
+          "AVGO",
+          "ANET",
+          "VRT",
+          "MSFT",
+          "ETN",
+          "CDNS",
+          "IREN",
+          "APLD"
+        ],
+        "skipped_no_edgar": [
+          "IFX",
+          "2454.TW",
+          "005930.KS"
+        ],
+        "missing_concepts": [
+          "TSM:PaymentsToAcquirePropertyPlantAndEquipment HTTP 404",
+          "TSM:OperatingLeaseLiability HTTP 404",
+          "TSM:RevenueRemainingPerformanceObligation HTTP 404",
+          "ASML:PaymentsToAcquirePropertyPlantAndEquipment no USD facts",
+          "ASML:OperatingLeaseLiability no USD facts",
+          "ASML:RevenueRemainingPerformanceObligation no USD facts",
+          "VRT:RevenueRemainingPerformanceObligation HTTP 404"
+        ],
+        "gap": "SPV/debt structure and D&A useful-life filing-text scan not implemented"
+      }
+    },
+    "http_telemetry": {
+      "non_200": 5,
+      "requests": 54,
+      "cache_hits": 0,
+      "retries": 0,
+      "http_429_count": 0
+    }
+  },
+  "packet_count": 1,
+  "packets": [
+    {
+      "radar": "ai_infrastructure",
+      "source_type": "tsmc_monthly_revenue_p0_candidate",
+      "entity_ticker": "TSM",
+      "event_date": "2026-12-10",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+      "verbatim_excerpt": "TSMC 2026-11 revenue NT$561.91 billion, MoM -4.3%, YoY +63.5% (SEC 6-K 0001046179-26-000870 filed 2026-12-10)",
+      "delta_hash": "adbd9018033905faab5375fbe4cfc7df3ef5d82ad15ad28ea1f75ceac58a0309",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:25:32.742583+00:00"
+    }
+  ]
+}

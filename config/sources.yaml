@@ -37,6 +37,38 @@ sources:
     esummary_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
     lookback_days: 30
     retmax: 100
+  # Phase 3 sources (verified live 2026-12-24 unless noted).
+  ferc_elibrary:
+    advanced_search_url: "https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
+    dockets: ["RM26-4", "EL25-49", "EL27-21"]
+    backfill_days: 30
+    max_pages_per_docket: 3  # newest 300/docket; truncated flag in health
+    successor_dockets_not_tracked: ["EL26-67..EL26-72", "ER27-5xx", "ER27-520", "ER27-531"]
+  eia_860m:
+    index_url: "https://www.eia.gov/electricity/data/eia860m/"
+    api_key_env: EIA_API_KEY
+  nrc:
+    index_url: "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors"
+  pjm_queue:
+    # Cycle export (TC1/TC2/C01), empty-body POST generates XML.
+    # Serial PlanningQueues.xml not included.
+    export_url: "https://www.pjm.com/m/ProjectTransition/GenerateXMLTransitionProjectsAll"
+  ercot_queue:
+    mis_doc_list_url: "https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=15933"
+    download_url: "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId={doc_id}"
+  tsmc_revenue:
+    cik: 1046179
+    investor_url: "https://investor.tsmc.com/english/monthly-revenue/{year}"
+  taiwan_mof:
+    # HS section x major partners export (data.gov.tw dataset 28573).
+    # Section 16 contains HS 8471/8542; NOT HS4 chapter data.
+    hs_section_url: "https://web02.mof.gov.tw/njswww/webMain.aspx?sys=220&ym=9000&kind=21&type=4&funid=i9901&cycle=41&outmode=12&compmode=00&outkind=1&fldspc=0,1,3,4,&codlst0=11&codspc1=0,20,&utf=1"
+  gpu_prices:
+    csv_url: "https://raw.githubusercontent.com/hundredthrun/gpu-cloud-prices/main/data/gpu_prices.csv"
+    models: ["H100", "H200", "B200", "GB200"]
+  edgar_concepts:
+    concepts: ["PaymentsToAcquirePropertyPlantAndEquipment", "OperatingLeaseLiability", "RevenueRemainingPerformanceObligation"]
+
 # Deterministic preprint/literature capture set (TIER4, never P0).
 # A record matches when a tracked sponsor name (entity_map biopharma name)
 # or one of these keywords appears in title/abstract/authors (bioRxiv) or

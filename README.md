@@ -55,10 +55,50 @@ sending anywhere, no secrets committed. Macro/central-bank work stays in
   Deltas flow from run 2. The 23 secondary AI BioPharma buy zones in the
   Sheet are intentionally not included; the 7 priority zones are intact.
 
+## Phase 3 (AI Energy + AI Infra feeds)
+
+- `src/feeds/ai_energy.py` — FERC eLibrary docket watch (RM26-4,
+  EL25-49, EL27-21, family-wide; Issuance = `ferc_issuance_p0_candidate`,
+  Submittal = medium; successor dockets EL26-67..72 / ER27-5xx noted,
+  not tracked), EIA-860M monthly release index (xlsx download attempted;
+  EIA bot wall lands as explicit DEGRADED health, `EIA_API_KEY` optional),
+  NRC advanced-reactor vendor pages (NuScale/SMR, Oklo, TerraPower,
+  Kairos, X-energy; content-hash + status lines), PJM cycle queue XML
+  (TC1/TC2/C01 export; serial queue not included) and ERCOT GIS workbook
+  (MIS report 15933) via openpyxl — hand-rolled, no gridstatus/pandas.
+- **Hard LBNL 13% haircut**: `haircut_mw = round(raw_mw * 0.13, 2)`
+  through the single `apply_haircut()` choke point, guarded in
+  `tests/test_schema_guards.py`. Provenance: LBNL Queued Up — 13% of
+  capacity requesting interconnection in 2000-2020 reached operation by
+  end-2025; a historical cohort completion rate applied as a deliberate
+  conservative convention to active/unexecuted MW only (withdrawn and
+  operational excluded). Firm = IA executed (ERCOT IA Signed; PJM Final
+  Agreement stage), soft = pre-IA; haircut applied to firm, soft, total.
+  Queue packets are aggregate per ISO per run; per-project state is kept
+  compactly in `state.json`.
+- `src/feeds/ai_infra.py` — TSMC monthly revenue via SEC 6-K
+  (`tsmc_monthly_revenue_p0_candidate`; investor.tsmc.com bot-walled,
+  attempted and health-logged), Taiwan MOF HS-section exports (section
+  16 machinery & electrical contains HS 8471/8542 — section-level proxy,
+  never labelled HS4; chapter endpoint unverified), GPU cloud price
+  medians H100/H200/B200/GB200 (hundredthrun/gpu-cloud-prices,
+  single-maintainer source), EDGAR submissions + XBRL companyconcept
+  deltas (capex / operating lease liability / remaining performance
+  obligation) for infra tickers with CIKs; IFX/2454.TW/005930.KS marked
+  no-EDGAR in `config/entity_map.yaml`. SPV/debt and D&A useful-life
+  filing-text scan is a noted gap.
+- Baseline semantics: first run establishes state, no deltas except
+  FERC Issuance filed in the last 30 days and the latest TSMC revenue
+  month (P0 backfills). Outputs under `data/ai_energy/` and
+  `data/ai_infra/`.
+- SEC EDGAR fair access requires an email-shaped contact in the
+  User-Agent (repo-URL form returns HTTP 403, verified 2026-12-24).
+  Set `SEC_USER_AGENT="<project> <contact email>"` in the environment /
+  Phase 4 Actions variables; no contact address is committed.
+
 ## Later phases
 
-Phase 3: AI Energy + AI Infra feeds. Phase 4: scheduled ingest
-workflows, shadow runs, cutover.
+Phase 4: scheduled ingest workflows, shadow runs, cutover.
 
 ## Run
 

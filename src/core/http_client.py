@@ -5,14 +5,33 @@ declared User-Agent from SEC_USER_AGENT env.
 """
 from __future__ import annotations
 
+import gzip
+import http.client
 import os
 import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
 
-DEFAULT_UA = "ai-capital-radar-feeds (contact: set SEC_USER_AGENT env)"
+# Declared-format default. SEC EDGAR fair access requires an email-shaped
+# contact in the User-Agent and returns HTTP 403 without one (verified
+# 2026-12-24: repo-URL form is rejected). Set SEC_USER_AGENT env to
+# "<project name> <contact email>" for live EDGAR fetches (Phase 4 Actions
+# variable/secret); no contact address is committed to this public repo.
+DEFAULT_UA = "ai-capital-radar-feed (https://github.com/woussc/ai-capital-radar-feed)"
 
+
+
+def _maybe_gunzip(headers: dict, body: bytes) -> bytes:
+    """FERC eLibrary truncates identity-encoded bodies through some
+    proxies (verified 2026-12-24); gzip responses arrive intact."""
+    encoding = ""
+    for key, value in (headers or {}).items():
+        if key.lower() == "content-encoding":
+            encoding = str(value).lower()
+    if "gzip" in encoding and body[:2] == b"\x1f\x8b":
+        return gzip.decompress(body)
+    return body
 
 @dataclass
 class Response:
@@ -27,6 +46,7 @@ class HttpClient:
     max_rps: float = 5.0
     max_retries: int = 3
     backoff_base: float = 0.5
+    timeout: float = 30.0
     user_agent: str = field(
         default_factory=lambda: os.environ.get("SEC_USER_AGENT", DEFAULT_UA))
     _last_request_at: float = 0.0
@@ -48,7 +68,7 @@ class HttpClient:
 
         `opener(request) -> (status, headers, body)` is injectable for tests.
         """
-        headers = {"User-Agent": self.user_agent, "Accept-Encoding": "identity"}
+        headers = {"User-Agent": self.user_agent, "Accept-Encoding": "gzip"}
         cached = self._cache.get(url)
         if cached:
             etag, last_modified, _ = cached
@@ -67,11 +87,12 @@ class HttpClient:
                 else:
                     req = urllib.request.Request(url, headers=headers)
                     try:
-                        with urllib.request.urlopen(req, timeout=30) as r:
+                        with urllib.request.urlopen(req, timeout=self.timeout) as r:
                             status, resp_headers, body = r.status, dict(r.headers), r.read()
                     except urllib.error.HTTPError as e:
                         status, resp_headers, body = e.code, dict(e.headers or {}), e.read()
-            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            except (urllib.error.URLError, TimeoutError, OSError,
+                    http.client.HTTPException) as exc:
                 last_exc = exc
                 status, resp_headers, body = None, {}, b""
 
@@ -81,13 +102,70 @@ class HttpClient:
             if status == 200:
                 self._cache[url] = (resp_headers.get("ETag"),
                                     resp_headers.get("Last-Modified"), body)
-                return Response(200, body, resp_headers)
+                return Response(200, _maybe_gunzip(resp_headers, body),
+                                resp_headers)
             if status is not None:
                 self.telemetry["non_200"] += 1
                 if status == 429:
                     self.telemetry["http_429_count"] += 1
                 if status < 500 and status != 429:
-                    return Response(status, body, resp_headers)
+                    return Response(status, _maybe_gunzip(resp_headers, body),
+                                resp_headers)
+            if attempt < self.max_retries:
+                self.telemetry["retries"] += 1
+                time.sleep(self.backoff_base * (2 ** attempt))
+        if last_exc is not None:
+            raise last_exc
+        return Response(status or 0, body, resp_headers)
+
+
+    def post(self, url: str, data: bytes = b"",
+             content_type: str | None = None, opener=None) -> Response:
+        """POST with the same retry/backoff/telemetry as get().
+
+        Needed for FERC eLibrary AdvancedSearch (JSON body) and the PJM
+        cycle queue XML export (empty-body POST generates the file).
+        `opener(url, headers, data) -> (status, headers, body)` injectable.
+        """
+        headers = {"User-Agent": self.user_agent,
+                   "Accept-Encoding": "gzip"}
+        if content_type:
+            headers["Content-Type"] = content_type
+        last_exc = None
+        status, resp_headers, body = None, {}, b""
+        for attempt in range(self.max_retries + 1):
+            self._throttle()
+            self.telemetry["requests"] += 1
+            try:
+                if opener is not None:
+                    status, resp_headers, body = opener(url, headers, data)
+                else:
+                    req = urllib.request.Request(url, data=data,
+                                                 headers=headers,
+                                                 method="POST")
+                    try:
+                        with urllib.request.urlopen(
+                                req, timeout=self.timeout) as r:
+                            status = r.status
+                            resp_headers, body = dict(r.headers), r.read()
+                    except urllib.error.HTTPError as e:
+                        status = e.code
+                        resp_headers = dict(e.headers or {})
+                        body = e.read()
+            except (urllib.error.URLError, TimeoutError, OSError,
+                    http.client.HTTPException) as exc:
+                last_exc = exc
+                status, resp_headers, body = None, {}, b""
+            if status == 200:
+                return Response(200, _maybe_gunzip(resp_headers, body),
+                                resp_headers)
+            if status is not None:
+                self.telemetry["non_200"] += 1
+                if status == 429:
+                    self.telemetry["http_429_count"] += 1
+                if status < 500 and status != 429:
+                    return Response(status, _maybe_gunzip(resp_headers, body),
+                                resp_headers)
             if attempt < self.max_retries:
                 self.telemetry["retries"] += 1
                 time.sleep(self.backoff_base * (2 ** attempt))

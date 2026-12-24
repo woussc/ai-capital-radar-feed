@@ -1,4 +1,5 @@
-"""Phase 2 feed runner: AI Cyber + AI BioPharma.
+"""Feed runner: AI Cyber + AI BioPharma (Phase 2), AI Energy +
+AI Infra (Phase 3).
 
     python -m src.run_feeds --radar all --dry-run
 
@@ -21,9 +22,13 @@ from src.core.delta_store import DeltaStore
 from src.core.http_client import HttpClient
 from src.core.names import load_entity_map, load_sources
 from src.core.snapshot import ROOT, load_state, write_outputs
-from src.feeds import ai_biopharma, ai_cyber
+from src.feeds import ai_biopharma, ai_cyber, ai_energy, ai_infra
 
-RADARS = ("ai_cybersecurity", "ai_biopharma")
+RADARS = ("ai_cybersecurity", "ai_biopharma",
+          "ai_energy_grid", "ai_infrastructure")
+RADAR_ALIASES = {"ai_cyber": "ai_cybersecurity",
+                 "ai_energy": "ai_energy_grid",
+                 "ai_infra": "ai_infrastructure"}
 
 
 def _run_feed(name, fn, health, packets, new_state):
@@ -76,7 +81,7 @@ def run_radar(radar: str, client: HttpClient, entities_all: dict,
             client, entities,
             prior_products=None if baseline else prior.get("fedramp_products", {}),
             fetched_at_utc=fetched), health, packets, new_state)
-    else:
+    elif radar == "ai_biopharma":
         entities = entities_all["biopharma"]
         ct = src.get("clinicaltrials", {})
         _run_feed("clinicaltrials", lambda: ai_biopharma.fetch_clinicaltrials(
@@ -107,6 +112,59 @@ def run_radar(radar: str, client: HttpClient, entities_all: dict,
             today=today, lookback_days=pm.get("lookback_days", 30),
             retmax=pm.get("retmax", 100), fetched_at_utc=fetched),
             health, packets, new_state)
+    elif radar == "ai_energy_grid":
+        entities = entities_all["energy"]
+        ferc = src.get("ferc_elibrary", {})
+        _run_feed("ferc_elibrary", lambda: ai_energy.fetch_ferc(
+            client, ferc.get("dockets", ["RM26-4", "EL25-49", "EL27-21"]),
+            prior_accessions=None if baseline else set(
+                prior.get("ferc_accessions", [])),
+            today=today, backfill_days=ferc.get("backfill_days", 30),
+            max_pages=ferc.get("max_pages_per_docket", 10),
+            fetched_at_utc=fetched), health, packets, new_state)
+        _run_feed("eia_860m", lambda: ai_energy.fetch_eia_860m(
+            client,
+            prior_latest=None if baseline else prior.get("eia_860m_latest"),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+        _run_feed("nrc_smr", lambda: ai_energy.fetch_nrc(
+            client, entities,
+            prior_pages=None if baseline else prior.get("nrc_pages", {}),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+        _run_feed("pjm_queue", lambda: ai_energy.fetch_pjm_queue(
+            client, prior_state=None if baseline else prior.get("pjm_queue"),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+        _run_feed("ercot_queue", lambda: ai_energy.fetch_ercot_queue(
+            client,
+            prior_state=None if baseline else prior.get("ercot_queue"),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+    else:
+        entities = entities_all["infra"]
+        _run_feed("tsmc_revenue", lambda: ai_infra.fetch_tsmc_revenue(
+            client,
+            prior_accession=None if baseline else prior.get(
+                "tsmc_revenue", {}).get("accession"),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+        _run_feed("taiwan_mof", lambda: ai_infra.fetch_taiwan_mof(
+            client,
+            prior_period=None if baseline else prior.get(
+                "taiwan_mof", {}).get("period"),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+        _run_feed("gpu_prices", lambda: ai_infra.fetch_gpu_prices(
+            client,
+            prior_medians=None if baseline else prior.get(
+                "gpu_price_medians"),
+            today=today, fetched_at_utc=fetched),
+            health, packets, new_state)
+        _run_feed("edgar_infra", lambda: ai_infra.fetch_edgar_infra(
+            client, entities,
+            prior_state=None if baseline else prior,
+            fetched_at_utc=fetched), health, packets, new_state)
 
     # Dedupe within run by delta_hash, stable order.
     seen_hashes, unique = set(), []
@@ -127,17 +185,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--radar", default="all",
                         choices=["all", "ai_cyber", "ai_cybersecurity",
-                                 "ai_biopharma"])
+                                 "ai_biopharma", "ai_energy",
+                                 "ai_energy_grid", "ai_infra",
+                                 "ai_infrastructure"])
     parser.add_argument("--dry-run", action="store_true",
                         help="live fetch + write snapshots; do not mark "
                              "shared DeltaStore seen hashes")
     args = parser.parse_args()
     radars = list(RADARS) if args.radar == "all" else [
-        "ai_cybersecurity" if args.radar == "ai_cyber" else args.radar]
+        RADAR_ALIASES.get(args.radar, args.radar)]
     entities_all = load_entity_map()
     sources_cfg = load_sources()
     keywords = sources_cfg.get("literature_keywords", [])
-    client = HttpClient()
+    client = HttpClient(timeout=120.0)
     store = DeltaStore(ROOT / "data" / "state" / "seen_hashes.json")
     summary = {}
     for radar in radars:

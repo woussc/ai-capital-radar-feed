@@ -76,3 +76,28 @@ def test_alce_packet_requires_evidence_fields():
         bad = {k: v for k, v in good.items() if k != field_name}
         with pytest.raises(AlceSchemaError):
             validate_packet(bad)
+
+
+def test_lbnl_haircut_guard():
+    """Hard gate: ai_energy enforces haircut_mw = round(raw_mw * 0.13, 2)
+    on every unexecuted queue record and never drops haircut_mw."""
+    from src.feeds import ai_energy
+
+    assert ai_energy.HAIRCUT == 0.13
+    for raw in (0, 1, 333.33, 1000, 123456.78):
+        assert ai_energy.apply_haircut(raw) == round(raw * 0.13, 2)
+    record = ai_energy.queue_record("X", "Active", "Solar", 1000,
+                                    firm=True)
+    assert record["haircut_mw"] == 130.0
+    aggregate = ai_energy.aggregate_queue([record])
+    for field_name in ("raw_mw", "firm_backlog_mw", "soft_slot_mw",
+                       "haircut_mw", "firm_haircut_mw",
+                       "soft_haircut_mw"):
+        assert field_name in aggregate, field_name
+    # No other queue-MW multiplier may creep into ai_energy.py: the only
+    # numeric literal multiplied against MW values is HAIRCUT itself.
+    source = (ROOT / "src/feeds/ai_energy.py").read_text(encoding="utf-8")
+    assert "raw_mw) * HAIRCUT" in source or "raw_mw * HAIRCUT" in source
+    for match in re.finditer(r"\*\s*(0\.\d+)", source):
+        assert match.group(1) == "0.13", (
+            f"non-LBNL multiplier {match.group(1)} in ai_energy.py")

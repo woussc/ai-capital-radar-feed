@@ -330,3 +330,179 @@ def test_http_client_429_telemetry():
                       opener=lambda url, headers: (429, {}, b"slow down"))
     assert resp.status == 429
     assert client.telemetry["http_429_count"] == 2
+
+
+# --- Phase 3 fixtures ---------------------------------------------------------
+from datetime import date as _date
+
+from src.feeds import ai_energy, ai_infra
+
+
+def test_haircut_exact_and_queue_aggregate_firm_soft():
+    assert ai_energy.apply_haircut(1000) == 130.0
+    assert ai_energy.apply_haircut(333.33) == 43.33
+    assert ai_energy.apply_haircut(0) == 0.0
+    records = [ai_energy.queue_record("A", "Active/Final Agreement",
+                                      "Solar", 1000, firm=True),
+               ai_energy.queue_record("B", "Active/Phase 1", "Wind",
+                                      500, firm=False)]
+    assert all(r["haircut_mw"] == ai_energy.apply_haircut(r["raw_mw"])
+               for r in records)
+    agg = ai_energy.aggregate_queue(records)
+    assert agg["raw_mw"] == 1500 and agg["firm_backlog_mw"] == 1000
+    assert agg["soft_slot_mw"] == 500 and agg["haircut_mw"] == 195.0
+    assert agg["firm_haircut_mw"] == 130.0
+    assert agg["soft_haircut_mw"] == 65.0
+
+
+PJM_FIXTURE = b"""<?xml version="1.0"?><Projects>
+<Project><ProjectNumber>AA1-1</ProjectNumber><Cycle>TC2</Cycle>
+<Stage>Final Agreement</Stage><Status>Active</Status><Fuel>Solar</Fuel>
+<MWO>120</MWO><MWEnergy>100</MWEnergy><MWCapacity>90</MWCapacity></Project>
+<Project><ProjectNumber>AA1-2</ProjectNumber><Cycle>C01</Cycle>
+<Stage>Phase 1</Stage><Status>Active</Status><Fuel>Storage</Fuel>
+<MWEnergy>50</MWEnergy></Project>
+<Project><ProjectNumber>AA1-3</ProjectNumber><Stage>Phase 1</Stage>
+<Status>Withdrawn</Status><Fuel>Wind</Fuel><MWEnergy>999</MWEnergy></Project>
+<Project><ProjectNumber>AA1-4</ProjectNumber><Stage>Final Agreement</Stage>
+<Status>Active</Status><Fuel>Gas</Fuel><MWEnergy>10</MWEnergy>
+<ActualInServiceDate>1/1/2026</ActualInServiceDate></Project>
+</Projects>"""
+
+
+def test_pjm_xml_parse_excludes_withdrawn_and_operational():
+    records, excluded = ai_energy.parse_pjm_xml(PJM_FIXTURE)
+    assert [r["id"] for r in records] == ["AA1-1", "AA1-2"]
+    assert excluded == 2
+    assert records[0]["firm"] is True and records[0]["raw_mw"] == 100
+    assert records[1]["firm"] is False
+    agg = ai_energy.aggregate_queue(records)
+    assert agg["haircut_mw"] == 19.5
+
+
+def test_ercot_xlsx_parse_firm_soft_and_exclusions():
+    import io as _io
+    import openpyxl
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = "Project Details - Large Gen"
+    ws.append(["GIM Project Details - Large Generators"])
+    ws.append(["INR", "Project Name", "GIM Study Phase",
+               "Interconnecting Entity", "POI Location", "County",
+               "CDR Reporting Zone", "Projected COD", "Fuel", "Technology",
+               "Capacity (MW)", "x", "y", "a", "b", "c", "d", "e",
+               "IA Signed", "f", "g", "h", "i", "j", "k", "l", "m", "n",
+               "Approved for Energization",
+               "Approved for Synchronization", "Comment"])
+    base = [None] * 31
+    row = list(base); row[0] = "26INR0001"; row[2] = "FIS Completed, IA"
+    row[8] = "SOL"; row[10] = 200; row[18] = "2026-01-01"
+    ws.append(row)
+    row = list(base); row[0] = "26INR0002"; row[2] = "SS Started"
+    row[8] = "WIN"; row[10] = 100
+    ws.append(row)
+    row = list(base); row[0] = "26INR0003"; row[8] = "GAS"; row[10] = 50
+    row[29] = "2026-06-01"
+    ws.append(row)
+    row = list(base); row[0] = "26INR0004"; row[8] = "OTH"; row[10] = -5
+    ws.append(row)
+    buf = _io.BytesIO(); wb.save(buf)
+    records, excluded = ai_energy.parse_ercot_xlsx(buf.getvalue())
+    assert [r["id"] for r in records] == ["26INR0001", "26INR0002"]
+    assert excluded == 2
+    assert records[0]["firm"] is True and records[1]["firm"] is False
+    assert ai_energy.aggregate_queue(records)["haircut_mw"] == 39.0
+
+
+def _ferc_hit(accession, category, filed, dockets):
+    return {"acesssionNumber": accession, "category": category,
+            "filedDate": filed, "issuedDate": filed,
+            "docketNumbers": dockets, "description": f"Doc {accession}",
+            "classTypes": [{"documentClass": "Order",
+                            "documentType": "Order on Rehearing"}]}
+
+
+def test_ferc_baseline_backfill_issuance_only_and_family_filter():
+    hits = [_ferc_hit("20261217-3000", "Issuance", "12/17/2026",
+                      ["EL25-49-003"]),
+            _ferc_hit("20261216-5000", "Submittal", "12/16/2026",
+                      ["RM26-4-000", "ER27-531-000"]),
+            _ferc_hit("20251001-3000", "Issuance", "10/01/2026",
+                      ["EL27-21-000"]),
+            _ferc_hit("20261217-3001", "Issuance", "12/17/2026",
+                      ["ER27-531-000"])]
+    packets, accessions, matched = ai_energy.parse_ferc_hits(
+        hits, ["RM26-4", "EL25-49", "EL27-21"], prior_accessions=None,
+        today=_date(2026, 12, 24), backfill_days=30,
+        fetched_at_utc="2026-12-24T00:00:00+00:00")
+    assert matched == 3  # successor-only hit dropped
+    assert [p["source_type"] for p in packets] == [
+        "ferc_issuance_p0_candidate"]
+    assert packets[0]["entity_ticker"] == "FERC_EL25_49"
+    packets2, _, _ = ai_energy.parse_ferc_hits(
+        hits, ["RM26-4", "EL25-49", "EL27-21"],
+        prior_accessions=set(accessions), today=_date(2026, 12, 24),
+        fetched_at_utc="2026-12-24T00:00:00+00:00")
+    assert packets2 == []
+
+
+def test_eia_index_and_nrc_page_parse():
+    html = ('<a href="/electricity/data/eia860m/xls/'
+            'december_generator2026.xlsx">Dec</a>'
+            '<a href="/electricity/data/eia860m/archive/xls/'
+            'october_generator2026.xlsx">Oct</a>')
+    assert ai_energy.parse_eia_index(html)[0].endswith(
+        "december_generator2026.xlsx")
+    page = ai_energy.parse_nrc_page(
+        "<html><body><p>NuScale Power, LLC application</p>"
+        "<p>Page Last Reviewed/Updated Tuesday</p></body></html>",
+        "NuScale Power")
+    assert page["content_hash"] and page["status_lines"]
+
+
+def test_tsmc_revenue_doc_parse():
+    doc = ("<p>revenue for November 2026 was approximately NT$561.91 "
+           "billion, a decrease of 4.3 percent from October 2026 and an "
+           "increase of 63.5 percent from November 2025.</p>")
+    parsed = ai_infra.parse_tsmc_revenue_doc(doc)
+    assert parsed == {"period": "2026-11", "revenue_nt_billion": 561.91,
+                      "mom_pct": -4.3, "yoy_pct": 63.5}
+    assert ai_infra.parse_tsmc_revenue_doc("<p>nothing</p>") is None
+
+
+def test_mof_hs_section_parse_roc_period_and_section16():
+    header = ("國家別,美國/ 出口/ 總計(千美元),美國/ 出口/ 16.機械及電機設備(千美元),"
+              "日本/ 出口/ 總計(千美元),日本/ 出口/ 16.機械及電機設備(千美元)")
+    csv_text = "\n".join([header,
+                          "114年 11月,1000,800,500,300",
+                          "115年 10月,1100,900,600,350",
+                          "115年 11月,1200,990,700,410", ""])
+    parsed = ai_infra.parse_mof_hs_section(csv_text)
+    assert parsed["period"] == "2026-11"
+    assert parsed["section16_exports_usd_thousand"] == 1400
+    assert parsed["total_exports_usd_thousand"] == 1900
+    assert parsed["section16_yoy_pct"] == round((1400 / 1100 - 1) * 100, 2)
+
+
+def test_gpu_prices_medians():
+    csv_text = ("provider,gpu,price_usd_per_gpu_hr,date_checked\n"
+                "a,H100,2.0,2026-12-22\nb,H100,3.0,2026-12-22\n"
+                "c,H100,10.0,2026-12-20\nd,B200,5.0,2026-12-22\n"
+                "e,A100,1.0,2026-12-22\n")
+    parsed = ai_infra.parse_gpu_prices(csv_text)
+    assert parsed["medians"]["H100"]["median_usd_per_gpu_hr"] == 3.0
+    assert parsed["medians"]["B200"]["count"] == 1
+    assert "A100" not in parsed["medians"]
+
+
+def test_edgar_concept_latest_fact():
+    payload = {"units": {"USD": [
+        {"end": "2026-06-30", "val": 100, "form": "10-Q",
+         "filed": "2026-07-30"},
+        {"end": "2026-09-30", "val": 250, "form": "10-Q",
+         "filed": "2026-10-30"},
+        {"end": "2026-09-30", "val": 240, "form": "10-Q",
+         "filed": "2026-10-29"}]}}
+    fact = ai_infra.parse_company_concept(payload)
+    assert fact["val"] == 250 and fact["end"] == "2026-09-30"
+    assert ai_infra.parse_company_concept({"units": {}}) is None

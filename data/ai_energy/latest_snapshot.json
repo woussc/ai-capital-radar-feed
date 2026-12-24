@@ -1,0 +1,171 @@
+{
+  "radar": "ai_energy_grid",
+  "generated_at_utc": "2026-12-24T03:23:42.970512+00:00",
+  "baseline_run": true,
+  "health": {
+    "feeds_ok": [
+      "ferc_elibrary",
+      "nrc_smr",
+      "pjm_queue",
+      "ercot_queue"
+    ],
+    "feeds_failed": [
+      {
+        "feed": "eia_860m",
+        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 56988 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+      }
+    ],
+    "http_429_count": 0,
+    "feed_detail": {
+      "ferc_elibrary": {
+        "dockets": {
+          "RM26-4": {
+            "total_hits": 453,
+            "pages_fetched": 3,
+            "truncated": true
+          },
+          "EL25-49": {
+            "total_hits": 327,
+            "pages_fetched": 3,
+            "truncated": true
+          },
+          "EL27-21": {
+            "total_hits": 56,
+            "pages_fetched": 1,
+            "truncated": false
+          }
+        },
+        "matched_hits": 656,
+        "successor_dockets_not_tracked": [
+          "EL26-67..EL26-72",
+          "ER27-5xx tariff filings",
+          "ER27-520",
+          "ER27-531"
+        ]
+      },
+      "eia_860m": {
+        "latest_release": "/electricity/data/eia860m/xls/december_generator2026.xlsx",
+        "releases_listed": 138
+      },
+      "nrc_smr": {
+        "vendors_checked": [
+          "SMR",
+          "OKLO",
+          "TERRAPOWER",
+          "KAIROS",
+          "XENERGY"
+        ]
+      },
+      "pjm_queue": {
+        "aggregate": {
+          "project_count": 912,
+          "raw_mw": 218137.14,
+          "firm_backlog_mw": 14611.09,
+          "soft_slot_mw": 203526.05,
+          "haircut_mw": 28357.83,
+          "firm_haircut_mw": 1899.44,
+          "soft_haircut_mw": 26458.39,
+          "raw_mw_by_fuel": {
+            "Biomass": 28.0,
+            "Coal": 57.1,
+            "Fuel Cell": 300.0,
+            "Hydro": 92.33,
+            "Methane": 2.93,
+            "Natural Gas": 87871.76,
+            "Natural Gas,Other,Hybrid": 2064.9,
+            "Nuclear": 19124.0,
+            "Nuclear Fusion": 425.0,
+            "Offshore Wind": 2489.0,
+            "Other": 63.46,
+            "Solar": 25894.42,
+            "Solar,Storage,Hybrid": 8224.35,
+            "Storage": 58015.93,
+            "Wind": 7840.96,
+            "unknown": 5643.0
+          },
+          "raw_mw_by_status": {
+            "Active/Phase 1": 179007.26,
+            "Active/Phase 3": 24518.79,
+            "EP/FINAL AGREEMENT": 9535.04,
+            "EP/Final Agreement": 464.05,
+            "Pending Termination/FINAL AGREEMENT": 375.0,
+            "UC-ISP/FINAL AGREEMENT": 1790.0,
+            "UC/FINAL AGREEMENT": 2367.0,
+            "UC/Final Agreement": 80.0
+          }
+        },
+        "excluded_records": 880,
+        "baseline": true,
+        "scope": "cycle projects only (TC1/TC2/C01 export); serial PlanningQueues.xml not included",
+        "mw_basis": "MWEnergy else MWCapacity else MWO"
+      },
+      "ercot_queue": {
+        "aggregate": {
+          "project_count": 1582,
+          "raw_mw": 430439.69,
+          "firm_backlog_mw": 118697.05,
+          "soft_slot_mw": 311742.64,
+          "haircut_mw": 55957.16,
+          "firm_haircut_mw": 15430.62,
+          "soft_haircut_mw": 40526.54,
+          "raw_mw_by_fuel": {
+            "GAS": 88188.07,
+            "HYD": 79.63,
+            "NUC": 2656.52,
+            "OIL": 151.9,
+            "OTH": 152702.93,
+            "SOL": 140986.25,
+            "WAT": 1232.0,
+            "WIN": 44442.39
+          },
+          "raw_mw_by_status": {
+            "SS Completed, FIS Completed, IA": 47356.94,
+            "SS Completed, FIS Completed, No IA": 20005.08,
+            "SS Completed, FIS Not Started, IA": 1430.49,
+            "SS Completed, FIS Started, IA": 69765.87,
+            "SS Completed, FIS Started, No IA": 266560.23,
+            "SS Started, FIS Started, No IA": 25167.34,
+            "small_gen": 153.74
+          }
+        },
+        "excluded_records": 196,
+        "baseline": true,
+        "report": "GIS_Report_November2026",
+        "doc_id": "1305373207",
+        "mw_basis": "Capacity (MW) as reported; repowering net-change rows <= 0 excluded"
+      }
+    },
+    "http_telemetry": {
+      "non_200": 1,
+      "requests": 37,
+      "cache_hits": 0,
+      "retries": 12,
+      "http_429_count": 0
+    }
+  },
+  "packet_count": 2,
+  "packets": [
+    {
+      "radar": "ai_energy_grid",
+      "source_type": "ferc_issuance_p0_candidate",
+      "entity_ticker": "FERC_EL25_49",
+      "event_date": "2026-12-17",
+      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
+      "verbatim_excerpt": "FERC Issuance 20261217-3080 in EL25-49 family (EL25-49-003, EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001, ER26-1088-001, ER26-1088-002), filed 2026-12-17: Order on Rehearing, Clarification, and Compliance Filing re Constellation Energy Generation, LLC v. PJM Interconnection, L.L.C. et al. under EL25-49 et al. [Order/Opinion/Commission Order/Opinion]",
+      "delta_hash": "c04be6ee9ae941e7c290ec8f36d12b31f5a12ded07ed6a1cae08597488b6151f",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:23:42.970512+00:00"
+    },
+    {
+      "radar": "ai_energy_grid",
+      "source_type": "ferc_issuance_p0_candidate",
+      "entity_ticker": "FERC_EL27_21",
+      "event_date": "2026-12-03",
+      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
+      "verbatim_excerpt": "FERC Issuance 20261203-3090 in EL27-21 family (EL27-21-000), filed 2026-12-03: Notice Establishing Comment Period re The Office of the Ohio Consumers\u2019 Counsel, et al. v. PJM Interconnection, L.L.C. under EL27-21. [Notice/Formal Notice]",
+      "delta_hash": "819b3c9aa1cda495f5d4dcef2fc388e281cc603495f71cb4f862beaf91ad354a",
+      "severity_hint": "high",
+      "fetched_at_utc": "2026-12-24T03:23:42.970512+00:00"
+    }
+  ]
+}

@@ -17,7 +17,8 @@ from pathlib import Path
 from src.core.alce_packet import validate_packet
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-RADAR_DIRS = {"ai_cybersecurity": "ai_cyber", "ai_biopharma": "ai_biopharma"}
+RADAR_DIRS = {"ai_cybersecurity": "ai_cyber", "ai_biopharma": "ai_biopharma",
+              "ai_energy_grid": "ai_energy", "ai_infrastructure": "ai_infra"}
 
 
 def radar_dir(radar: str, root: Path = ROOT) -> Path:

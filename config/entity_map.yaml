@@ -42,3 +42,40 @@ biopharma:
   SNY: {name: "Sanofi", clinicaltrials_sponsor_names: ["Sanofi"], openfda_search_terms: ["SANOFI"]}
   MRK: {name: "Merck", clinicaltrials_sponsor_names: ["Merck Sharp", "Merck & Co"], openfda_search_terms: ["MERCK SHARP", "MERCK & CO"]}
   PFE: {name: "Pfizer", clinicaltrials_sponsor_names: ["Pfizer"], openfda_search_terms: ["PFIZER"]}
+# Phase 3 energy: buy-zone tickers + NRC SMR watch (SMR/OKLO listed;
+# TerraPower/Kairos/X-energy private, name-only entity_ticker).
+# nrc_url pages discovered from the NRC advanced-reactors
+# who-were-working-with pre-application index, verified 2026-12-24.
+energy:
+  GEV: {name: "GE Vernova"}
+  ETN: {name: "Eaton"}
+  HUBB: {name: "Hubbell"}
+  PWR: {name: "Quanta Services"}
+  VST: {name: "Vistra"}
+  CEG: {name: "Constellation Energy"}
+  TLN: {name: "Talen Energy"}
+  CCJ: {name: "Cameco"}
+  SMR: {name: "NuScale Power", nrc_url: "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/nuscale"}
+  OKLO: {name: "Oklo", nrc_url: "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/oklo-aurora-powerhouse"}
+  TERRAPOWER: {name: "TerraPower", nrc_url: "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/natrium"}
+  KAIROS: {name: "Kairos Power", nrc_url: "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/kairos-power-llc"}
+  XENERGY: {name: "X-energy", nrc_url: "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/x-energy-llc-xe-100"}
+# Phase 3 infra: buy zones + watch-only anchors. IFX (Frankfurt),
+# 2454.TW (MediaTek), 005930.KS (Samsung) have no SEC CIK: no_edgar.
+# ASML/TSM file 20-F/6-K; us-gaap concepts may be missing for IFRS filers.
+infra:
+  TSM: {name: "Taiwan Semiconductor Manufacturing", cik: 1046179}
+  ASML: {name: "ASML Holding"}
+  KLAC: {name: "KLA"}
+  NVDA: {name: "NVIDIA"}
+  AVGO: {name: "Broadcom"}
+  ANET: {name: "Arista Networks"}
+  VRT: {name: "Vertiv"}
+  MSFT: {name: "Microsoft"}
+  ETN: {name: "Eaton"}
+  CDNS: {name: "Cadence Design Systems"}
+  IFX: {name: "Infineon Technologies", no_edgar: true}
+  "2454.TW": {name: "MediaTek", no_edgar: true}
+  "005930.KS": {name: "Samsung Electronics", no_edgar: true}
+  IREN: {name: "IREN"}
+  APLD: {name: "Applied Digital"}
