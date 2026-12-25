@@ -1,6 +1,6 @@
 {
   "radar": "ai_infrastructure",
-  "generated_at_utc": "2026-12-25T03:21:44.082207+00:00",
+  "generated_at_utc": "2026-12-25T18:54:59.093145+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -18,7 +18,7 @@
         "revenue_nt_billion": 561.91,
         "mom_pct": -4.3,
         "yoy_pct": 63.5,
-        "investor_page_http_status": 403,
+        "investor_page_http_status": 200,
         "investor_page_note": "bot wall expected; SEC 6-K is the primary route"
       },
       "taiwan_mof": {
@@ -93,10 +93,10 @@
       }
     },
     "http_telemetry": {
-      "non_200": 37,
-      "requests": 187,
+      "non_200": 40,
+      "requests": 191,
       "cache_hits": 1,
-      "retries": 0,
+      "retries": 2,
       "http_429_count": 0
     }
   },

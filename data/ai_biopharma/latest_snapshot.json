@@ -1,6 +1,6 @@
 {
   "radar": "ai_biopharma",
-  "generated_at_utc": "2026-12-25T03:19:52.013973+00:00",
+  "generated_at_utc": "2026-12-25T18:53:12.892357+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -50,7 +50,7 @@
       },
       "pubmed": {
         "matched_in_lookback": 100,
-        "query_count": "1029"
+        "query_count": "1041"
       }
     },
     "http_telemetry": {
@@ -61,51 +61,139 @@
       "http_429_count": 0
     }
   },
-  "packet_count": 4,
+  "packet_count": 12,
   "packets": [
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-25",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42830129/",
-      "verbatim_excerpt": "PubMed 42830129: Assessing the sustainability of fed-batch and continuous process formats for monoclonal antibody manufacturing via bioprocess modeling.",
-      "delta_hash": "332c1a0aff114e0474ea2843ac8394d0bb18a779f5860796d9f2f9d8bcf9741d",
+      "event_date": "2027-02-02",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43138860/",
+      "verbatim_excerpt": "PubMed 43138860: Metagenomic mining of bacteriophage endolysins identifies a broad-spectrum antimicrobial for dairy preservation.",
+      "delta_hash": "2a94e9c0dcb19331e58151743f85d556a43671b67c03ec1d1e4d4d7a274dd190",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
       "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239683/",
-      "verbatim_excerpt": "PubMed 43239683: Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV.",
-      "delta_hash": "c7753a7bbf3cd4270ee4e3d7062423bf4ef5cdda6546384a1ec809322c0c1b53",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241333/",
+      "verbatim_excerpt": "PubMed 43241333: A whole body-scale Affibody-based platform for cell-selective in vivo gene therapy.",
+      "delta_hash": "02d5ed0031649c7d0b9e975f8379b41e7fc2b7c19dbd5199587255b94edee687",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
       "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239681/",
-      "verbatim_excerpt": "PubMed 43239681: Real-world retrospective refill claims analysis of direct-acting oral anticoagulants in patients with atrial fibrillation undergoing colonoscopy.",
-      "delta_hash": "8c9052830a615a7aa5293807a7204ad6779b6406cbcc6705513c714904fcea45",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241271/",
+      "verbatim_excerpt": "PubMed 43241271: Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.",
+      "delta_hash": "99828345c3439ecdd8365d9b4cd1f150fbce3a0b3d7aa0ab47316dbf1dff5d44",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
       "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42784525/",
-      "verbatim_excerpt": "PubMed 42784525: Development of Inno8, an orally administered factor VIIIa-mimetic antibody fragment for treatment of hemophilia A.",
-      "delta_hash": "57d427fe677ed44e32fbd9da8a32ff43ac9039dbf98da493ecb9e929e2c13089",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241114/",
+      "verbatim_excerpt": "PubMed 43241114: Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.",
+      "delta_hash": "37ffcad1a76ee128004ef2c4bbd0c76f3cde89298205ea49bb11e2cada1d4c9f",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240893/",
+      "verbatim_excerpt": "PubMed 43240893: Home screening for the early detection of atrial fibrillation in elderly hypertensive patients with left atrial enlargement: the DEFINE-AF study.",
+      "delta_hash": "a2fe4145804b03e1b8ace2d59433e7b92a44b5e019cd99e6dbf66ada5680b558",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240793/",
+      "verbatim_excerpt": "PubMed 43240793: [Which center-level factors are associated with ultrasound use before operative delivery? A secondary Analysis of the INSTRUMODA cohort].",
+      "delta_hash": "5a0b2dce9735517469bc8189e6c99e4a91fc21cf38839587692577d187b2f539",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240688/",
+      "verbatim_excerpt": "PubMed 43240688: Open-source statistical reporting templates for recruitment time and participant count predictions at the design stage of clinical trials.",
+      "delta_hash": "79d40a1a4d84bf154879757965876135119c36cc80b485c01f3533a2c9ccc4e9",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240670/",
+      "verbatim_excerpt": "PubMed 43240670: Preservative loss in tubing during static holds: Cause analysis and recommendations for manufacture of 2-phenoxyethanol preservative-containing formulations.",
+      "delta_hash": "037c6d46ad8ffb12d6cc8ab651742a381878af87c61935134acdfd84c9a1cc2b",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240641/",
+      "verbatim_excerpt": "PubMed 43240641: Analysis of solid hydrolysate cell culture media by FT-IR spectroscopy and water activity: effects of water ingress.",
+      "delta_hash": "84c339e8e6d894d1698fe35a91714775434fa5e01539959e4628c41e016f0764",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240165/",
+      "verbatim_excerpt": "PubMed 43240165: Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.",
+      "delta_hash": "1f775fa98a129c9b0c95946863d436f0f2a98094f1ec4f3cdfd876d17985f680",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240138/",
+      "verbatim_excerpt": "PubMed 43240138: Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.",
+      "delta_hash": "a735653995c889bb142bc4145f8fb598db54f8d1eebe984bada713f0dcb343c2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240108/",
+      "verbatim_excerpt": "PubMed 43240108: Electronic Structure and Spin Coherence Properties of the Negatively Charged Vacancy in Germanium.",
+      "delta_hash": "03c87327c42558c32b049b730595ac9b16ae1a0dff6c52c2a929a859a69e16fd",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
     }
   ]
 }
