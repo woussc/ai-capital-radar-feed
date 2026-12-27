@@ -1,55 +1,55 @@
 # AI Capital Radar — Sunday rollup
 
-Generated: 2026-12-24T03:57:22.538325+00:00
-Window: last 7 days (from 2026-12-17T03:57:22.538325+00:00)
-Deltas: 32 (duplicate hashes in window: 0)
+Generated: 2026-12-27T18:11:18.083866+00:00
+Window: last 7 days (from 2026-12-20T18:11:18.083866+00:00)
+Deltas: 61 (duplicate hashes in window: 16)
 
 ## Deltas by radar / source / severity
 
-- Radar: ai_biopharma 17, ai_cybersecurity 12, ai_energy_grid 2, ai_infrastructure 1
-- Source: biorxiv_tier4_preprint 17, cisa_kev_p0_candidate 11, ferc_issuance_p0_candidate 2, sec_8k_item105_p0_candidate 1, tsmc_monthly_revenue_p0_candidate 1
-- Severity: high 15, low 17
+- Radar: ai_biopharma 46, ai_cybersecurity 12, ai_energy_grid 2, ai_infrastructure 1
+- Source: biorxiv_tier4_preprint 19, cisa_kev_p0_candidate 11, ferc_issuance_p0_candidate 2, pubmed_tier4_literature 27, sec_8k_item105_p0_candidate 1, tsmc_monthly_revenue_p0_candidate 1
+- Severity: high 15, low 46
 
 ## Buy-zone proximity (30 priority tickers)
 
 | Ticker | Status | Close | Target | Distance % | Radars |
 |---|---|---|---|---|---|
-| HUBB | Above Target | 432.31 | 405.00 | +6.74 | ai_energy_grid |
-| NVO | Above Target | 39.28 | 36.50 | +7.62 | ai_biopharma |
-| ETN | Above Target | 335.89 | 305.00 | +10.13 | ai_energy_grid, ai_infrastructure |
-| VRT | Above Target | 181.71 | 165.00 | +10.13 | ai_infrastructure |
-| MSFT | Above Target | 460.21 | 415.00 | +10.89 | ai_cybersecurity, ai_infrastructure |
-| TSM | Above Target | 349.85 | 315.00 | +11.06 | ai_infrastructure |
-| VST | Above Target | 148.22 | 132.00 | +12.29 | ai_energy_grid |
-| KLAC | Above Target | 140.57 | 125.00 | +12.46 | ai_infrastructure |
-| NVDA | Above Target | 140.81 | 125.00 | +12.65 | ai_infrastructure |
-| GEV | Above Target | 799.20 | 700.00 | +14.17 | ai_energy_grid |
-| CEG | Above Target | 279.81 | 245.00 | +14.21 | ai_energy_grid |
-| DDOG | Above Target | 196.45 | 170.00 | +15.56 | ai_cybersecurity |
-| ASML | Above Target | 1365.01 | 1180.00 | +15.68 | ai_infrastructure |
-| TMO | Above Target | 719.78 | 620.00 | +16.09 | ai_biopharma |
-| CCJ | Above Target | 67.70 | 58.00 | +16.72 | ai_energy_grid |
-| PWR | Above Target | 664.85 | 560.00 | +18.72 | ai_energy_grid |
-| TLN | Above Target | 421.49 | 355.00 | +18.73 | ai_energy_grid |
-| AVGO | Above Target | 399.65 | 335.00 | +19.30 | ai_infrastructure |
-| PANW | Above Target | 492.88 | 410.00 | +20.21 | ai_cybersecurity |
-| RBRK | Above Target | 140.37 | 115.00 | +22.06 | ai_cybersecurity |
-| OKTA | Above Target | 225.95 | 185.00 | +22.14 | ai_cybersecurity |
-| ANET | Above Target | 226.30 | 185.00 | +22.32 | ai_infrastructure |
-| NET | Above Target | 388.59 | 315.00 | +23.36 | ai_cybersecurity |
-| CRWD | Above Target | 253.46 | 205.00 | +23.64 | ai_cybersecurity |
-| FTNT | Above Target | 199.41 | 160.00 | +24.63 | ai_cybersecurity |
-| GENB | Above Target | 12.25 | 9.00 | +36.11 | ai_biopharma |
-| TWST | Above Target | 126.08 | 90.00 | +40.09 | ai_biopharma |
-| TEM | Above Target | 68.27 | 48.00 | +42.23 | ai_biopharma |
-| TXG | Above Target | 69.07 | 45.00 | +53.49 | ai_biopharma |
-| IAM | Above Target | 20.35 | 11.00 | +85.00 | ai_biopharma |
+| NVO | Above Target | 39.61 | 36.50 | +8.52 | ai_biopharma |
+| HUBB | Above Target | 444.82 | 405.00 | +9.83 | ai_energy_grid |
+| ETN | Above Target | 335.28 | 305.00 | +9.93 | ai_energy_grid, ai_infrastructure |
+| TSM | Above Target | 348.11 | 315.00 | +10.51 | ai_infrastructure |
+| KLAC | Above Target | 138.60 | 125.00 | +10.88 | ai_infrastructure |
+| MSFT | Above Target | 466.63 | 415.00 | +12.44 | ai_cybersecurity, ai_infrastructure |
+| VRT | Above Target | 185.55 | 165.00 | +12.45 | ai_infrastructure |
+| VST | Above Target | 148.74 | 132.00 | +12.68 | ai_energy_grid |
+| NVDA | Above Target | 141.83 | 125.00 | +13.46 | ai_infrastructure |
+| ASML | Above Target | 1344.54 | 1180.00 | +13.94 | ai_infrastructure |
+| CEG | Above Target | 280.65 | 245.00 | +14.55 | ai_energy_grid |
+| DDOG | Above Target | 196.83 | 170.00 | +15.78 | ai_cybersecurity |
+| GEV | Above Target | 813.74 | 700.00 | +16.25 | ai_energy_grid |
+| CCJ | Above Target | 67.65 | 58.00 | +16.64 | ai_energy_grid |
+| TMO | Above Target | 728.27 | 620.00 | +17.46 | ai_biopharma |
+| AVGO | Above Target | 398.38 | 335.00 | +18.92 | ai_infrastructure |
+| PWR | Above Target | 667.85 | 560.00 | +19.26 | ai_energy_grid |
+| PANW | Above Target | 500.95 | 410.00 | +22.18 | ai_cybersecurity |
+| TLN | Above Target | 439.32 | 355.00 | +23.75 | ai_energy_grid |
+| RBRK | Above Target | 142.82 | 115.00 | +24.19 | ai_cybersecurity |
+| OKTA | Above Target | 230.47 | 185.00 | +24.58 | ai_cybersecurity |
+| NET | Above Target | 396.92 | 315.00 | +26.01 | ai_cybersecurity |
+| FTNT | Above Target | 202.14 | 160.00 | +26.34 | ai_cybersecurity |
+| CRWD | Above Target | 259.64 | 205.00 | +26.65 | ai_cybersecurity |
+| ANET | Above Target | 234.54 | 185.00 | +26.78 | ai_infrastructure |
+| GENB | Above Target | 12.20 | 9.00 | +35.56 | ai_biopharma |
+| TWST | Above Target | 122.13 | 90.00 | +35.70 | ai_biopharma |
+| TEM | Above Target | 66.57 | 48.00 | +38.69 | ai_biopharma |
+| TXG | Above Target | 70.82 | 45.00 | +57.38 | ai_biopharma |
+| IAM | Above Target | 21.75 | 11.00 | +97.73 | ai_biopharma |
 
 ## Feed health (latest snapshot per radar)
 
 HTTP 429 count (latest snapshots): 0
 
-- ai_biopharma: OK clinicaltrials, openfda, pubmed; failed biorxiv (bioinformatics: bioRxiv bioinformatics: HTTP 500); 429 0
+- ai_biopharma: OK clinicaltrials, openfda, biorxiv, pubmed; failed none; 429 0
 - ai_cybersecurity: OK cisa_kev, sec_8k_item105, mitre_stix, fedramp; failed none; 429 0
 - ai_energy_grid: OK ferc_elibrary, nrc_smr, pjm_queue, ercot_queue; failed eia_860m (DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned); 429 0
 - ai_infrastructure: OK tsmc_revenue, taiwan_mof, gpu_prices, edgar_infra; failed none; 429 0
@@ -249,3 +249,177 @@ https://www.biorxiv.org/content/10.64898/2026.12.21.775627
 bioRxiv preprint: Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa
 
 https://www.biorxiv.org/content/10.64898/2026.12.15.774189
+
+### [low] ai_biopharma AI_BIOPHARMA — biorxiv_tier4_preprint — 2026-12-17
+
+bioRxiv preprint: Probata: benchmarking protein language models for protein retrieval using experimentally supported activities
+
+https://www.biorxiv.org/content/10.64898/2026.12.16.774509
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-01
+
+PubMed 43236285: Knowledge, Attitudes, and Practices of Health Professionals Regarding Venous Thromboembolism Prevention at the Adult University Teaching Hospitals in Lusaka, Zambia: A Cross-Sectional Study.
+
+https://pubmed.ncbi.nlm.nih.gov/43236285/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43237437: Social Stigma Toward Patients With Vitiligo in Japan.
+
+https://pubmed.ncbi.nlm.nih.gov/43237437/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43237193: Barriers and solutions to accelerated, inclusive recruitment for Parkinson's disease research studies.
+
+https://pubmed.ncbi.nlm.nih.gov/43237193/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43158732: Simulation of Extremely Complex Prototropic and Ring-Chain Tautomeric Equilibria in Water.
+
+https://pubmed.ncbi.nlm.nih.gov/43158732/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43146875: Fragment-Based Discovery of Potent, RNA-Competitive, and Orally Bioavailable DHX8 Inhibitors.
+
+https://pubmed.ncbi.nlm.nih.gov/43146875/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43137369: Fragment-Based Development of High-Affinity Macrocyclic Inhibitors of the Keap1-Nrf2 Protein-Protein Interaction.
+
+https://pubmed.ncbi.nlm.nih.gov/43137369/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-23
+
+PubMed 43234994: "Aunt Minnie" Meets Artificial Intelligence in Pharmacovigilance.
+
+https://pubmed.ncbi.nlm.nih.gov/43234994/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-23
+
+PubMed 43234223: Efficacy and Safety of Weekly Basal Insulin Efsitora Alfa Compared With Once-Daily Basal Insulin in Participants With Type 2 Diabetes From the QWINT-1 to -4 Phase 3 Trials: Analysis by GLP-1 RA Use.
+
+https://pubmed.ncbi.nlm.nih.gov/43234223/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-23
+
+PubMed 43234190: Aligning the Allergy/Immunology Workforce to Address Disparities: Past, Present, and Future.
+
+https://pubmed.ncbi.nlm.nih.gov/43234190/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-23
+
+PubMed 43234075: Perceptions, barriers, and associated factors of COVID-19 vaccination among older French adults in 2025: results from a national survey.
+
+https://pubmed.ncbi.nlm.nih.gov/43234075/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-22
+
+PubMed 43237257: Proteinuria, Genotype, and Kidney Outcomes in Alport Syndrome.
+
+https://pubmed.ncbi.nlm.nih.gov/43237257/
+
+### [low] ai_biopharma AZN — biorxiv_tier4_preprint — 2026-12-17
+
+bioRxiv preprint: Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift
+
+https://www.biorxiv.org/content/10.64898/2026.12.15.774388
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-25
+
+PubMed 42830129: Assessing the sustainability of fed-batch and continuous process formats for monoclonal antibody manufacturing via bioprocess modeling.
+
+https://pubmed.ncbi.nlm.nih.gov/42830129/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43239683: Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV.
+
+https://pubmed.ncbi.nlm.nih.gov/43239683/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43239681: Real-world retrospective refill claims analysis of direct-acting oral anticoagulants in patients with atrial fibrillation undergoing colonoscopy.
+
+https://pubmed.ncbi.nlm.nih.gov/43239681/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 42784525: Development of Inno8, an orally administered factor VIIIa-mimetic antibody fragment for treatment of hemophilia A.
+
+https://pubmed.ncbi.nlm.nih.gov/42784525/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2027-02-02
+
+PubMed 43138860: Metagenomic mining of bacteriophage endolysins identifies a broad-spectrum antimicrobial for dairy preservation.
+
+https://pubmed.ncbi.nlm.nih.gov/43138860/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43241333: A whole body-scale Affibody-based platform for cell-selective in vivo gene therapy.
+
+https://pubmed.ncbi.nlm.nih.gov/43241333/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43241271: Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.
+
+https://pubmed.ncbi.nlm.nih.gov/43241271/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43241114: Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.
+
+https://pubmed.ncbi.nlm.nih.gov/43241114/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240893: Home screening for the early detection of atrial fibrillation in elderly hypertensive patients with left atrial enlargement: the DEFINE-AF study.
+
+https://pubmed.ncbi.nlm.nih.gov/43240893/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240793: [Which center-level factors are associated with ultrasound use before operative delivery? A secondary Analysis of the INSTRUMODA cohort].
+
+https://pubmed.ncbi.nlm.nih.gov/43240793/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240688: Open-source statistical reporting templates for recruitment time and participant count predictions at the design stage of clinical trials.
+
+https://pubmed.ncbi.nlm.nih.gov/43240688/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240670: Preservative loss in tubing during static holds: Cause analysis and recommendations for manufacture of 2-phenoxyethanol preservative-containing formulations.
+
+https://pubmed.ncbi.nlm.nih.gov/43240670/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240641: Analysis of solid hydrolysate cell culture media by FT-IR spectroscopy and water activity: effects of water ingress.
+
+https://pubmed.ncbi.nlm.nih.gov/43240641/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240165: Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.
+
+https://pubmed.ncbi.nlm.nih.gov/43240165/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240138: Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.
+
+https://pubmed.ncbi.nlm.nih.gov/43240138/
+
+### [low] ai_biopharma AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+
+PubMed 43240108: Electronic Structure and Spin Coherence Properties of the Negatively Charged Vacancy in Germanium.
+
+https://pubmed.ncbi.nlm.nih.gov/43240108/

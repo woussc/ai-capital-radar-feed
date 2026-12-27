@@ -1,25 +1,26 @@
 {
-  "generated_at_utc": "2026-12-24T03:57:22.538325+00:00",
+  "generated_at_utc": "2026-12-27T18:11:18.083866+00:00",
   "window_days": 7,
-  "window_start_utc": "2026-12-17T03:57:22.538325+00:00",
-  "delta_count": 32,
-  "duplicate_delta_hashes_in_window": 0,
+  "window_start_utc": "2026-12-20T18:11:18.083866+00:00",
+  "delta_count": 61,
+  "duplicate_delta_hashes_in_window": 16,
   "deltas_by_radar": {
-    "ai_biopharma": 17,
+    "ai_biopharma": 46,
     "ai_cybersecurity": 12,
     "ai_energy_grid": 2,
     "ai_infrastructure": 1
   },
   "deltas_by_source_type": {
-    "biorxiv_tier4_preprint": 17,
+    "biorxiv_tier4_preprint": 19,
     "cisa_kev_p0_candidate": 11,
     "ferc_issuance_p0_candidate": 2,
+    "pubmed_tier4_literature": 27,
     "sec_8k_item105_p0_candidate": 1,
     "tsmc_monthly_revenue_p0_candidate": 1
   },
   "deltas_by_severity": {
     "high": 15,
-    "low": 17
+    "low": 46
   },
   "packets": [
     {
@@ -373,28 +374,347 @@
       "delta_hash": "ae57d7e683efe50d91dd9d15f032f3170d927f0d232ee37e0984faf09b4333bc",
       "severity_hint": "low",
       "fetched_at_utc": "2026-12-24T03:50:39.046197+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-17",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774509",
+      "verbatim_excerpt": "bioRxiv preprint: Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
+      "delta_hash": "118472a0583301bf127a6cc4f5cbe122cc1b934dc77cf1e8aab33ae7e2d25409",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-01-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43236285/",
+      "verbatim_excerpt": "PubMed 43236285: Knowledge, Attitudes, and Practices of Health Professionals Regarding Venous Thromboembolism Prevention at the Adult University Teaching Hospitals in Lusaka, Zambia: A Cross-Sectional Study.",
+      "delta_hash": "da8426c2f88c5fa39ae03bfeb48075644fe8529028f638c8ce0a923c01761892",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237437/",
+      "verbatim_excerpt": "PubMed 43237437: Social Stigma Toward Patients With Vitiligo in Japan.",
+      "delta_hash": "8c45b844ce0a9ea1cff1f6f7e674b8b7253be5f9b00846eba5d30fe4cf478030",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237193/",
+      "verbatim_excerpt": "PubMed 43237193: Barriers and solutions to accelerated, inclusive recruitment for Parkinson's disease research studies.",
+      "delta_hash": "55f704a7eeb967ee06badd2c575058efc4e3ae89889c167b4ab2865c6255f6ea",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158732/",
+      "verbatim_excerpt": "PubMed 43158732: Simulation of Extremely Complex Prototropic and Ring-Chain Tautomeric Equilibria in Water.",
+      "delta_hash": "5f6ea9b6891c5273123e22bac10a8e9523b5ba88423fe14e990befb1884680bb",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146875/",
+      "verbatim_excerpt": "PubMed 43146875: Fragment-Based Discovery of Potent, RNA-Competitive, and Orally Bioavailable DHX8 Inhibitors.",
+      "delta_hash": "f999faaeaf9c4aafe60ba4372d2f7bbfe325d04c188bdd4e98b064dbbc02f9ab",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137369/",
+      "verbatim_excerpt": "PubMed 43137369: Fragment-Based Development of High-Affinity Macrocyclic Inhibitors of the Keap1-Nrf2 Protein-Protein Interaction.",
+      "delta_hash": "6347a8f200459444e3f314917b3d214ed759f6a34fc2d60635d4540bb8c7218f",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-23",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234994/",
+      "verbatim_excerpt": "PubMed 43234994: \"Aunt Minnie\" Meets Artificial Intelligence in Pharmacovigilance.",
+      "delta_hash": "5f7af9e890d84c82847535d1e3109248cadca72a09581a2837440e7ef6ce065f",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-23",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234223/",
+      "verbatim_excerpt": "PubMed 43234223: Efficacy and Safety of Weekly Basal Insulin Efsitora Alfa Compared With Once-Daily Basal Insulin in Participants With Type 2 Diabetes From the QWINT-1 to -4 Phase 3 Trials: Analysis by GLP-1 RA Use.",
+      "delta_hash": "e51cc4dd1d72b5140fe413be7ce4947468871e7e34a74fe9c2ed0e2341a88da2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-23",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234190/",
+      "verbatim_excerpt": "PubMed 43234190: Aligning the Allergy/Immunology Workforce to Address Disparities: Past, Present, and Future.",
+      "delta_hash": "90c84067017910032857d694821b39eb4d88223b77e72b3eda8298e399d0e833",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-23",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234075/",
+      "verbatim_excerpt": "PubMed 43234075: Perceptions, barriers, and associated factors of COVID-19 vaccination among older French adults in 2025: results from a national survey.",
+      "delta_hash": "28c35fa52a8affe72fd6def565dbfaf705db60cb10c9257c989fa16acbb77c9e",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-22",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237257/",
+      "verbatim_excerpt": "PubMed 43237257: Proteinuria, Genotype, and Kidney Outcomes in Alport Syndrome.",
+      "delta_hash": "7e7c0d1acc16ba75894aea53526f7cd052b43e51d5529965b1d3addb45442d35",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AZN",
+      "event_date": "2026-12-17",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774388",
+      "verbatim_excerpt": "bioRxiv preprint: Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift",
+      "delta_hash": "a9be3398340bd00d4215c5a37a1289573c1059648d38bfa23b48d387228edfa8",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-24T19:00:38.004575+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-25",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42830129/",
+      "verbatim_excerpt": "PubMed 42830129: Assessing the sustainability of fed-batch and continuous process formats for monoclonal antibody manufacturing via bioprocess modeling.",
+      "delta_hash": "332c1a0aff114e0474ea2843ac8394d0bb18a779f5860796d9f2f9d8bcf9741d",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239683/",
+      "verbatim_excerpt": "PubMed 43239683: Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV.",
+      "delta_hash": "c7753a7bbf3cd4270ee4e3d7062423bf4ef5cdda6546384a1ec809322c0c1b53",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239681/",
+      "verbatim_excerpt": "PubMed 43239681: Real-world retrospective refill claims analysis of direct-acting oral anticoagulants in patients with atrial fibrillation undergoing colonoscopy.",
+      "delta_hash": "8c9052830a615a7aa5293807a7204ad6779b6406cbcc6705513c714904fcea45",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42784525/",
+      "verbatim_excerpt": "PubMed 42784525: Development of Inno8, an orally administered factor VIIIa-mimetic antibody fragment for treatment of hemophilia A.",
+      "delta_hash": "57d427fe677ed44e32fbd9da8a32ff43ac9039dbf98da493ecb9e929e2c13089",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T03:19:52.013973+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-02-02",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43138860/",
+      "verbatim_excerpt": "PubMed 43138860: Metagenomic mining of bacteriophage endolysins identifies a broad-spectrum antimicrobial for dairy preservation.",
+      "delta_hash": "2a94e9c0dcb19331e58151743f85d556a43671b67c03ec1d1e4d4d7a274dd190",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241333/",
+      "verbatim_excerpt": "PubMed 43241333: A whole body-scale Affibody-based platform for cell-selective in vivo gene therapy.",
+      "delta_hash": "02d5ed0031649c7d0b9e975f8379b41e7fc2b7c19dbd5199587255b94edee687",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241271/",
+      "verbatim_excerpt": "PubMed 43241271: Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.",
+      "delta_hash": "99828345c3439ecdd8365d9b4cd1f150fbce3a0b3d7aa0ab47316dbf1dff5d44",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241114/",
+      "verbatim_excerpt": "PubMed 43241114: Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.",
+      "delta_hash": "37ffcad1a76ee128004ef2c4bbd0c76f3cde89298205ea49bb11e2cada1d4c9f",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240893/",
+      "verbatim_excerpt": "PubMed 43240893: Home screening for the early detection of atrial fibrillation in elderly hypertensive patients with left atrial enlargement: the DEFINE-AF study.",
+      "delta_hash": "a2fe4145804b03e1b8ace2d59433e7b92a44b5e019cd99e6dbf66ada5680b558",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240793/",
+      "verbatim_excerpt": "PubMed 43240793: [Which center-level factors are associated with ultrasound use before operative delivery? A secondary Analysis of the INSTRUMODA cohort].",
+      "delta_hash": "5a0b2dce9735517469bc8189e6c99e4a91fc21cf38839587692577d187b2f539",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240688/",
+      "verbatim_excerpt": "PubMed 43240688: Open-source statistical reporting templates for recruitment time and participant count predictions at the design stage of clinical trials.",
+      "delta_hash": "79d40a1a4d84bf154879757965876135119c36cc80b485c01f3533a2c9ccc4e9",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240670/",
+      "verbatim_excerpt": "PubMed 43240670: Preservative loss in tubing during static holds: Cause analysis and recommendations for manufacture of 2-phenoxyethanol preservative-containing formulations.",
+      "delta_hash": "037c6d46ad8ffb12d6cc8ab651742a381878af87c61935134acdfd84c9a1cc2b",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240641/",
+      "verbatim_excerpt": "PubMed 43240641: Analysis of solid hydrolysate cell culture media by FT-IR spectroscopy and water activity: effects of water ingress.",
+      "delta_hash": "84c339e8e6d894d1698fe35a91714775434fa5e01539959e4628c41e016f0764",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240165/",
+      "verbatim_excerpt": "PubMed 43240165: Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.",
+      "delta_hash": "1f775fa98a129c9b0c95946863d436f0f2a98094f1ec4f3cdfd876d17985f680",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240138/",
+      "verbatim_excerpt": "PubMed 43240138: Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.",
+      "delta_hash": "a735653995c889bb142bc4145f8fb598db54f8d1eebe984bada713f0dcb343c2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240108/",
+      "verbatim_excerpt": "PubMed 43240108: Electronic Structure and Spin Coherence Properties of the Negatively Charged Vacancy in Germanium.",
+      "delta_hash": "03c87327c42558c32b049b730595ac9b16ae1a0dff6c52c2a929a859a69e16fd",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
     }
   ],
   "buy_zone_rows": [
-    {
-      "ticker": "HUBB",
-      "radars": [
-        "ai_energy_grid"
-      ],
-      "close": 432.30999755859375,
-      "target": 405.0,
-      "status": "Above Target",
-      "distance_pct": 6.74
-    },
     {
       "ticker": "NVO",
       "radars": [
         "ai_biopharma"
       ],
-      "close": 39.279998779296875,
+      "close": 39.61000061035156,
       "target": 36.5,
       "status": "Above Target",
-      "distance_pct": 7.62
+      "distance_pct": 8.52
+    },
+    {
+      "ticker": "HUBB",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 444.82000732421875,
+      "target": 405.0,
+      "status": "Above Target",
+      "distance_pct": 9.83
     },
     {
       "ticker": "ETN",
@@ -402,20 +722,30 @@
         "ai_energy_grid",
         "ai_infrastructure"
       ],
-      "close": 335.8900146484375,
+      "close": 335.2799987792969,
       "target": 305.0,
       "status": "Above Target",
-      "distance_pct": 10.13
+      "distance_pct": 9.93
     },
     {
-      "ticker": "VRT",
+      "ticker": "TSM",
       "radars": [
         "ai_infrastructure"
       ],
-      "close": 181.7100067138672,
-      "target": 165.0,
+      "close": 348.1099853515625,
+      "target": 315.0,
       "status": "Above Target",
-      "distance_pct": 10.13
+      "distance_pct": 10.51
+    },
+    {
+      "ticker": "KLAC",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 138.60000610351562,
+      "target": 125.0,
+      "status": "Above Target",
+      "distance_pct": 10.88
     },
     {
       "ticker": "MSFT",
@@ -423,260 +753,250 @@
         "ai_cybersecurity",
         "ai_infrastructure"
       ],
-      "close": 460.2099914550781,
+      "close": 466.6300048828125,
       "target": 415.0,
       "status": "Above Target",
-      "distance_pct": 10.89
+      "distance_pct": 12.44
     },
     {
-      "ticker": "TSM",
+      "ticker": "VRT",
       "radars": [
         "ai_infrastructure"
       ],
-      "close": 349.8500061035156,
-      "target": 315.0,
+      "close": 185.5500030517578,
+      "target": 165.0,
       "status": "Above Target",
-      "distance_pct": 11.06
+      "distance_pct": 12.45
     },
     {
       "ticker": "VST",
       "radars": [
         "ai_energy_grid"
       ],
-      "close": 148.22000122070312,
+      "close": 148.74000549316406,
       "target": 132.0,
       "status": "Above Target",
-      "distance_pct": 12.29
-    },
-    {
-      "ticker": "KLAC",
-      "radars": [
-        "ai_infrastructure"
-      ],
-      "close": 140.57000732421875,
-      "target": 125.0,
-      "status": "Above Target",
-      "distance_pct": 12.46
+      "distance_pct": 12.68
     },
     {
       "ticker": "NVDA",
       "radars": [
         "ai_infrastructure"
       ],
-      "close": 140.80999755859375,
+      "close": 141.8300018310547,
       "target": 125.0,
       "status": "Above Target",
-      "distance_pct": 12.65
-    },
-    {
-      "ticker": "GEV",
-      "radars": [
-        "ai_energy_grid"
-      ],
-      "close": 799.2000122070312,
-      "target": 700.0,
-      "status": "Above Target",
-      "distance_pct": 14.17
-    },
-    {
-      "ticker": "CEG",
-      "radars": [
-        "ai_energy_grid"
-      ],
-      "close": 279.80999755859375,
-      "target": 245.0,
-      "status": "Above Target",
-      "distance_pct": 14.21
-    },
-    {
-      "ticker": "DDOG",
-      "radars": [
-        "ai_cybersecurity"
-      ],
-      "close": 196.4499969482422,
-      "target": 170.0,
-      "status": "Above Target",
-      "distance_pct": 15.56
+      "distance_pct": 13.46
     },
     {
       "ticker": "ASML",
       "radars": [
         "ai_infrastructure"
       ],
-      "close": 1365.010009765625,
+      "close": 1344.5400390625,
       "target": 1180.0,
       "status": "Above Target",
-      "distance_pct": 15.68
+      "distance_pct": 13.94
     },
     {
-      "ticker": "TMO",
+      "ticker": "CEG",
       "radars": [
-        "ai_biopharma"
+        "ai_energy_grid"
       ],
-      "close": 719.780029296875,
-      "target": 620.0,
+      "close": 280.6549987792969,
+      "target": 245.0,
       "status": "Above Target",
-      "distance_pct": 16.09
+      "distance_pct": 14.55
+    },
+    {
+      "ticker": "DDOG",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 196.8300018310547,
+      "target": 170.0,
+      "status": "Above Target",
+      "distance_pct": 15.78
+    },
+    {
+      "ticker": "GEV",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 813.739990234375,
+      "target": 700.0,
+      "status": "Above Target",
+      "distance_pct": 16.25
     },
     {
       "ticker": "CCJ",
       "radars": [
         "ai_energy_grid"
       ],
-      "close": 67.69999694824219,
+      "close": 67.6500015258789,
       "target": 58.0,
       "status": "Above Target",
-      "distance_pct": 16.72
+      "distance_pct": 16.64
     },
     {
-      "ticker": "PWR",
+      "ticker": "TMO",
       "radars": [
-        "ai_energy_grid"
+        "ai_biopharma"
       ],
-      "close": 664.8499755859375,
-      "target": 560.0,
+      "close": 728.27001953125,
+      "target": 620.0,
       "status": "Above Target",
-      "distance_pct": 18.72
-    },
-    {
-      "ticker": "TLN",
-      "radars": [
-        "ai_energy_grid"
-      ],
-      "close": 421.489990234375,
-      "target": 355.0,
-      "status": "Above Target",
-      "distance_pct": 18.73
+      "distance_pct": 17.46
     },
     {
       "ticker": "AVGO",
       "radars": [
         "ai_infrastructure"
       ],
-      "close": 399.6499938964844,
+      "close": 398.3800048828125,
       "target": 335.0,
       "status": "Above Target",
-      "distance_pct": 19.3
+      "distance_pct": 18.92
+    },
+    {
+      "ticker": "PWR",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 667.8499755859375,
+      "target": 560.0,
+      "status": "Above Target",
+      "distance_pct": 19.26
     },
     {
       "ticker": "PANW",
       "radars": [
         "ai_cybersecurity"
       ],
-      "close": 492.8800048828125,
+      "close": 500.95001220703125,
       "target": 410.0,
       "status": "Above Target",
-      "distance_pct": 20.21
+      "distance_pct": 22.18
+    },
+    {
+      "ticker": "TLN",
+      "radars": [
+        "ai_energy_grid"
+      ],
+      "close": 439.32000732421875,
+      "target": 355.0,
+      "status": "Above Target",
+      "distance_pct": 23.75
     },
     {
       "ticker": "RBRK",
       "radars": [
         "ai_cybersecurity"
       ],
-      "close": 140.3699951171875,
+      "close": 142.82000732421875,
       "target": 115.0,
       "status": "Above Target",
-      "distance_pct": 22.06
+      "distance_pct": 24.19
     },
     {
       "ticker": "OKTA",
       "radars": [
         "ai_cybersecurity"
       ],
-      "close": 225.9499969482422,
+      "close": 230.47000122070312,
       "target": 185.0,
       "status": "Above Target",
-      "distance_pct": 22.14
-    },
-    {
-      "ticker": "ANET",
-      "radars": [
-        "ai_infrastructure"
-      ],
-      "close": 226.3000030517578,
-      "target": 185.0,
-      "status": "Above Target",
-      "distance_pct": 22.32
+      "distance_pct": 24.58
     },
     {
       "ticker": "NET",
       "radars": [
         "ai_cybersecurity"
       ],
-      "close": 388.5899963378906,
+      "close": 396.9200134277344,
       "target": 315.0,
       "status": "Above Target",
-      "distance_pct": 23.36
-    },
-    {
-      "ticker": "CRWD",
-      "radars": [
-        "ai_cybersecurity"
-      ],
-      "close": 253.4600067138672,
-      "target": 205.0,
-      "status": "Above Target",
-      "distance_pct": 23.64
+      "distance_pct": 26.01
     },
     {
       "ticker": "FTNT",
       "radars": [
         "ai_cybersecurity"
       ],
-      "close": 199.41000366210938,
+      "close": 202.13999938964844,
       "target": 160.0,
       "status": "Above Target",
-      "distance_pct": 24.63
+      "distance_pct": 26.34
+    },
+    {
+      "ticker": "CRWD",
+      "radars": [
+        "ai_cybersecurity"
+      ],
+      "close": 259.6400146484375,
+      "target": 205.0,
+      "status": "Above Target",
+      "distance_pct": 26.65
+    },
+    {
+      "ticker": "ANET",
+      "radars": [
+        "ai_infrastructure"
+      ],
+      "close": 234.5399932861328,
+      "target": 185.0,
+      "status": "Above Target",
+      "distance_pct": 26.78
     },
     {
       "ticker": "GENB",
       "radars": [
         "ai_biopharma"
       ],
-      "close": 12.25,
+      "close": 12.199999809265137,
       "target": 9.0,
       "status": "Above Target",
-      "distance_pct": 36.11
+      "distance_pct": 35.56
     },
     {
       "ticker": "TWST",
       "radars": [
         "ai_biopharma"
       ],
-      "close": 126.08000183105469,
+      "close": 122.12999725341797,
       "target": 90.0,
       "status": "Above Target",
-      "distance_pct": 40.09
+      "distance_pct": 35.7
     },
     {
       "ticker": "TEM",
       "radars": [
         "ai_biopharma"
       ],
-      "close": 68.2699966430664,
+      "close": 66.56999969482422,
       "target": 48.0,
       "status": "Above Target",
-      "distance_pct": 42.23
+      "distance_pct": 38.69
     },
     {
       "ticker": "TXG",
       "radars": [
         "ai_biopharma"
       ],
-      "close": 69.06999969482422,
+      "close": 70.81999969482422,
       "target": 45.0,
       "status": "Above Target",
-      "distance_pct": 53.49
+      "distance_pct": 57.38
     },
     {
       "ticker": "IAM",
       "radars": [
         "ai_biopharma"
       ],
-      "close": 20.350000381469727,
+      "close": 21.75,
       "target": 11.0,
       "status": "Above Target",
-      "distance_pct": 85.0
+      "distance_pct": 97.73
     }
   ],
   "buy_zone_summary": {
@@ -759,14 +1079,10 @@
       "feeds_ok": [
         "clinicaltrials",
         "openfda",
+        "biorxiv",
         "pubmed"
       ],
-      "feeds_failed": [
-        {
-          "feed": "biorxiv",
-          "error": "bioinformatics: bioRxiv bioinformatics: HTTP 500"
-        }
-      ],
+      "feeds_failed": [],
       "http_429_count": 0,
       "feed_detail": {
         "clinicaltrials": {
@@ -797,8 +1113,8 @@
           "lookback_days": 365
         },
         "biorxiv": {
-          "papers_scanned": 125,
-          "matched_in_lookback": 1,
+          "papers_scanned": 299,
+          "matched_in_lookback": 15,
           "categories": [
             "bioinformatics",
             "genomics",
@@ -807,14 +1123,14 @@
         },
         "pubmed": {
           "matched_in_lookback": 100,
-          "query_count": "1021"
+          "query_count": "1041"
         }
       },
       "http_telemetry": {
-        "non_200": 40,
-        "requests": 117,
+        "non_200": 32,
+        "requests": 116,
         "cache_hits": 0,
-        "retries": 7,
+        "retries": 0,
         "http_429_count": 0
       }
     },
@@ -952,10 +1268,10 @@
         }
       },
       "http_telemetry": {
-        "non_200": 41,
+        "non_200": 34,
         "requests": 135,
         "cache_hits": 0,
-        "retries": 7,
+        "retries": 0,
         "http_429_count": 0
       }
     },
@@ -975,7 +1291,7 @@
           "revenue_nt_billion": 561.91,
           "mom_pct": -4.3,
           "yoy_pct": 63.5,
-          "investor_page_http_status": 403,
+          "investor_page_http_status": 200,
           "investor_page_note": "bot wall expected; SEC 6-K is the primary route"
         },
         "taiwan_mof": {
@@ -1050,10 +1366,10 @@
         }
       },
       "http_telemetry": {
-        "non_200": 46,
-        "requests": 189,
+        "non_200": 40,
+        "requests": 191,
         "cache_hits": 1,
-        "retries": 7,
+        "retries": 2,
         "http_429_count": 0
       }
     }
