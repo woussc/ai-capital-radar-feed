@@ -1,6 +1,6 @@
 {
   "radar": "ai_biopharma",
-  "generated_at_utc": "2026-12-25T18:53:12.892357+00:00",
+  "generated_at_utc": "2026-12-28T03:09:59.620903+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -40,8 +40,8 @@
         "lookback_days": 365
       },
       "biorxiv": {
-        "papers_scanned": 299,
-        "matched_in_lookback": 15,
+        "papers_scanned": 230,
+        "matched_in_lookback": 14,
         "categories": [
           "bioinformatics",
           "genomics",
@@ -50,150 +50,161 @@
       },
       "pubmed": {
         "matched_in_lookback": 100,
-        "query_count": "1041"
+        "query_count": "974"
       }
     },
     "http_telemetry": {
       "non_200": 32,
-      "requests": 116,
+      "requests": 113,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
     }
   },
-  "packet_count": 12,
+  "packet_count": 13,
   "packets": [
     {
       "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
+      "source_type": "biorxiv_tier4_preprint",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2027-02-02",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43138860/",
-      "verbatim_excerpt": "PubMed 43138860: Metagenomic mining of bacteriophage endolysins identifies a broad-spectrum antimicrobial for dairy preservation.",
-      "delta_hash": "2a94e9c0dcb19331e58151743f85d556a43671b67c03ec1d1e4d4d7a274dd190",
+      "event_date": "2026-12-25",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775061",
+      "verbatim_excerpt": "bioRxiv preprint: PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+      "delta_hash": "f5c3c3a30f0b5d0e12275ca53efd435cb7805acfcfef243d9f651ce2eabc39fc",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-25",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774799",
+      "verbatim_excerpt": "bioRxiv preprint: CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+      "delta_hash": "f9999cb9d6d82c577c74f8fbd91155af2091007b821a58dcbe7fb44b416cc6c2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241333/",
-      "verbatim_excerpt": "PubMed 43241333: A whole body-scale Affibody-based platform for cell-selective in vivo gene therapy.",
-      "delta_hash": "02d5ed0031649c7d0b9e975f8379b41e7fc2b7c19dbd5199587255b94edee687",
+      "event_date": "2027-03-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43186941/",
+      "verbatim_excerpt": "PubMed 43186941: Sex and age differences in the use of diagnostic testing for ischemia and outcomes over a 10-year follow-up period in Denmark - a nationwide, register-based follow-up study.",
+      "delta_hash": "70287221e1960fd19bc53d7ec97c9969e25def54bb38f3be03ef10b2517b4e09",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241271/",
-      "verbatim_excerpt": "PubMed 43241271: Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.",
-      "delta_hash": "99828345c3439ecdd8365d9b4cd1f150fbce3a0b3d7aa0ab47316dbf1dff5d44",
+      "event_date": "2027-01-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132164/",
+      "verbatim_excerpt": "PubMed 43132164: Using in vitro pharmacological profiling to support risk assessment of pharmaceuticals and cosmetic chemicals: Outcomes from a joint ICCS-IQ DruSafe workshop.",
+      "delta_hash": "360740ba2e8e0256a8114c80f0aa1a60cb3d1a6113421fa48edc62f160b445c4",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241114/",
-      "verbatim_excerpt": "PubMed 43241114: Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.",
-      "delta_hash": "37ffcad1a76ee128004ef2c4bbd0c76f3cde89298205ea49bb11e2cada1d4c9f",
+      "event_date": "2027-01-08",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43166016/",
+      "verbatim_excerpt": "PubMed 43166016: AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept.",
+      "delta_hash": "84a7c15d09c04e48bfdc7183632707d4fda1d7aca461acea9c08c53a314eefe7",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240893/",
-      "verbatim_excerpt": "PubMed 43240893: Home screening for the early detection of atrial fibrillation in elderly hypertensive patients with left atrial enlargement: the DEFINE-AF study.",
-      "delta_hash": "a2fe4145804b03e1b8ace2d59433e7b92a44b5e019cd99e6dbf66ada5680b558",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43206362/",
+      "verbatim_excerpt": "PubMed 43206362: Scalable Mechanochemical Metal-Free Nitroarene Reductions With Sodium Dithionite: From Ball Milling to Resonant Acoustic Mixing for Active Pharmaceutical Ingredients Synthesis.",
+      "delta_hash": "d63079522bd7f44b6002747024f811e73d3fe0f1ed87be1c11a460de74e43629",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240793/",
-      "verbatim_excerpt": "PubMed 43240793: [Which center-level factors are associated with ultrasound use before operative delivery? A secondary Analysis of the INSTRUMODA cohort].",
-      "delta_hash": "5a0b2dce9735517469bc8189e6c99e4a91fc21cf38839587692577d187b2f539",
+      "event_date": "2026-12-26",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43243300/",
+      "verbatim_excerpt": "PubMed 43243300: GLP-1 receptor agonists and DPP-4 inhibitors - kidney and cardiovascular physiology: systematic review and protocol for the GLAD-KID collaborative meta-analysis.",
+      "delta_hash": "ba2e0fd6dd2f1aae57fc51eb488a4e794cc7d14d0000c52a1e1f13b5de0e759c",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240688/",
-      "verbatim_excerpt": "PubMed 43240688: Open-source statistical reporting templates for recruitment time and participant count predictions at the design stage of clinical trials.",
-      "delta_hash": "79d40a1a4d84bf154879757965876135119c36cc80b485c01f3533a2c9ccc4e9",
+      "event_date": "2026-12-26",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43243277/",
+      "verbatim_excerpt": "PubMed 43243277: Defining Leak Integrity for Single-Use Systems: Towards an Audit-Ready Approach under EU GMP Annex 1.",
+      "delta_hash": "3c5a25abc50c93def5192f085b77268b357fed978d6f330f9c061a3200ab79b8",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240670/",
-      "verbatim_excerpt": "PubMed 43240670: Preservative loss in tubing during static holds: Cause analysis and recommendations for manufacture of 2-phenoxyethanol preservative-containing formulations.",
-      "delta_hash": "037c6d46ad8ffb12d6cc8ab651742a381878af87c61935134acdfd84c9a1cc2b",
+      "event_date": "2026-12-26",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43243029/",
+      "verbatim_excerpt": "PubMed 43243029: RiePair-PPI: Riemannian pair modeling for multi-label protein-protein interaction type prediction.",
+      "delta_hash": "dff6b23e4315a2af79b828fd2135d824e18595a0c65cd39e5c00b13def31386b",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240641/",
-      "verbatim_excerpt": "PubMed 43240641: Analysis of solid hydrolysate cell culture media by FT-IR spectroscopy and water activity: effects of water ingress.",
-      "delta_hash": "84c339e8e6d894d1698fe35a91714775434fa5e01539959e4628c41e016f0764",
+      "event_date": "2026-12-26",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242585/",
+      "verbatim_excerpt": "PubMed 43242585: Characterization of Semaglutide-Preservative Interactions by Small-Angle X-ray Scattering, NMR Spectroscopy, and Molecular Simulations.",
+      "delta_hash": "8e7ad733eae43db96c95f589e27dc09ec00a91fbde424a644ea4f0340dd2b0a0",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240165/",
-      "verbatim_excerpt": "PubMed 43240165: Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.",
-      "delta_hash": "1f775fa98a129c9b0c95946863d436f0f2a98094f1ec4f3cdfd876d17985f680",
+      "event_date": "2026-12-26",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+      "verbatim_excerpt": "PubMed 43242101: DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning.",
+      "delta_hash": "3d7023807ea350aa4cbef49eb9a5a00ffec3a217f902d0cf93171c244c1de08e",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240138/",
-      "verbatim_excerpt": "PubMed 43240138: Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.",
-      "delta_hash": "a735653995c889bb142bc4145f8fb598db54f8d1eebe984bada713f0dcb343c2",
+      "event_date": "2026-12-25",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242242/",
+      "verbatim_excerpt": "PubMed 43242242: Psychiatric symptoms among individuals undergoing evaluation for liver transplantation.",
+      "delta_hash": "8b525fd6f4b749d9631ecc6ee003f139cf36039e37259543157ac04737e1e320",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-24",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240108/",
-      "verbatim_excerpt": "PubMed 43240108: Electronic Structure and Spin Coherence Properties of the Negatively Charged Vacancy in Germanium.",
-      "delta_hash": "03c87327c42558c32b049b730595ac9b16ae1a0dff6c52c2a929a859a69e16fd",
+      "event_date": "2026-12-25",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241949/",
+      "verbatim_excerpt": "PubMed 43241949: Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology.",
+      "delta_hash": "b6efede2e68adee62a05e339764d9b470b95e864959afca76532c8f1e717140f",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-25T18:53:12.892357+00:00"
+      "fetched_at_utc": "2026-12-28T03:09:59.620903+00:00"
     }
   ]
 }

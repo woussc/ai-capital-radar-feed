@@ -1,11 +1,10 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-25T18:54:41.198352+00:00",
+  "generated_at_utc": "2026-12-28T03:11:20.413048+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
       "ferc_elibrary",
-      "nrc_smr",
       "pjm_queue",
       "ercot_queue"
     ],
@@ -13,6 +12,10 @@
       {
         "feed": "eia_860m",
         "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+      },
+      {
+        "feed": "nrc_smr",
+        "error": "SMR: NRC page HTTP 403 https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/nuscale"
       }
     ],
     "http_429_count": 0,
@@ -49,7 +52,6 @@
       },
       "nrc_smr": {
         "vendors_checked": [
-          "SMR",
           "OKLO",
           "TERRAPOWER",
           "KAIROS",
@@ -136,8 +138,8 @@
       }
     },
     "http_telemetry": {
-      "non_200": 34,
-      "requests": 135,
+      "non_200": 35,
+      "requests": 132,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0

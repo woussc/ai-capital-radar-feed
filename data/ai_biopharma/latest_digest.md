@@ -1,80 +1,86 @@
 # ai_biopharma — latest digest
 
-Generated: 2026-12-25T18:53:12.892357+00:00
+Generated: 2026-12-28T03:09:59.620903+00:00
 Baseline run: False
-Packets: 12
+Packets: 13
 Feeds OK: clinicaltrials, openfda, biorxiv, pubmed
 Feeds failed: none
 HTTP 429 count: 0
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-02-02
+## [low] AI_BIOPHARMA — biorxiv_tier4_preprint — 2026-12-25
 
-PubMed 43138860: Metagenomic mining of bacteriophage endolysins identifies a broad-spectrum antimicrobial for dairy preservation.
+bioRxiv preprint: PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models
 
-https://pubmed.ncbi.nlm.nih.gov/43138860/
+https://www.biorxiv.org/content/10.64898/2026.12.18.775061
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — biorxiv_tier4_preprint — 2026-12-25
 
-PubMed 43241333: A whole body-scale Affibody-based platform for cell-selective in vivo gene therapy.
+bioRxiv preprint: CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance
 
-https://pubmed.ncbi.nlm.nih.gov/43241333/
+https://www.biorxiv.org/content/10.64898/2026.12.17.774799
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-03-01
 
-PubMed 43241271: Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.
+PubMed 43186941: Sex and age differences in the use of diagnostic testing for ischemia and outcomes over a 10-year follow-up period in Denmark - a nationwide, register-based follow-up study.
 
-https://pubmed.ncbi.nlm.nih.gov/43241271/
+https://pubmed.ncbi.nlm.nih.gov/43186941/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-01
 
-PubMed 43241114: Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.
+PubMed 43132164: Using in vitro pharmacological profiling to support risk assessment of pharmaceuticals and cosmetic chemicals: Outcomes from a joint ICCS-IQ DruSafe workshop.
 
-https://pubmed.ncbi.nlm.nih.gov/43241114/
+https://pubmed.ncbi.nlm.nih.gov/43132164/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-08
 
-PubMed 43240893: Home screening for the early detection of atrial fibrillation in elderly hypertensive patients with left atrial enlargement: the DEFINE-AF study.
+PubMed 43166016: AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept.
 
-https://pubmed.ncbi.nlm.nih.gov/43240893/
+https://pubmed.ncbi.nlm.nih.gov/43166016/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-28
 
-PubMed 43240793: [Which center-level factors are associated with ultrasound use before operative delivery? A secondary Analysis of the INSTRUMODA cohort].
+PubMed 43206362: Scalable Mechanochemical Metal-Free Nitroarene Reductions With Sodium Dithionite: From Ball Milling to Resonant Acoustic Mixing for Active Pharmaceutical Ingredients Synthesis.
 
-https://pubmed.ncbi.nlm.nih.gov/43240793/
+https://pubmed.ncbi.nlm.nih.gov/43206362/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-26
 
-PubMed 43240688: Open-source statistical reporting templates for recruitment time and participant count predictions at the design stage of clinical trials.
+PubMed 43243300: GLP-1 receptor agonists and DPP-4 inhibitors - kidney and cardiovascular physiology: systematic review and protocol for the GLAD-KID collaborative meta-analysis.
 
-https://pubmed.ncbi.nlm.nih.gov/43240688/
+https://pubmed.ncbi.nlm.nih.gov/43243300/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-26
 
-PubMed 43240670: Preservative loss in tubing during static holds: Cause analysis and recommendations for manufacture of 2-phenoxyethanol preservative-containing formulations.
+PubMed 43243277: Defining Leak Integrity for Single-Use Systems: Towards an Audit-Ready Approach under EU GMP Annex 1.
 
-https://pubmed.ncbi.nlm.nih.gov/43240670/
+https://pubmed.ncbi.nlm.nih.gov/43243277/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-26
 
-PubMed 43240641: Analysis of solid hydrolysate cell culture media by FT-IR spectroscopy and water activity: effects of water ingress.
+PubMed 43243029: RiePair-PPI: Riemannian pair modeling for multi-label protein-protein interaction type prediction.
 
-https://pubmed.ncbi.nlm.nih.gov/43240641/
+https://pubmed.ncbi.nlm.nih.gov/43243029/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-26
 
-PubMed 43240165: Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.
+PubMed 43242585: Characterization of Semaglutide-Preservative Interactions by Small-Angle X-ray Scattering, NMR Spectroscopy, and Molecular Simulations.
 
-https://pubmed.ncbi.nlm.nih.gov/43240165/
+https://pubmed.ncbi.nlm.nih.gov/43242585/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-26
 
-PubMed 43240138: Cost-Effectiveness Analysis of Influenza Vaccination With a High-Dose Vaccine Versus an Adjuvanted Quadrivalent Vaccine in Older Adults in Spain.
+PubMed 43242101: DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning.
 
-https://pubmed.ncbi.nlm.nih.gov/43240138/
+https://pubmed.ncbi.nlm.nih.gov/43242101/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-24
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-25
 
-PubMed 43240108: Electronic Structure and Spin Coherence Properties of the Negatively Charged Vacancy in Germanium.
+PubMed 43242242: Psychiatric symptoms among individuals undergoing evaluation for liver transplantation.
 
-https://pubmed.ncbi.nlm.nih.gov/43240108/
+https://pubmed.ncbi.nlm.nih.gov/43242242/
+
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-25
+
+PubMed 43241949: Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology.
+
+https://pubmed.ncbi.nlm.nih.gov/43241949/
