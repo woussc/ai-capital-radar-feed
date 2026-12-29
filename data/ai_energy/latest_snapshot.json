@@ -1,10 +1,11 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-28T22:50:00.079224+00:00",
+  "generated_at_utc": "2026-12-29T04:52:12.911832+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
       "ferc_elibrary",
+      "nrc_smr",
       "pjm_queue",
       "ercot_queue"
     ],
@@ -12,10 +13,6 @@
       {
         "feed": "eia_860m",
         "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
-      },
-      {
-        "feed": "nrc_smr",
-        "error": "KAIROS: NRC page HTTP 403 https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/kairos-power-llc"
       }
     ],
     "http_429_count": 0,
@@ -55,6 +52,7 @@
           "SMR",
           "OKLO",
           "TERRAPOWER",
+          "KAIROS",
           "XENERGY"
         ]
       },
@@ -138,25 +136,13 @@
       }
     },
     "http_telemetry": {
-      "non_200": 34,
-      "requests": 132,
+      "non_200": 33,
+      "requests": 131,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
     }
   },
-  "packet_count": 1,
-  "packets": [
-    {
-      "radar": "ai_energy_grid",
-      "source_type": "ferc_submittal",
-      "entity_ticker": "FERC_RM26_4",
-      "event_date": "2026-12-28",
-      "source_url": "https://elibrary.ferc.gov/eLibrary/search",
-      "verbatim_excerpt": "FERC Submittal 20261228-5153 in RM26-4 family (RM26-4-000), filed 2026-12-28: Comments of Elaine McCarty re FERC\u2019s consideration of national rules governing the connection of large electricity consumers to the interstate transmission system under RM26-4. [Comments/Protest/Rulemaking Comment]",
-      "delta_hash": "4008c7b10e01921476ec357eec946fa38c090ec4a177634108715e60dd91b4e1",
-      "severity_hint": "medium",
-      "fetched_at_utc": "2026-12-28T22:50:00.079224+00:00"
-    }
-  ]
+  "packet_count": 0,
+  "packets": []
 }
