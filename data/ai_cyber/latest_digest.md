@@ -1,6 +1,6 @@
 # ai_cybersecurity — latest digest
 
-Generated: 2026-12-29T04:50:41.377007+00:00
+Generated: 2026-12-29T20:14:22.580768+00:00
 Baseline run: False
 Packets: 0
 Feeds OK: cisa_kev, sec_8k_item105, mitre_stix, fedramp

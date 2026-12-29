@@ -1,6 +1,6 @@
 {
   "radar": "ai_biopharma",
-  "generated_at_utc": "2026-12-29T04:50:45.779903+00:00",
+  "generated_at_utc": "2026-12-29T20:14:26.792848+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -13,19 +13,19 @@
     "http_429_count": 0,
     "feed_detail": {
       "clinicaltrials": {
-        "tracked_studies": 18842,
+        "tracked_studies": 18844,
         "studies_by_ticker": {
           "GENB": 6,
           "IAM": 2,
           "RXRX": 14,
           "SDGR": 3,
           "ABCL": 2,
-          "LLY": 2151,
+          "LLY": 2152,
           "ABSI": 1,
           "RLAY": 5,
           "TEM": 14,
           "NVO": 1448,
-          "PFE": 4266,
+          "PFE": 4267,
           "AZN": 3522,
           "MRK": 2421,
           "SNY": 2351,
@@ -40,8 +40,8 @@
         "lookback_days": 365
       },
       "biorxiv": {
-        "papers_scanned": 215,
-        "matched_in_lookback": 6,
+        "papers_scanned": 261,
+        "matched_in_lookback": 8,
         "categories": [
           "bioinformatics",
           "genomics",
@@ -50,17 +50,260 @@
       },
       "pubmed": {
         "matched_in_lookback": 100,
-        "query_count": "981"
+        "query_count": "997"
       }
     },
     "http_telemetry": {
       "non_200": 32,
-      "requests": 113,
+      "requests": 114,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
     }
   },
-  "packet_count": 0,
-  "packets": []
+  "packet_count": 22,
+  "packets": [
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "PFE",
+      "event_date": "2007-02-13",
+      "source_url": "https://clinicaltrials.gov/study/NCT00424333",
+      "verbatim_excerpt": "NCT00424333 Six Month Clinical Trial Assessing Efficacy and Safety of Inhaled Insulin in Type 1 Diabetes (lead sponsor: Pfizer): new tracked study, status COMPLETED",
+      "delta_hash": "adfffd2ec207d49c885602e8ed28d9d6f68bb1892e26c2a5663608fc39b067e5",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "ROCHE",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT02242942",
+      "verbatim_excerpt": "NCT02242942 Comparison of the Treatments of Obinutuzumab + Venetoclax Versus Obinutuzumab + Chlorambucil in Patients With Chronic Lymphocytic Leukemia (lead sponsor: Hoffmann-La Roche): primary completion 2018-08-17 -> 2025-08-27 (slip 2567 days)",
+      "delta_hash": "7029e6bda0b9a5e54ca6e7d35c432a91b97ab1b631a399ed617a87e7ce431eec",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "AZN",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT03703297",
+      "verbatim_excerpt": "NCT03703297 Study of Durvalumab + Tremelimumab, Durvalumab, and Placebo in Limited Stage Small-Cell Lung Cancer in Patients Who Have Not Progressed Following Concurrent Chemoradiation Therapy (lead sponsor: AstraZeneca): status ACTIVE_NOT_RECRUITING -> COMPLETED",
+      "delta_hash": "ffc90f403a664b8326f7e5e54639fc1c96fa7f692b484b5dd5ef4f7e2e21a97d",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "AZN",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT05573893",
+      "verbatim_excerpt": "NCT05573893 PROVIDENCE - Prospective Non-interventional Study (NIS) to Examine Patient-reported Outcomes and Real-world Clinical Data in Patients With HER2-positive, HER2-low or HER2-ultralow Unresectable or Metastatic Breast Cancer Treated With Trastuzumab Deruxtecan (lead sponsor: AstraZeneca): primary completion 2031-12-31 -> 2033-06-30 (slip 547 days)",
+      "delta_hash": "45bdaa7116cb4f293f1fec69e58f8faeedb43f8e1b00b5fa39d44405775f8ea1",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "AZN",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT06795022",
+      "verbatim_excerpt": "NCT06795022 First in Human Study to Evaluate AZD9793 in Participants With Advanced or Metastatic Solid Tumours (lead sponsor: AstraZeneca): status RECRUITING -> ACTIVE_NOT_RECRUITING",
+      "delta_hash": "349553af5491581103ca902b7b45e760b9defb3ac751ddd0b3493c61974a5baf",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "PFE",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT07508241",
+      "verbatim_excerpt": "NCT07508241 A Study to Learn About the Effect of Study Medicine Called PF-08653944 on How Quickly the Stomach Empties Its Content in Healthy Adults With Overweight or Obesity (lead sponsor: Pfizer): status ACTIVE_NOT_RECRUITING -> COMPLETED",
+      "delta_hash": "a1c7b1dfd30c57425b4aa7094410cd44954f815af7272268e9c3831ea885bb4e",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "MRK",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT07600775",
+      "verbatim_excerpt": "NCT07600775 A Clinical Trial of MK-8527 and Rifampin in Adult Participants With Latent Tuberculosis Infection (MK-8527-019) (lead sponsor: Merck Sharp & Dohme LLC): status NOT_YET_RECRUITING -> RECRUITING",
+      "delta_hash": "449f600fe9be79ad8124c1df4c8c0edcfead954768b91360e590b529b70274dc",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "ROCHE",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT07973121",
+      "verbatim_excerpt": "NCT07973121 A Study of RO7942003 in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration (lead sponsor: Genentech, Inc.): status NOT_YET_RECRUITING -> RECRUITING",
+      "delta_hash": "7e71b7ac3721331f2bcace183125e28140fe9bd7393be7238c52b5613a7fb6ca",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "clinicaltrials_status_change",
+      "entity_ticker": "LLY",
+      "event_date": "2026-12-29",
+      "source_url": "https://clinicaltrials.gov/study/NCT08018231",
+      "verbatim_excerpt": "NCT08018231 A Study of LY4279635 in Participants With Obesity or Overweight Who Are Otherwise Healthy (lead sponsor: Eli Lilly and Company): new tracked study, status NOT_YET_RECRUITING",
+      "delta_hash": "7fbd7dc3d9d442b15134343718bfb865a3dd21cd5385a89c74056903dedabdec",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-29",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776396",
+      "verbatim_excerpt": "bioRxiv preprint: Towards a map of the universe of zinc-proteins: a structural classification of the zinc-binding sites of 1.3 million proteins",
+      "delta_hash": "679e10b6e59ecdb1c0a3be04e12c828aafae9daef911328692a256f2024b37cb",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-29",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776583",
+      "verbatim_excerpt": "bioRxiv preprint: Protein function prediction across T2T genomes via self improving multimodal reasoning",
+      "delta_hash": "95196d63d2d61ea616dec51845c85febb17c45a59e58522f4bccb2f6ef70ea96",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-31",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252617/",
+      "verbatim_excerpt": "PubMed 43252617: Stable isotope tracing and MetaBridge AI agent prediction reveal strain-specific gut microbial conversion of inulin to pentadecanoic acid.",
+      "delta_hash": "a9d55916cdfed2567d1dc73f3a4253b7532f61e3381a2f9798e01cee3b1a0348",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-29",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43253023/",
+      "verbatim_excerpt": "PubMed 43253023: Establishing a Controlled Human Infection Model with a contemporary Respiratory Syncytial Virus B challenge agent in healthy participants.",
+      "delta_hash": "8342682ed24ec17865b120449b991583bed021b1377344cad2d8dcdf40df76c7",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-29",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252827/",
+      "verbatim_excerpt": "PubMed 43252827: Avoiding the Amorphous Dispersion: A Crystalline Salt-Polymer Blend for LOXO-260 (LY3838915).",
+      "delta_hash": "c88611bb95105c2d953e9d98fe36a8a8e366893887fcb0d7d05650cd666a99e5",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-29",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252561/",
+      "verbatim_excerpt": "PubMed 43252561: Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices.",
+      "delta_hash": "8e33ce7c706e220f1888b4e0809ce9503470be9bf2a6ae03e3f3d3f9c8abba25",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251635/",
+      "verbatim_excerpt": "PubMed 43251635: Periodontitis and immunosenescence: Mechanisms, systemic consequences, and emerging therapeutic targets.",
+      "delta_hash": "4ea24e4f76543c1055ac4e171f0dc4937edc8b0b35c4cb7c594a484c3e5f9220",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251136/",
+      "verbatim_excerpt": "PubMed 43251136: Phase 1, open-label, first-in-human, dose-escalation study of SAR444881, a first-in-class anti-ILT2 antibody, administered alone and in combination with pembrolizumab or cetuximab in patients with advanced solid tumors.",
+      "delta_hash": "f6ba9164c18eab8b2650d76c7ba614e7f04408f4470f615b20711c0ce3f5e9d3",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251029/",
+      "verbatim_excerpt": "PubMed 43251029: Expanding the Chemically Addressable Repertoire of Underexplored E3 Ligases for Targeted Protein Degradation.",
+      "delta_hash": "81910adfb4f1b5fc410849f690da4ae31d4967a40a16c1fe135a1f4b09e3a76a",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251003/",
+      "verbatim_excerpt": "PubMed 43251003: Single-cell analysis of a treatment-na\u00efve adult IBD inception cohort identifies a Galectin-centred inflammatory module and Galectin-9 as a marker of disease activity.",
+      "delta_hash": "1a5677b86df3eb15fa28e18aab4c881ff12920e8f52dda563b74c614b5ad3410",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250854/",
+      "verbatim_excerpt": "PubMed 43250854: Expert consensus on the psychosocial and emotional management of alopecia areata in adult and pediatric populations: practical recommendations from a Delphi study.",
+      "delta_hash": "9748fc669135e98f4b83bf0dc2304731420d56063e5ff252e31cd6672cf68a8a",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-28",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250683/",
+      "verbatim_excerpt": "PubMed 43250683: Engineered human colorectal tumor microenvironments capture stromal and immune determinants of immunotherapy response.",
+      "delta_hash": "c201a2dfa3eb541ca083931ae60564349e14432fd6861dd8223b8a69af0a39cc",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2026-12-25",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250645/",
+      "verbatim_excerpt": "PubMed 43250645: Small-molecule recognition by glycosylated human CD44: solution NMR challenges binding modes derived from non-glycosylated structures.",
+      "delta_hash": "e7fbe91dfb6e402395ee27ea747ec98965404ea980ec83264a81bfe551f3fda2",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-29T20:14:26.792848+00:00"
+    }
+  ]
 }
