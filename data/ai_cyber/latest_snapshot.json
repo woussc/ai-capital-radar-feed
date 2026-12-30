@@ -1,6 +1,6 @@
 {
   "radar": "ai_cybersecurity",
-  "generated_at_utc": "2026-12-30T03:41:33.179177+00:00",
+  "generated_at_utc": "2026-12-30T19:46:32.420178+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -13,8 +13,8 @@
     "http_429_count": 0,
     "feed_detail": {
       "cisa_kev": {
-        "catalog_version": "2026.12.29",
-        "catalog_count": 1874,
+        "catalog_version": "2026.12.30",
+        "catalog_count": 1882,
         "tracked_vendor_entries": 562
       },
       "sec_8k_item105": {

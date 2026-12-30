@@ -1,6 +1,6 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-30T03:43:02.680053+00:00",
+  "generated_at_utc": "2026-12-30T19:48:08.226578+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -136,13 +136,25 @@
       }
     },
     "http_telemetry": {
-      "non_200": 33,
+      "non_200": 32,
       "requests": 130,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
     }
   },
-  "packet_count": 0,
-  "packets": []
+  "packet_count": 1,
+  "packets": [
+    {
+      "radar": "ai_energy_grid",
+      "source_type": "nrc_licensing_page_change",
+      "entity_ticker": "XENERGY",
+      "event_date": "2026-12-30",
+      "source_url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/x-energy-llc-xe-100",
+      "verbatim_excerpt": "NRC licensing page changed for X-energy (XENERGY): X-energy LLC \u2013 XE-100 | Nuclear Regulatory Commission | X-energy LLC \u2013 XE-100 | X-energy LLC \u2013 XE-100 | X-energy LLC \u2013 XE-100",
+      "delta_hash": "fd1ac2ef144ce1306c98eb68d2b9d6cb630891114174777c673c15e721612f1d",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2026-12-30T19:48:08.226578+00:00"
+    }
+  ]
 }
