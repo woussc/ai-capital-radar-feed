@@ -1,6 +1,6 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-29T20:15:56.109782+00:00",
+  "generated_at_utc": "2026-12-30T03:43:02.680053+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -137,7 +137,7 @@
     },
     "http_telemetry": {
       "non_200": 33,
-      "requests": 132,
+      "requests": 130,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
