@@ -1,18 +1,21 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-31T03:50:58.637059+00:00",
+  "generated_at_utc": "2026-12-31T20:04:44.255270+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
       "ferc_elibrary",
-      "nrc_smr",
       "pjm_queue",
       "ercot_queue"
     ],
     "feeds_failed": [
       {
         "feed": "eia_860m",
-        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 55956 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+        "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 56011 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
+      },
+      {
+        "feed": "nrc_smr",
+        "error": "TERRAPOWER: NRC page HTTP 403 https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/natrium; KAIROS: NRC page HTTP 403 https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/kairos-power-llc"
       }
     ],
     "http_429_count": 0,
@@ -51,8 +54,6 @@
         "vendors_checked": [
           "SMR",
           "OKLO",
-          "TERRAPOWER",
-          "KAIROS",
           "XENERGY"
         ]
       },
@@ -136,8 +137,8 @@
       }
     },
     "http_telemetry": {
-      "non_200": 33,
-      "requests": 131,
+      "non_200": 37,
+      "requests": 135,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0

@@ -1,6 +1,6 @@
 {
   "radar": "ai_biopharma",
-  "generated_at_utc": "2026-12-31T03:49:44.418377+00:00",
+  "generated_at_utc": "2026-12-31T20:01:55.114170+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -40,8 +40,8 @@
         "lookback_days": 365
       },
       "biorxiv": {
-        "papers_scanned": 252,
-        "matched_in_lookback": 7,
+        "papers_scanned": 310,
+        "matched_in_lookback": 9,
         "categories": [
           "bioinformatics",
           "genomics",
@@ -50,304 +50,205 @@
       },
       "pubmed": {
         "matched_in_lookback": 100,
-        "query_count": "1020"
+        "query_count": "1036"
       }
     },
     "http_telemetry": {
-      "non_200": 33,
-      "requests": 114,
+      "non_200": 32,
+      "requests": 115,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
     }
   },
-  "packet_count": 26,
+  "packet_count": 17,
   "packets": [
     {
       "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
+      "source_type": "biorxiv_tier4_preprint",
+      "entity_ticker": "TXG",
+      "event_date": "2026-12-31",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777593",
+      "verbatim_excerpt": "bioRxiv preprint: dbVisuals: interactive, database-backed visualization of spatial omics data",
+      "delta_hash": "8d50a3140bbf210eeba57aed33bf4117a794a4027f727089b3467fdbedb5d6d1",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "biorxiv_tier4_preprint",
       "entity_ticker": "AI_BIOPHARMA",
       "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43055535/",
-      "verbatim_excerpt": "PubMed 43055535: Deep longitudinal phenotyping of a single individual enables host-microbiome metabolic modeling over 3.6 years.",
-      "delta_hash": "13839685f1de19fb50d6e310643bfdbec67da7ae106c69f96f46a5a147d79916",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777537",
+      "verbatim_excerpt": "bioRxiv preprint: Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+      "delta_hash": "aeadfa30e8f9b6067f5b7184ddbb2f74f6964516f95895a5ee5426d25443cc42",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-01-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261761/",
+      "verbatim_excerpt": "PubMed 43261761: Estimated public health impact and disease-related costs avoided when closing substantial RSV prevention uptake gaps among US infants born December-March and in the out-of-season birth cohort.",
+      "delta_hash": "a6480184712b0c047db8a78049000f7bbfa509d2f4764c57e2eeed1d44dfabf0",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-01-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43261326/",
+      "verbatim_excerpt": "PubMed 43261326: Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer.",
+      "delta_hash": "a1ecdf51bcfaae1cdbf2417249627e2cb2381aeb8e78c0d37246ff9e88867dc8",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-01-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260831/",
+      "verbatim_excerpt": "PubMed 43260831: Unlocking SACT capacity and resource: real-world impact of subcutaneous immunotherapy in a large UK cancer centre.",
+      "delta_hash": "927cabc325edba174047dd812051b9b579f3c8788035b0149d2e97f9178302a4",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-01-18",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43260731/",
+      "verbatim_excerpt": "PubMed 43260731: Establishing the taxonomic status of the mythical East African marozi.",
+      "delta_hash": "83c64eb4bc55f368cdb66b2a8df8b9d897e7155680e7e89f2164069dccd5f618",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
+    },
+    {
+      "radar": "ai_biopharma",
+      "source_type": "pubmed_tier4_literature",
+      "entity_ticker": "AI_BIOPHARMA",
+      "event_date": "2027-01-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139050/",
+      "verbatim_excerpt": "PubMed 43139050: Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controlled, phase 3 TALAPRO-3 trial.",
+      "delta_hash": "81ea5313456416e008d247f116c6c87a61a7eb797e7e2b265662106c34179601",
+      "severity_hint": "low",
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
       "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42999035/",
-      "verbatim_excerpt": "PubMed 42999035: The impact of perceived volume limits on subcutaneous biologic drug development: an industry survey.",
-      "delta_hash": "ac464c64a8a9304e1ac81e5243f9aafa206da8a3096e6fc3d39a0ad082589dac",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259628/",
+      "verbatim_excerpt": "PubMed 43259628: Deep Learning-Assisted Directed Evolution Enhances the Catalytic Activity of Maltotetraose-Forming Amylase.",
+      "delta_hash": "0021b3500077f9be08deaacea42b78ca323ef87067787b6a1c51ad36db5b6c65",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
       "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42904878/",
-      "verbatim_excerpt": "PubMed 42904878: Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.",
-      "delta_hash": "b5591602c66268cc6e27de19e427ca0d25818c446679e8fdd22e8936ba246e59",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259354/",
+      "verbatim_excerpt": "PubMed 43259354: Implementation of guidelines at a national level: Perspectives from a European Society of Cardiology Cardiovascular Round Table.",
+      "delta_hash": "d23d52a2449c599c0432d46fc057e999dd01cecc0d40b306d1dc38c3367316b1",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42878173/",
-      "verbatim_excerpt": "PubMed 42878173: BiotaPredictor: A machine learning framework for predicting drug depletion by the human gut microbiota.",
-      "delta_hash": "c8b55f9831096a1d7780d64497606cdf0ee3a8f713451bec775fbafc21cc0247",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259222/",
+      "verbatim_excerpt": "PubMed 43259222: Cyt-Geist: Current and Future Challenges in Cytometry: Reports of the CYTO 2026 Conference Workshops.",
+      "delta_hash": "6045f6d46fd87aec489879c5f39902e8fc6f096bbaa68d5746aea56ba04ed7a1",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42811772/",
-      "verbatim_excerpt": "PubMed 42811772: Experiences of healthcare access during the COVID-19 pandemic in remote Indigenous communities in Northwest Territories, Canada.",
-      "delta_hash": "beb20245d6e28a03bdc122e8915763077754d593a7b73787f5fcf7a98872b19b",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258988/",
+      "verbatim_excerpt": "PubMed 43258988: Brain-wide mapping identifies novel proglucagon-expressing neuron populations in fed and fasted mice.",
+      "delta_hash": "7a8bb3b096fa6da8a93cb5c0e2652776d9c41f43ee703ee6ea0a5bc5076fbe79",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42735234/",
-      "verbatim_excerpt": "PubMed 42735234: Comorbidity and polypharmacy burden among people living with HIV in the United States stratified by age, sex, and race: updated evidence from a contemporary cohort.",
-      "delta_hash": "6d4b79cef7f78d805e5707bfe23652fd1bd607fde84bf7290abd537d4a904423",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258798/",
+      "verbatim_excerpt": "PubMed 43258798: Revising ICH S7A: A clinical perspective on modernizing safety pharmacology through integrated risk assessment.",
+      "delta_hash": "fee5bf3c7391cc5976a0394be1ac5415e9a8541d83b06ab485abc2eef4ace271",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42723438/",
-      "verbatim_excerpt": "PubMed 42723438: A breast tissue-specific epigenetic clock provides accurate chronological age predictions and reveals de-correlation of age and DNA methylation in tumor-adjacent and tumor samples.",
-      "delta_hash": "316ff52926f8bacb35d45715ff49aebf5fafab4ebf2c371659f34ba8bf58feff",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258788/",
+      "verbatim_excerpt": "PubMed 43258788: Caregiver Utilities: What Is the Upper Anchor?",
+      "delta_hash": "12e0984a2241c5051565cd16f3c67cecf1e3977cee94d26035590174934a9e4d",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42668421/",
-      "verbatim_excerpt": "PubMed 42668421: Quantifying molecular specificity in excipient-driven antibody solubilization.",
-      "delta_hash": "be3711a068c9cc4389132af8dbb0fdfd0431c45e41e0ae2ee436c3773c49510f",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258734/",
+      "verbatim_excerpt": "PubMed 43258734: Patho-adaptive mutations reshape spatial growth activity of Pseudomonas aeruginosa during airway infection.",
+      "delta_hash": "920d743289541deaf611bcb2edbb8a190c7ef44cfad255197001cb4878d3dec6",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42665538/",
-      "verbatim_excerpt": "PubMed 42665538: DyAb: sequence-based antibody design and property prediction in a low-data regime.",
-      "delta_hash": "eac06911b5281af91e4de567693c6bf9a131b6e232e96db3c94a85ff17b64b68",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258688/",
+      "verbatim_excerpt": "PubMed 43258688: Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.",
+      "delta_hash": "1c397378226f62234c6f9e0bcf844c723e457361f9899bf77a73d4344ace7dc2",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42613799/",
-      "verbatim_excerpt": "PubMed 42613799: Mimic antibodies: leveraging ligand mimicry for epitope-targeted antibody discovery.",
-      "delta_hash": "7b6533adb8f3bbde47f76037921bf27e5257fb576aa6b4fa8be1c2284b05cd9c",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258635/",
+      "verbatim_excerpt": "PubMed 43258635: Economic evaluation of first-line treatment strategies for locally advanced or metastatic urothelial carcinoma in France.",
+      "delta_hash": "c0e0fd9b3c52f8d93ca8d752f05756cfa4e687cf14ce7f0b30853533e21e57fc",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     },
     {
       "radar": "ai_biopharma",
       "source_type": "pubmed_tier4_literature",
       "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42459154/",
-      "verbatim_excerpt": "PubMed 42459154: A NANOBODY molecule that blocks MerTK ectodomain cleavage in vitro and in vivo.",
-      "delta_hash": "ced016043b4b168a7220591454d2d254c0c3cdd61cc7e39ca374862d94c2d73f",
+      "event_date": "2026-12-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258222/",
+      "verbatim_excerpt": "PubMed 43258222: Baseline white matter diffusion MRI alterations are associated with subsequent ARIA-E during gantenerumab treatment.",
+      "delta_hash": "ffc039a685c5af343b43bd1d5a922000dce167853c4d216dbe56d74e0179bf8b",
       "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42420197/",
-      "verbatim_excerpt": "PubMed 42420197: Predicting antibody self-association with sequence-structure fusion models: the central role of CSI-BLI in early developability screening.",
-      "delta_hash": "7f1615fcefb58463833ba9ad47a84eb61d1e9b4fb0939625a2ed797f9e5da7ab",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42381379/",
-      "verbatim_excerpt": "PubMed 42381379: Multi-omics analysis of saccharomyces boulardii supplementation reveals coordinated microbiome, metabolic, and immune signaling changes accompanying tumor suppression.",
-      "delta_hash": "e4f14793c1d1d288a9fe824958e1b09a966dd1ce7159df056d7a4370863c3974",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42287270/",
-      "verbatim_excerpt": "PubMed 42287270: Increasing trends in adult obesity in Greenland: a serial cross-sectional study from 1999 through 2018.",
-      "delta_hash": "e832035a66a6c88bd55007095a4b354f6f751510c2c107a0a1703511261cd146",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42273738/",
-      "verbatim_excerpt": "PubMed 42273738: Discovery and optimization of marstacimab, a human monoclonal antibody targeting tissue factor pathway inhibitor for the treatment of hemophilia A and B.",
-      "delta_hash": "728b17a383a0b4e51333c652ff7d74b8f373712f1c171ac343d883c46f78a27c",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42272436/",
-      "verbatim_excerpt": "PubMed 42272436: NMR detects clustering and ultra-weak excipient interactions governing monoclonal antibody viscosity in formulation-relevant conditions.",
-      "delta_hash": "8e02274e2c1658bdd7608c4c84bef21a64f136f3b8bc6b879d98ab56d4cdbd93",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42246474/",
-      "verbatim_excerpt": "PubMed 42246474: Local delivery of SBRT and IL-12 to murine PDAC tumors modulates hematopoiesis.",
-      "delta_hash": "b6649ef29757dba3bf303e1c1d807ea5b91195f43c3b71997356fe118171bdbe",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42200306/",
-      "verbatim_excerpt": "PubMed 42200306: Prediction of antibody non-specificity using protein language models and biophysical parameters.",
-      "delta_hash": "7d3c048b129307676a27fb07427bc9cfa6b3982fa3a11915904749d201c841e3",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42198809/",
-      "verbatim_excerpt": "PubMed 42198809: High-throughput small-angle X-ray scattering reveals effective structure factor transitions linked to high-concentration antibody viscosity.",
-      "delta_hash": "8ac8b97b731a72102f13198f845e4d3b4f95f8360332882852e9c9dcf17e4c56",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42100922/",
-      "verbatim_excerpt": "PubMed 42100922: Machine learning predictions of IgG1 and IgG4 self-association and high-concentration solution properties.",
-      "delta_hash": "bb4d31d740c8a17692439c55e998e928a5e48e18c9ef1119a363d8b51fd59623",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42002835/",
-      "verbatim_excerpt": "PubMed 42002835: Longitudinal gut microbiome dynamics are associated with clinical outcome and toxicity during ibrutinib therapy.",
-      "delta_hash": "cf704309f2f65f0968a1005dee749c80c7d3edd1d1fe13a489601893bf221862",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41936024/",
-      "verbatim_excerpt": "PubMed 41936024: Tokenizing loops of antibodies.",
-      "delta_hash": "e21c107f2bbc38f7ce5060146ce40da75cad3c1520cb829f8f0657044467413d",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41913332/",
-      "verbatim_excerpt": "PubMed 41913332: Mannose receptor contributes to preferential oligomannosidic glycoform clearance in a murine pharmacokinetics model.",
-      "delta_hash": "2f2fe3aa2e0952dcc8f70416d83f6c32203532bd26543ccbcef1a25a4a003181",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41863436/",
-      "verbatim_excerpt": "PubMed 41863436: Structure-based calculation of excipient effects on the viscosity of concentrated antibody solutions.",
-      "delta_hash": "1ea3017b17b7f4d4b76645cf3bcdc8f5bd1b6e4e7d1f63ff2a8bd345f98f6408",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41797001/",
-      "verbatim_excerpt": "PubMed 41797001: NAStructuralDB : structural database to facilitate computational studies of molecular modeling and recognition of proteins with special focus on antibody-antigen interactions.",
-      "delta_hash": "e714558294aa387d6e904a332bd54f4241a63e60086f73294cd723373b13c64b",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
-    },
-    {
-      "radar": "ai_biopharma",
-      "source_type": "pubmed_tier4_literature",
-      "entity_ticker": "AI_BIOPHARMA",
-      "event_date": "2026-12-31",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41684328/",
-      "verbatim_excerpt": "PubMed 41684328: Balancing the extremes for antibody developability: hydrophobic and electrostatic germline framework signatures for CDR-loop compensation.",
-      "delta_hash": "e3f0d58a1498864b977f216563fa857fbecf95162682066a0af139f78fa6f1e8",
-      "severity_hint": "low",
-      "fetched_at_utc": "2026-12-31T03:49:44.418377+00:00"
+      "fetched_at_utc": "2026-12-31T20:01:55.114170+00:00"
     }
   ]
 }

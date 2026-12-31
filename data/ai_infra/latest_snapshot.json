@@ -1,6 +1,6 @@
 {
   "radar": "ai_infrastructure",
-  "generated_at_utc": "2026-12-31T03:51:16.317495+00:00",
+  "generated_at_utc": "2026-12-31T20:05:12.468671+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
@@ -93,8 +93,8 @@
       }
     },
     "http_telemetry": {
-      "non_200": 37,
-      "requests": 185,
+      "non_200": 41,
+      "requests": 189,
       "cache_hits": 1,
       "retries": 0,
       "http_429_count": 0

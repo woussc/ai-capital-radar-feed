@@ -1,164 +1,110 @@
 # ai_biopharma — latest digest
 
-Generated: 2026-12-31T03:49:44.418377+00:00
+Generated: 2026-12-31T20:01:55.114170+00:00
 Baseline run: False
-Packets: 26
+Packets: 17
 Feeds OK: clinicaltrials, openfda, biorxiv, pubmed
 Feeds failed: none
 HTTP 429 count: 0
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] TXG — biorxiv_tier4_preprint — 2026-12-31
 
-PubMed 43055535: Deep longitudinal phenotyping of a single individual enables host-microbiome metabolic modeling over 3.6 years.
+bioRxiv preprint: dbVisuals: interactive, database-backed visualization of spatial omics data
 
-https://pubmed.ncbi.nlm.nih.gov/43055535/
+https://www.biorxiv.org/content/10.64898/2026.12.30.777593
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — biorxiv_tier4_preprint — 2026-12-31
 
-PubMed 42999035: The impact of perceived volume limits on subcutaneous biologic drug development: an industry survey.
+bioRxiv preprint: Structure-informed protein language models for generalizable prediction of protein-protein binding affinity
 
-https://pubmed.ncbi.nlm.nih.gov/42999035/
+https://www.biorxiv.org/content/10.64898/2026.12.30.777537
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-01
 
-PubMed 42904878: Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.
+PubMed 43261761: Estimated public health impact and disease-related costs avoided when closing substantial RSV prevention uptake gaps among US infants born December-March and in the out-of-season birth cohort.
 
-https://pubmed.ncbi.nlm.nih.gov/42904878/
+https://pubmed.ncbi.nlm.nih.gov/43261761/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-01
 
-PubMed 42878173: BiotaPredictor: A machine learning framework for predicting drug depletion by the human gut microbiota.
+PubMed 43261326: Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer.
 
-https://pubmed.ncbi.nlm.nih.gov/42878173/
+https://pubmed.ncbi.nlm.nih.gov/43261326/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-01
 
-PubMed 42811772: Experiences of healthcare access during the COVID-19 pandemic in remote Indigenous communities in Northwest Territories, Canada.
+PubMed 43260831: Unlocking SACT capacity and resource: real-world impact of subcutaneous immunotherapy in a large UK cancer centre.
 
-https://pubmed.ncbi.nlm.nih.gov/42811772/
+https://pubmed.ncbi.nlm.nih.gov/43260831/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-18
 
-PubMed 42735234: Comorbidity and polypharmacy burden among people living with HIV in the United States stratified by age, sex, and race: updated evidence from a contemporary cohort.
+PubMed 43260731: Establishing the taxonomic status of the mythical East African marozi.
 
-https://pubmed.ncbi.nlm.nih.gov/42735234/
+https://pubmed.ncbi.nlm.nih.gov/43260731/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2027-01-01
 
-PubMed 42723438: A breast tissue-specific epigenetic clock provides accurate chronological age predictions and reveals de-correlation of age and DNA methylation in tumor-adjacent and tumor samples.
+PubMed 43139050: Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controlled, phase 3 TALAPRO-3 trial.
 
-https://pubmed.ncbi.nlm.nih.gov/42723438/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 42668421: Quantifying molecular specificity in excipient-driven antibody solubilization.
-
-https://pubmed.ncbi.nlm.nih.gov/42668421/
+https://pubmed.ncbi.nlm.nih.gov/43139050/
 
 ## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
 
-PubMed 42665538: DyAb: sequence-based antibody design and property prediction in a low-data regime.
+PubMed 43259628: Deep Learning-Assisted Directed Evolution Enhances the Catalytic Activity of Maltotetraose-Forming Amylase.
 
-https://pubmed.ncbi.nlm.nih.gov/42665538/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 42613799: Mimic antibodies: leveraging ligand mimicry for epitope-targeted antibody discovery.
-
-https://pubmed.ncbi.nlm.nih.gov/42613799/
+https://pubmed.ncbi.nlm.nih.gov/43259628/
 
 ## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
 
-PubMed 42459154: A NANOBODY molecule that blocks MerTK ectodomain cleavage in vitro and in vivo.
+PubMed 43259354: Implementation of guidelines at a national level: Perspectives from a European Society of Cardiology Cardiovascular Round Table.
 
-https://pubmed.ncbi.nlm.nih.gov/42459154/
+https://pubmed.ncbi.nlm.nih.gov/43259354/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42420197: Predicting antibody self-association with sequence-structure fusion models: the central role of CSI-BLI in early developability screening.
+PubMed 43259222: Cyt-Geist: Current and Future Challenges in Cytometry: Reports of the CYTO 2026 Conference Workshops.
 
-https://pubmed.ncbi.nlm.nih.gov/42420197/
+https://pubmed.ncbi.nlm.nih.gov/43259222/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42381379: Multi-omics analysis of saccharomyces boulardii supplementation reveals coordinated microbiome, metabolic, and immune signaling changes accompanying tumor suppression.
+PubMed 43258988: Brain-wide mapping identifies novel proglucagon-expressing neuron populations in fed and fasted mice.
 
-https://pubmed.ncbi.nlm.nih.gov/42381379/
+https://pubmed.ncbi.nlm.nih.gov/43258988/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42287270: Increasing trends in adult obesity in Greenland: a serial cross-sectional study from 1999 through 2018.
+PubMed 43258798: Revising ICH S7A: A clinical perspective on modernizing safety pharmacology through integrated risk assessment.
 
-https://pubmed.ncbi.nlm.nih.gov/42287270/
+https://pubmed.ncbi.nlm.nih.gov/43258798/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42273738: Discovery and optimization of marstacimab, a human monoclonal antibody targeting tissue factor pathway inhibitor for the treatment of hemophilia A and B.
+PubMed 43258788: Caregiver Utilities: What Is the Upper Anchor?
 
-https://pubmed.ncbi.nlm.nih.gov/42273738/
+https://pubmed.ncbi.nlm.nih.gov/43258788/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42272436: NMR detects clustering and ultra-weak excipient interactions governing monoclonal antibody viscosity in formulation-relevant conditions.
+PubMed 43258734: Patho-adaptive mutations reshape spatial growth activity of Pseudomonas aeruginosa during airway infection.
 
-https://pubmed.ncbi.nlm.nih.gov/42272436/
+https://pubmed.ncbi.nlm.nih.gov/43258734/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42246474: Local delivery of SBRT and IL-12 to murine PDAC tumors modulates hematopoiesis.
+PubMed 43258688: Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.
 
-https://pubmed.ncbi.nlm.nih.gov/42246474/
+https://pubmed.ncbi.nlm.nih.gov/43258688/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42200306: Prediction of antibody non-specificity using protein language models and biophysical parameters.
+PubMed 43258635: Economic evaluation of first-line treatment strategies for locally advanced or metastatic urothelial carcinoma in France.
 
-https://pubmed.ncbi.nlm.nih.gov/42200306/
+https://pubmed.ncbi.nlm.nih.gov/43258635/
 
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
+## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-30
 
-PubMed 42198809: High-throughput small-angle X-ray scattering reveals effective structure factor transitions linked to high-concentration antibody viscosity.
+PubMed 43258222: Baseline white matter diffusion MRI alterations are associated with subsequent ARIA-E during gantenerumab treatment.
 
-https://pubmed.ncbi.nlm.nih.gov/42198809/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 42100922: Machine learning predictions of IgG1 and IgG4 self-association and high-concentration solution properties.
-
-https://pubmed.ncbi.nlm.nih.gov/42100922/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 42002835: Longitudinal gut microbiome dynamics are associated with clinical outcome and toxicity during ibrutinib therapy.
-
-https://pubmed.ncbi.nlm.nih.gov/42002835/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 41936024: Tokenizing loops of antibodies.
-
-https://pubmed.ncbi.nlm.nih.gov/41936024/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 41913332: Mannose receptor contributes to preferential oligomannosidic glycoform clearance in a murine pharmacokinetics model.
-
-https://pubmed.ncbi.nlm.nih.gov/41913332/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 41863436: Structure-based calculation of excipient effects on the viscosity of concentrated antibody solutions.
-
-https://pubmed.ncbi.nlm.nih.gov/41863436/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 41797001: NAStructuralDB : structural database to facilitate computational studies of molecular modeling and recognition of proteins with special focus on antibody-antigen interactions.
-
-https://pubmed.ncbi.nlm.nih.gov/41797001/
-
-## [low] AI_BIOPHARMA — pubmed_tier4_literature — 2026-12-31
-
-PubMed 41684328: Balancing the extremes for antibody developability: hydrophobic and electrostatic germline framework signatures for CDR-loop compensation.
-
-https://pubmed.ncbi.nlm.nih.gov/41684328/
+https://pubmed.ncbi.nlm.nih.gov/43258222/

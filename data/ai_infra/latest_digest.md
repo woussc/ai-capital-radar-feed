@@ -1,6 +1,6 @@
 # ai_infrastructure — latest digest
 
-Generated: 2026-12-31T03:51:16.317495+00:00
+Generated: 2026-12-31T20:05:12.468671+00:00
 Baseline run: False
 Packets: 0
 Feeds OK: tsmc_revenue, taiwan_mof, gpu_prices, edgar_infra
