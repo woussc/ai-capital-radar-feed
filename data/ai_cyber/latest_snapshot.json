@@ -1,15 +1,19 @@
 {
   "radar": "ai_cybersecurity",
-  "generated_at_utc": "2026-12-30T19:46:32.420178+00:00",
+  "generated_at_utc": "2026-12-31T03:49:40.130826+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
       "cisa_kev",
       "sec_8k_item105",
-      "mitre_stix",
       "fedramp"
     ],
-    "feeds_failed": [],
+    "feeds_failed": [
+      {
+        "feed": "mitre_stix",
+        "error": "MITRE ATT&CK releases: HTTP 403"
+      }
+    ],
     "http_429_count": 0,
     "feed_detail": {
       "cisa_kev": {
@@ -37,10 +41,6 @@
         ],
         "item105_filings_in_recent": 1
       },
-      "mitre_stix": {
-        "latest_tag": "v20.2",
-        "published_at": "2026-12-23T18:08:41Z"
-      },
       "fedramp": {
         "data_last_change": "2026-11-16T02:27:34.883Z",
         "tracked_products": 33,
@@ -66,7 +66,7 @@
       }
     },
     "http_telemetry": {
-      "non_200": 0,
+      "non_200": 1,
       "requests": 19,
       "cache_hits": 0,
       "retries": 0,
