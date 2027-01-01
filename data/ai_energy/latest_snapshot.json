@@ -1,10 +1,11 @@
 {
   "radar": "ai_energy_grid",
-  "generated_at_utc": "2026-12-31T20:04:44.255270+00:00",
+  "generated_at_utc": "2027-01-01T04:00:05.173566+00:00",
   "baseline_run": false,
   "health": {
     "feeds_ok": [
       "ferc_elibrary",
+      "nrc_smr",
       "pjm_queue",
       "ercot_queue"
     ],
@@ -12,10 +13,6 @@
       {
         "feed": "eia_860m",
         "error": "DEGRADED: EIA-860M xlsx download HTTP 200, 56011 bytes, not a workbook (bot wall); index release detection only, no EIA_API_KEY provisioned"
-      },
-      {
-        "feed": "nrc_smr",
-        "error": "TERRAPOWER: NRC page HTTP 403 https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/natrium; KAIROS: NRC page HTTP 403 https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/kairos-power-llc"
       }
     ],
     "http_429_count": 0,
@@ -54,6 +51,8 @@
         "vendors_checked": [
           "SMR",
           "OKLO",
+          "TERRAPOWER",
+          "KAIROS",
           "XENERGY"
         ]
       },
@@ -137,13 +136,25 @@
       }
     },
     "http_telemetry": {
-      "non_200": 37,
-      "requests": 135,
+      "non_200": 34,
+      "requests": 133,
       "cache_hits": 0,
       "retries": 0,
       "http_429_count": 0
     }
   },
-  "packet_count": 0,
-  "packets": []
+  "packet_count": 1,
+  "packets": [
+    {
+      "radar": "ai_energy_grid",
+      "source_type": "nrc_licensing_page_change",
+      "entity_ticker": "KAIROS",
+      "event_date": "2027-01-01",
+      "source_url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/kairos-power-llc",
+      "verbatim_excerpt": "NRC licensing page changed for Kairos Power (KAIROS): The&nbsp;U.S. Nuclear Regulatory Commission (NRC) is currently engaged in pre-application activities with Kairos Power starting in November 2018. Kairos Power is an Alameda, CA company designing a fluoride salt-cooled high temperature reactor (FHR) using Triso-coated particle fuel in a pebble bed configuration. | subscribing to the Kairos Power FHR topic | Principal Design Criteria (PDC) for the Kairos Power Fluoride Salt-Cooled, High Temperature Reactor (KP-TR-003) | Regulatory Analysis for the Kairos Power Fluoride Salt-Cooled High Temperature Reactor (KP-TR-004)",
+      "delta_hash": "f18b144513c3c53c84bdbd83e925d23f2a4176a04e0f9e4a0858da7237325374",
+      "severity_hint": "medium",
+      "fetched_at_utc": "2027-01-01T04:00:05.173566+00:00"
+    }
+  ]
 }
